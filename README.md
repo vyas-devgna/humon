@@ -13,7 +13,12 @@
 
 ## Install
 
-From a local checkout, copy the [skill file](humon/SKILL.md) into the directory for your host. If Humon is already installed, back up that directory before replacing the file.
+Clone the repository or download [`SKILL.md` from the research preview release](https://github.com/vyas-devgna/humon/releases/tag/v3.0.0-preview.1). If Humon is already installed, back up its directory before replacing the file.
+
+```sh
+git clone https://github.com/vyas-devgna/humon.git
+cd humon
+```
 
 | Host | Personal skill file | Invoke |
 |---|---|---|
