@@ -1,0 +1,15 @@
+{
+  "id": "D1",
+  "split": "development",
+  "variant": "rhetoric",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 4992,
+  "attempt": 1,
+  "instruction_sha256": "e611330c5d6c1e1f3deea49558d9680775722a0153e35a4bbcfee69fd31a6768",
+  "prompt_sha256": "460f0782238c091cf07be69f063d3c6efcd0fe459d52cf3653dc17053cd6d62e",
+  "text": "The pilot shows a change in when visits occurred, not clearly in how many. Over eight matched weeks, the evening share of Saturday visits at extension branches rose from 11% to 19%, while total Saturday visits stayed approximately stable. This pattern is consistent with extended hours shifting existing visits across the day rather than adding many new ones. The data cannot establish that the schedule caused the shift, because sites self-selected into extension, and door sensors cannot show whether the same residents returned more often. Totals and timing answer different policy questions. Totals indicate whether the service reaches more people overall, while timing indicates which residents can use it at which hours. Evaluating the schedule therefore requires both measures, along with a design that addresses selection."
+}

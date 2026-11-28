@@ -1,0 +1,15 @@
+{
+  "id": "U6",
+  "split": "holdout",
+  "variant": "humanizer",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 6481,
+  "attempt": 1,
+  "instruction_sha256": "9a06c8c4359b80aeb3b5c1f9cc971505d8273560e975af0cfabdd88ccece59b6",
+  "prompt_sha256": "93579dff3b684e0e6e0ca7f80e6e4a9c4248a876ab1301ed39de5d723588df65",
+  "text": "A rule can use identical wording for everyone and still rely on records that cover some groups better than others. Consider a reminder system that contacts people only through a registered email address. Those without one are missed, even though the rule's words apply to them equally. This paper asks whether consistency of procedure is sufficient for fair administration. It defends a limited thesis: equal wording alone leaves open a question about the underlying records. The example does not show that the system discriminates, and it does not show that every gap in the records is unfair. It shows only that a procedure can be applied uniformly while its records remain uneven, so equal wording cannot by itself settle the matter."
+}

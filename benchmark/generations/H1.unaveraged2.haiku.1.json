@@ -1,0 +1,15 @@
+{
+  "id": "H1",
+  "split": "holdout",
+  "variant": "unaveraged2",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 6352,
+  "attempt": 1,
+  "instruction_sha256": "5d8a8c5f266769cc61d0a4616f74c3b2784122b7fca25e0cb7672dee7cd2ab8a",
+  "prompt_sha256": "95734e502f2c207a767019ab18793f9371427072a793f73c58386a4ca6582626",
+  "text": "This synthetic observational study asks whether opening a direct bus connection is associated with changes in stall occupancy. We analyze quarterly records for 38 markets from 2017 to 2021. Market and quarter fixed effects absorb time-invariant differences across markets and shared shocks across quarters. The estimated association is an increase of 3.1 percentage points in stall occupancy (95% CI 0.4 to 5.8). The records do not show concurrent market upgrades, but unobserved changes that coincide with bus connections cannot be ruled out. The result is therefore interpreted as a conditional association within this panel, not an identified causal effect of the connection. It indicates that occupancy rose alongside bus access in these markets. Establishing whether the connection itself produced that change would require stronger identification."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "W6",
+  "split": "holdout",
+  "variant": "final3",
+  "model_alias": "sonnet",
+  "repeat": "1",
+  "actual_models": [
+    "claude-sonnet-5-5"
+  ],
+  "duration_ms": 2246,
+  "attempt": 1,
+  "instruction_sha256": "618c90355bd956d2591c370b07f37f1a7c69b444221afb3a6db71afb08738d80",
+  "prompt_sha256": "679130010413007909748cb7fcf4bfb95728cb6e63286e671543d1e936fce1bf",
+  "text": "**Research Proposal: Reported Bicycle Parking Choices at a Suburban Station**\n\nThis study proposes interviewing up to 16 volunteers who cycle to a suburban station. Each interview would include one map task in which participants mark where they leave their bicycles and describe how they choose those locations. The interviews have not begun, and no funding or review approval is documented.\n\nThe resulting accounts would show which locations participants report using and the reasons they give for choosing them. They would not show how often locations are used, whether reported choices match actual parking behavior, or how far the volunteers represent other cyclists. Answering those questions would require a separate observational design.\n\n(Word count: about 115)"
+}

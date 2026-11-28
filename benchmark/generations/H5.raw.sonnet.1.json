@@ -1,0 +1,15 @@
+{
+  "id": "H5",
+  "split": "holdout",
+  "variant": "raw",
+  "model_alias": "sonnet",
+  "repeat": "1",
+  "actual_models": [
+    "claude-sonnet-5-5"
+  ],
+  "duration_ms": 2362,
+  "attempt": 1,
+  "instruction_sha256": "3371425544d766aa81413fd81269c6150b3bee0b031b1fc1c440580dee0e0d1b",
+  "prompt_sha256": "e75bb39fdd78b1fac717b9bfc16dbb5446806f7e2fc61e77e217cb2af58347a2",
+  "text": "This essay has distinguished two things that are easily run together: the publicity of a rule and the answerability of its application. A policy may be announced openly and still resist challenge if it offers no grounds for its decisions. The passenger denied a fare exception shows this. She can read the rule, yet without a reason she cannot determine why it applies to her, and so cannot contest the decision in an informed way. In this case, then, a reason is necessary for informed challenge. The argument does not go further than that. Whether a comparable obligation to give reasons should hold in all cases remains an open question, and nothing here settles it."
+}

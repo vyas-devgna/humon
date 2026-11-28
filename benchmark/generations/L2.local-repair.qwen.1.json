@@ -1,0 +1,16 @@
+{
+  "id": "L2",
+  "split": "local-holdout",
+  "variant": "local-repair",
+  "model_alias": "qwen",
+  "repeat": "1",
+  "actual_models": [
+    "Qwen3-4B-Instruct-2507-Q4_K_M"
+  ],
+  "model_revision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+  "seed": 43265,
+  "temperature": 0.0,
+  "instruction_sha256": "1083597a66e56a87b9452d1989de9c28ff44fe79d113b7c42bd12e45cfb8537e",
+  "prompt_sha256": "ebc22868d6fb535681cb148d36ae3c3f0ba6df7aeac529cb61af0943e4ed2f84",
+  "text": "The kiosk logs establish only that nine participants reopened appointment summaries, revealing a pattern of revisitation but not how they understood their bookings. No data on comprehension, confusion, or intent were collected. A complementary approach could involve post-booking interviews or observational field notes to capture participants’ cognitive processes and perceived booking accuracy. Such qualitative methods would illuminate how individuals interpret and reconcile their appointments, addressing the gap left by log-based records. Without such data, the study remains limited to behavioral patterns, not experiential understanding."
+}

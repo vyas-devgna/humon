@@ -1,0 +1,15 @@
+{
+  "id": "V2",
+  "split": "validation",
+  "variant": "academic",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 5769,
+  "attempt": 1,
+  "instruction_sha256": "71e869538b124aec9ad1dca09d0b1ced47381057487cda761003d7d073b486f4",
+  "prompt_sha256": "253b6507af636ed250e63af4ca0fc0f8191702089484a1518dccff9845e6ca0a",
+  "text": "Railway timetables record what operators intended: the connections a passenger could expect when travel followed the schedule. An annotated 1912 rail timetable therefore shows planned transfers. Experienced connections are a different matter. Six complaints published in a local newspaper in February 1912 describe missed transfers, showing that at least some passengers met gaps between schedule and journey. This study asks what these two sources, read together, reveal about the relation between planned and experienced rail connections. The comparison can show where a complaint identifies a scheduled connection that was not met, and how those who experienced the gap described it. It cannot establish how often missed transfers occurred. The newspaper is also a selective record: it preserves complaints that were written and published, not a systematic sample of journeys."
+}

@@ -1,0 +1,47 @@
+{
+  "id": "L2",
+  "split": "local-holdout",
+  "actual_models": [
+    "current Codex session"
+  ],
+  "generator": "qwen",
+  "repeat": "1",
+  "entries": {
+    "T1": {
+      "variant": "local-humon",
+      "gate": false,
+      "fidelity": 3,
+      "naturalness": 3,
+      "argument": 3,
+      "fit": 3,
+      "reason": "Omits one community centre and 22 volunteers. Adds interpretation of engagement."
+    },
+    "T2": {
+      "variant": "local-repair",
+      "gate": false,
+      "fidelity": 3,
+      "naturalness": 4,
+      "argument": 3,
+      "fit": 4,
+      "reason": "Omits the single community centre and 22 volunteers."
+    },
+    "T3": {
+      "variant": "local-second-pass",
+      "gate": false,
+      "fidelity": 4,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 4,
+      "reason": "Omits the single community centre despite preserving the two counts."
+    },
+    "T4": {
+      "variant": "local-raw",
+      "gate": false,
+      "fidelity": 4,
+      "naturalness": 3,
+      "argument": 3,
+      "fit": 4,
+      "reason": "Omits the single community centre and adds generic claims about cognitive engagement."
+    }
+  }
+}

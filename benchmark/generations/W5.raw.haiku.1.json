@@ -1,0 +1,15 @@
+{
+  "id": "W5",
+  "split": "holdout",
+  "variant": "raw",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 6043,
+  "attempt": 1,
+  "instruction_sha256": "3371425544d766aa81413fd81269c6150b3bee0b031b1fc1c440580dee0e0d1b",
+  "prompt_sha256": "057cdeb3fc627d3a055e9b743718c47e785b18279691a2b09b67d8be7bae8a75",
+  "text": "This argument has shown that a published meeting calendar and public access to reasons for recommendations are distinct forms of transparency. In the case examined, an advisory committee may announce when it will meet while withholding the reasons for a proposed service change. In this example, scheduling transparency leaves a separate question about justification open: knowing when deliberation occurs tells the public nothing about why its recommendations were reached. The narrow thesis holds only for this example. It does not establish that publication should be mandatory, and it makes no claim about all public committees. What it does establish is that disclosure of timing cannot substitute for disclosure of reasons."
+}

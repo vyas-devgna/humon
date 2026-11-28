@@ -1,0 +1,16 @@
+{
+  "id": "L2",
+  "split": "local-holdout",
+  "variant": "local-raw",
+  "model_alias": "qwen",
+  "repeat": "1",
+  "actual_models": [
+    "Qwen3-4B-Instruct-2507-Q4_K_M"
+  ],
+  "model_revision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+  "seed": 43265,
+  "temperature": 0.0,
+  "instruction_sha256": "f7a83042cadcf65559eb358af162580048845560ff33702f65f4393a9ee39ac4",
+  "prompt_sha256": "ebc22868d6fb535681cb148d36ae3c3f0ba6df7aeac529cb61af0943e4ed2f84",
+  "text": "The kiosk logs establish only that 22 volunteers accessed the system and nine reopened appointment summaries, revealing no insight into how participants interpreted or understood their bookings. While the data capture usage frequency and actions, they lack contextual depth regarding comprehension or decision-making. A complementary approach—such as semi-structured interviews or observational field notes—could explore participants’ mental models and perceived clarity of scheduling information, offering richer understanding of user experience beyond recorded actions. Without such data, the study remains limited to behavioral patterns, not cognitive engagement."
+}

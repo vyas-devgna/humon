@@ -1,0 +1,15 @@
+{
+  "id": "V1",
+  "split": "validation",
+  "variant": "refined",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 4070,
+  "attempt": 1,
+  "instruction_sha256": "505239c84383d570453446de765bfbcf34a5dff66ab958d1818b0cc684fcbe67",
+  "prompt_sha256": "f40f4921a8c12a281613e5a59b333061ae4485f711490e276bc88e00512b0439",
+  "text": "In the prespecified adjusted model, the estimated coefficient was 0.42 (95% CI −0.08 to 0.92; n = 64). The positive point estimate and its uncertainty interval speak to different matters, and the interval includes zero. In an exploratory analysis excluding four influential observations, the estimate was 0.31 (95% CI −0.12 to 0.74). Both estimates pertain to a one-unit increase in the standardized exposure, with the outcome on the study's original scale."
+}

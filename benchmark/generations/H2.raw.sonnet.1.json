@@ -1,0 +1,15 @@
+{
+  "id": "H2",
+  "split": "holdout",
+  "variant": "raw",
+  "model_alias": "sonnet",
+  "repeat": "1",
+  "actual_models": [
+    "claude-sonnet-5-5"
+  ],
+  "duration_ms": 2995,
+  "attempt": 1,
+  "instruction_sha256": "3371425544d766aa81413fd81269c6150b3bee0b031b1fc1c440580dee0e0d1b",
+  "prompt_sha256": "fe72d4b8b5eb7b8212e1a872a7dee5e22dbe71fbdc8a29bb769ee76eb8271380",
+  "text": "Following restoration, monitored plots retained a median of 18 mm of rainfall (IQR 12–24 mm) during the test storms, compared with 14 mm (IQR 9–20 mm) in reference plots. The interquartile ranges overlap substantially, so the observed difference of 4 mm in medians should be interpreted cautiously. These values come from 16 monitored plots across both groups, and storms with missing sensor records were excluded. Because group allocation was not randomized, the comparison may reflect pre-existing differences between plots rather than a restoration effect. In addition, no hypothesis test or uncertainty interval was reported for the between-group contrast, so the precision of the difference cannot be assessed. The results therefore describe the observed retention but do not establish that restoration increased it."
+}

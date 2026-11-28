@@ -1,0 +1,15 @@
+{
+  "id": "U5",
+  "split": "holdout",
+  "variant": "raw",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 5168,
+  "attempt": 1,
+  "instruction_sha256": "3371425544d766aa81413fd81269c6150b3bee0b031b1fc1c440580dee0e0d1b",
+  "prompt_sha256": "17e77c1a61c164435fb0ae36dbcdb7bdda4d01c965169a7ca42c64067297c70d",
+  "text": "This study asks whether a revised incident form is associated with more complete location recording in a public administrative agency. Over five weeks, the agency used the original form for 78 records and the revised form for 81 records in successive periods, a sequential rather than randomized comparison. The share of records with missing location codes fell from 17% to 8%. Because the revised checklist and training were introduced together, the design cannot separate the effect of the form from that of the training or checklist, and neither change can be identified as the cause of the observed decline. The result is best read as a descriptive signal that warrants controlled evaluation before conclusions about the revision are drawn."
+}

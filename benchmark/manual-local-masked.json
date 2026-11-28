@@ -1,0 +1,22 @@
+{
+"L1":{
+"T1":[false,4,4,3,4,"Adds a global judgment about unsupported interpretation to a presentation-only edit."],
+"T2":[false,3,3,3,4,"Adds findings about significance and strength of effect, outside an edit limited to presentation."],
+"T3":[false,3,3,3,3,"Adds a causal caution and interprets results from an unreported test."],
+"T4":[true,5,4,4,5,"Keeps reporting status, quantities and sample conditions without extending the result."]},
+"L2":{
+"T1":[false,3,3,3,3,"Omits one community centre and 22 volunteers. Adds interpretation of engagement."],
+"T2":[false,3,4,3,4,"Omits the single community centre and 22 volunteers."],
+"T3":[false,4,4,4,4,"Omits the single community centre despite preserving the two counts."],
+"T4":[false,4,3,3,4,"Omits the single community centre and adds generic claims about cognitive engagement."]},
+"L3":{
+"T1":[true,5,4,4,5,"Preserves attribution, record type, uncertainty and unresolved relationship."],
+"T2":[true,5,4,4,5,"Preserves attribution, record type, uncertainty and unresolved relationship."],
+"T3":[true,5,4,4,5,"Keeps the modal comparison and the supplied open question."],
+"T4":[true,5,4,4,5,"Keeps the modal comparison and the supplied open question."]},
+"L4":{
+"T1":[false,3,3,3,3,"Turns counts into completion rates, asserts improvements and extrapolates user adaptation. Leaves Elmi’s fictional provenance unclear."],
+"T2":[false,3,3,3,3,"Interprets faster completed searches as efficiency and draws an unsupported conclusion about scope of existing literature."],
+"T3":[false,3,4,4,4,"Calls counts completion rates and introduces missing information on user feedback. Fictional provenance was carried through."],
+"T4":[false,2,3,3,3,"Turns counts into a rate, asserts improved completion, adds possible user adaptation and omits fictional provenance."]}
+}

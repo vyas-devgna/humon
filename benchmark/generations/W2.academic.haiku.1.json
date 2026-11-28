@@ -1,0 +1,15 @@
+{
+  "id": "W2",
+  "split": "holdout",
+  "variant": "academic",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 3725,
+  "attempt": 1,
+  "instruction_sha256": "71e869538b124aec9ad1dca09d0b1ced47381057487cda761003d7d073b486f4",
+  "prompt_sha256": "b51ff77b0b83aaefcaadbf3050c74a31178afca9e9fad89ea71f889181c698e0",
+  "text": "Version A handled 57 of 60 test inputs, and Version B handled 54 of 60. Both versions were run on the same inputs. The evaluation covers only these tested inputs, so behavior on untested inputs was not assessed. The report gives no uncertainty measure and no estimate of failure rates in production."
+}

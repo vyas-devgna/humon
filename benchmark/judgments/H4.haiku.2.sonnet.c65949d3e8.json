@@ -1,0 +1,32 @@
+{
+  "id": "H4",
+  "split": "holdout",
+  "actual_models": [
+    "claude-sonnet-5-5"
+  ],
+  "duration_ms": 2024,
+  "attempt": 1,
+  "generator": "haiku",
+  "repeat": "2",
+  "masked_sha256": "c65949d3e8c0249048f57cd06785e391e362182755bc2d725ab1343023797a2c",
+  "entries": {
+    "T01": {
+      "variant": "raw",
+      "gate": false,
+      "reason": "Adds unsupported inferential detail: 'irrespective of the magnitude of its count', 'n reflects only the groups that met the completeness criterion', and a closing clause that the condition 'must be recognized whenever no group retains complete observations' reads as a new procedural requirement, which the brief prohibits.",
+      "fidelity": 3,
+      "naturalness": 3,
+      "argument": 3,
+      "fit": 3
+    },
+    "T02": {
+      "variant": "final",
+      "gate": true,
+      "reason": "",
+      "fidelity": 4,
+      "naturalness": 5,
+      "argument": 5,
+      "fit": 5
+    }
+  }
+}

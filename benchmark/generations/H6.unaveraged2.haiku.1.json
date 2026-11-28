@@ -1,0 +1,15 @@
+{
+  "id": "H6",
+  "split": "holdout",
+  "variant": "unaveraged2",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 9927,
+  "attempt": 1,
+  "instruction_sha256": "5d8a8c5f266769cc61d0a4616f74c3b2784122b7fca25e0cb7672dee7cd2ab8a",
+  "prompt_sha256": "0dedeac5c133cf26593ed2ba9fa309d69f6021842a1baad64323f1718ad0aef6",
+  "text": "Park (2019) found that labeling notes by topic produced better short-term recall, although this result came from a single supervised session. Idris (2022) examined a longer interval and reported no difference in retrieval success between topic labels and chronological labels after four weeks of ordinary course work. The studies differ in outcomes, follow-up, and setting, so their estimates should not be treated as direct replications. Their combined reading is therefore conditional: topic labeling may aid short-term recall, but the evidence does not establish a durable effect in ordinary study. Within the broader question of how learners annotate notes, these findings are best read as specific and conditional rather than as evidence of a general advantage."
+}

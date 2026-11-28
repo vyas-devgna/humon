@@ -1,0 +1,15 @@
+{
+  "id": "U3",
+  "split": "holdout",
+  "variant": "final2",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 4296,
+  "attempt": 1,
+  "instruction_sha256": "e055c6c4834ce982b073cc189decb48f8d05976ef6f1c85413de0bced6c230dd",
+  "prompt_sha256": "1ae137e4385385d364aa5d49aa660f40216b6023fd604eb854566ad8fa153020",
+  "text": "Before the chamber door closed, a technician logged a baseline resistance, $R_0$, for each specimen. The sensor then logged $R_t$ once per minute for 30 min. For every specimen at every logged time, we computed a normalized reading:\n\n$$q_t=(R_t-R_0)/R_0.$$\n\nRecords with $R_0=0$ were excluded. Chamber temperature was recorded separately, and $q_t$ was not adjusted for temperature."
+}

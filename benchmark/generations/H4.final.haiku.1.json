@@ -1,0 +1,15 @@
+{
+  "id": "H4",
+  "split": "holdout",
+  "variant": "final",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 3897,
+  "attempt": 1,
+  "instruction_sha256": "cec19a878cb4605a97fe959f32324782a02f8b41ca4e1cce67eb517db82601d9",
+  "prompt_sha256": "b691cedbefd4f5782020f80fddb3c6ef20b687fa0bd06b44401b0213b1125338",
+  "text": "Let $x_i$ denote the count for group $i$, and let $n$ denote the number of groups with complete observations. The main quantity of interest in the analysis was the arithmetic mean,\n\n$$\\bar{x}=\\frac{1}{n}\\sum_{i=1}^n x_i.$$\n\nEach included group received equal weight. Groups with incomplete observations were excluded before $n$ was determined. The mean is undefined when $n=0$."
+}

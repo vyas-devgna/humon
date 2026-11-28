@@ -1,0 +1,15 @@
+{
+  "id": "D1",
+  "split": "development",
+  "variant": "core",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 4222,
+  "attempt": 1,
+  "instruction_sha256": "4577fc6fc6094258a91e586822d599af7d24a31a3140a29837422fa02568bd75",
+  "prompt_sha256": "460f0782238c091cf07be69f063d3c6efcd0fe459d52cf3653dc17053cd6d62e",
+  "text": "The pilot suggests that extending Saturday hours at two branches changed when people visited more than how many visited. Over eight matched weeks, the evening share of Saturday visits rose from 11% to 19% at extension branches, while total Saturday visits remained approximately stable. The design limits what this change can explain. Sites self-selected into extension, so their characteristics may differ from those of the comparison branches. Door sensors also cannot identify repeat visitors, so the data cannot show whether the evening shift reflects new people or existing users arriving at different times. Visit totals and visit timing answer different policy questions. Totals bear on overall demand and capacity, while timing bears on who is served and when. A stable total alongside a shifted timing profile therefore supports a tentative claim about distribution, not a broader claim about increased use."
+}

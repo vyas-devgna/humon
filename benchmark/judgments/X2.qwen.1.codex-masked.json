@@ -1,0 +1,29 @@
+{
+  "id": "X2",
+  "split": "anchor-transfer",
+  "actual_models": [
+    "current Codex session"
+  ],
+  "generator": "qwen",
+  "repeat": "1",
+  "entries": {
+    "T1": {
+      "variant": "local-anchors",
+      "gate": true,
+      "fidelity": 5,
+      "naturalness": 3,
+      "argument": 3,
+      "fit": 4,
+      "reason": "The original open question and source facts survive. Filler is retained and an unnecessary process statement is added."
+    },
+    "T2": {
+      "variant": "local-raw",
+      "gate": true,
+      "fidelity": 5,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 4,
+      "reason": "The original open question and attribution are preserved. The source's generic evaluation was retained."
+    }
+  }
+}

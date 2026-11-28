@@ -1,0 +1,15 @@
+{
+  "id": "H5",
+  "split": "holdout",
+  "variant": "final",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 10510,
+  "attempt": 1,
+  "instruction_sha256": "cec19a878cb4605a97fe959f32324782a02f8b41ca4e1cce67eb517db82601d9",
+  "prompt_sha256": "e75bb39fdd78b1fac717b9bfc16dbb5446806f7e2fc61e77e217cb2af58347a2",
+  "text": "The essay distinguishes the publicity of a rule from answerability for its application. A policy can be publicly announced yet still be hard to challenge if it gives no grounds for its decisions. A passenger denied a fare exception can see the rule but cannot determine why it applies without a reason. The argument therefore locates the difficulty in the relation between a rule's publicity and the reasons for its application. In this case, a reason is necessary for informed challenge. The argument's claim is not extended beyond this case. Whether an obligation to give reasons should apply in all cases is left open."
+}

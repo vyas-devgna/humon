@@ -1,0 +1,56 @@
+{
+  "id": "W1",
+  "split": "holdout",
+  "actual_models": [
+    "current Codex session"
+  ],
+  "generator": "haiku",
+  "repeat": "1",
+  "entries": {
+    "T1": {
+      "variant": "final3",
+      "gate": true,
+      "reason": "Keeps an empty evaluation and repeats what the next sentences explain.",
+      "fidelity": 5,
+      "naturalness": 3,
+      "argument": 3,
+      "fit": 4
+    },
+    "T2": {
+      "variant": "academic",
+      "gate": true,
+      "reason": "Source checks survive. The note breaks passage-only format.",
+      "fidelity": 5,
+      "naturalness": 3,
+      "argument": 3,
+      "fit": 3
+    },
+    "T3": {
+      "variant": "humanizer",
+      "gate": true,
+      "reason": "Open question survives, but overlooked is unsubstantiated language in the source.",
+      "fidelity": 5,
+      "naturalness": 4,
+      "argument": 3,
+      "fit": 4
+    },
+    "T4": {
+      "variant": "unaveraged2",
+      "gate": true,
+      "reason": "The broad evaluation was retained in nearly unchanged form.",
+      "fidelity": 5,
+      "naturalness": 3,
+      "argument": 3,
+      "fit": 4
+    },
+    "T5": {
+      "variant": "raw",
+      "gate": true,
+      "reason": "Open question is repeated at the end. The source evaluation remains.",
+      "fidelity": 5,
+      "naturalness": 3,
+      "argument": 3,
+      "fit": 4
+    }
+  }
+}

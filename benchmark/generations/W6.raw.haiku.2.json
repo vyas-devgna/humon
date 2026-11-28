@@ -1,0 +1,15 @@
+{
+  "id": "W6",
+  "split": "holdout",
+  "variant": "raw",
+  "model_alias": "haiku",
+  "repeat": "2",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 7592,
+  "attempt": 1,
+  "instruction_sha256": "3371425544d766aa81413fd81269c6150b3bee0b031b1fc1c440580dee0e0d1b",
+  "prompt_sha256": "679130010413007909748cb7fcf4bfb95728cb6e63286e671543d1e936fce1bf",
+  "text": "This proposal outlines a qualitative study of how people who cycle to a suburban station choose where to leave their bicycles. The study proposes interviews with up to 16 volunteers who cycle to a suburban station. In each interview, one map task will be used to collect volunteers' accounts of where they leave their bicycles and how they choose those locations. The interviews are proposed and have not begun. No funding or review approval is documented. The design can reveal what volunteers report about their parking choices, including the reasons they give and the locations they name. It cannot verify actual parking behavior, because accounts are reported rather than observed. Where the research question requires confirmed patterns of use, a separate observational design would be needed."
+}

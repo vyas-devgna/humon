@@ -1,0 +1,15 @@
+{
+  "id": "V2",
+  "split": "validation",
+  "variant": "core",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 5333,
+  "attempt": 1,
+  "instruction_sha256": "4577fc6fc6094258a91e586822d599af7d24a31a3140a29837422fa02568bd75",
+  "prompt_sha256": "253b6507af636ed250e63af4ca0fc0f8191702089484a1518dccff9845e6ca0a",
+  "text": "The annotated 1912 rail timetable and the six complaints published in the local paper in February 1912 offer two different views of rail travel in that year. The timetable records scheduled connections, the intended sequence of arrivals and departures. The complaints describe missed transfers, which show how connections were experienced. Read together, the sources raise a central question: how closely did planned connections match lived ones? The newspaper, however, is a selective record, and its six complaints cannot establish how often connections failed. The comparison can support a narrower claim: at least some scheduled transfers were experienced as missed, and this gap was visible to readers of the local paper in February 1912. Claims about frequency require evidence beyond these two sources."
+}

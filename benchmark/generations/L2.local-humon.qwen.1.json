@@ -1,0 +1,16 @@
+{
+  "id": "L2",
+  "split": "local-holdout",
+  "variant": "local-humon",
+  "model_alias": "qwen",
+  "repeat": "1",
+  "actual_models": [
+    "Qwen3-4B-Instruct-2507-Q4_K_M"
+  ],
+  "model_revision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+  "seed": 43265,
+  "temperature": 0.0,
+  "instruction_sha256": "53f886f099989046d329728db69ae868c54f74d1a5d2615bc57e1b005fad1714",
+  "prompt_sha256": "ebc22868d6fb535681cb148d36ae3c3f0ba6df7aeac529cb61af0943e4ed2f84",
+  "text": "The kiosk logs establish only booking actions: nine participants reopened an appointment summary, indicating repeated engagement with their schedules. They do not reveal how participants interpreted or understood their bookings, leaving open questions about cognitive processing or information retention. A complementary approach could involve semi-structured interviews or observational field notes during booking interactions, capturing participants’ verbal expressions, gestures, or hesitations. Such qualitative data would illuminate how individuals make sense of their appointments, offering insight beyond the log-based record. Without such data, the study remains limited to behavioral patterns, not experiential understanding."
+}

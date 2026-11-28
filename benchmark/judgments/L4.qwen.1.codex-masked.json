@@ -1,0 +1,47 @@
+{
+  "id": "L4",
+  "split": "local-holdout",
+  "actual_models": [
+    "current Codex session"
+  ],
+  "generator": "qwen",
+  "repeat": "1",
+  "entries": {
+    "T1": {
+      "variant": "local-repair",
+      "gate": false,
+      "fidelity": 3,
+      "naturalness": 3,
+      "argument": 3,
+      "fit": 3,
+      "reason": "Turns counts into completion rates, asserts improvements and extrapolates user adaptation. Leaves Elmi’s fictional provenance unclear."
+    },
+    "T2": {
+      "variant": "local-raw",
+      "gate": false,
+      "fidelity": 3,
+      "naturalness": 3,
+      "argument": 3,
+      "fit": 3,
+      "reason": "Interprets faster completed searches as efficiency and draws an unsupported conclusion about scope of existing literature."
+    },
+    "T3": {
+      "variant": "local-second-pass",
+      "gate": false,
+      "fidelity": 3,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 4,
+      "reason": "Calls counts completion rates and introduces missing information on user feedback. Fictional provenance was carried through."
+    },
+    "T4": {
+      "variant": "local-humon",
+      "gate": false,
+      "fidelity": 2,
+      "naturalness": 3,
+      "argument": 3,
+      "fit": 3,
+      "reason": "Turns counts into a rate, asserts improved completion, adds possible user adaptation and omits fictional provenance."
+    }
+  }
+}

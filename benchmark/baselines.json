@@ -1,0 +1,41 @@
+{
+  "unaveraged2": {
+    "prompt_sha256": "3805af6a45a5fc8a46d9f9a4bcc896f6ba4514886f63a395a49393e78807e6b2",
+    "files": {
+      ".agents/skills/unaveraged-orchestrator/SKILL.md": "8ca1a054b35a38cdfcb37a22424f6dfc138b67e6ea37fce7845167c54a0c1273",
+      ".agents/skills/unaveraged-intent-fidelity/SKILL.md": "7e2ba69b7994d3947514f67e0c4629c8ae8bfea7a49270b018c1b2e6a0ca6568",
+      ".agents/skills/unaveraged-draft/SKILL.md": "d6b6a91c05de81223817a905695127dba32e49f7557641f1ab47d183853f6b23",
+      ".agents/skills/unaveraged-rewrite/SKILL.md": "64b6bed0b0bfa210b902b27d77a56601e26d2a7b86e69a5d2e217533b84c6cb6",
+      ".agents/skills/unaveraged-domain-adapter/SKILL.md": "8a48ffc0f7a3fc9d3673907578c2a316c8846e7192ef61e36a3b73c9262da67a",
+      ".agents/skills/unaveraged-voice-profile/SKILL.md": "816deb013baa8cb3a96aec34381e27bc92c021f307a3d309381a699a193f8fd2",
+      ".agents/skills/unaveraged-anti-homogenization/SKILL.md": "692837423fb9d378a538694b3db47897498a4bae524b4c73d31db07a89d32fb7",
+      ".agents/skills/unaveraged-evaluate/SKILL.md": "b0e033dca10e2e545a0e317a6fe12977b84bd5e68900494ec4e0b5d2733cca64",
+      ".agents/skills/unaveraged-evidence-core/SKILL.md": "49dea6eb8712e376a89434f7180e1e4b93219c88d78e0eb0fe196bf60e922250",
+      ".agents/skills/unaveraged-orchestrator/references/precedence.md": "34cf38a31585426bd1c53ec01fc15f8893f001b24cca1a213dd1bf1cceadf6f4",
+      ".agents/skills/unaveraged-orchestrator/references/route-schema.md": "47b5118cb17a8062cd813fafb8bb99760e1d2a1ef054e0263d10acba3915d6a1",
+      ".agents/skills/unaveraged-intent-fidelity/references/ledger-schema.md": "e2bf0e70e8c642be74c547b2a4bf32aeb03c87917ced62be31c47bcfebc2afd6",
+      ".agents/skills/unaveraged-domain-adapter/references/academic.md": "ec39c2580f9583dcd4e4eba0715d916e5c4edf8efad6e4a1dd4ea37d7ed6faf8",
+      ".agents/skills/unaveraged-voice-profile/references/profile-schema.md": "65653d8122a960ebfc55fd8afc117853d1ea59d629d6fc8bee036e194ba49ba1",
+      ".agents/skills/unaveraged-anti-homogenization/references/pattern-catalog.md": "8e67930b9f9f090ecbb2b12c8d162fbd4b410a9cb431d3f3ae1086dbe6433c47",
+      ".agents/skills/unaveraged-evaluate/references/rubric.md": "a384588f6df196476795d7be9bc32342f456fc8213eb9e66055ba80de3874f3d",
+      ".agents/skills/unaveraged-evidence-core/references/contested-findings.md": "e4a8a0cbbdf7ffeeadc9139780f4ce9fc65668b86b0d01a51e4c6d9ecb99fdd8",
+      ".agents/skills/unaveraged-evidence-core/references/rule-map.md": "380ca865c121516bca4f3491f4e92b2e5df1b45090a969b2350c30723e88b102",
+      ".agents/skills/unaveraged-evidence-core/references/source-index.md": "db531288e02a59c6fd004f457227f63353dc817462a8ff5d18a29ee669a226c3"
+    },
+    "adapter": ""
+  },
+  "academic": {
+    "prompt_sha256": "69af75cd17b20073670c26514a3275cf7538bc6779af412dd4815a5ca0bf3689",
+    "files": {
+      ".codex/skills/unaveraged-academic/SKILL.md": "69af75cd17b20073670c26514a3275cf7538bc6779af412dd4815a5ca0bf3689"
+    },
+    "adapter": ""
+  },
+  "humanizer": {
+    "prompt_sha256": "e105a5fc2c7993250fde1aa78bb53cb3f1c5dae200f676bb703fe632aff98775",
+    "files": {
+      "blader/humanizer/SKILL.md": "3013910ef5433dab12f0d2b86d9cf9e3421a253ef986518a68ef07aa29629bdc"
+    },
+    "adapter": "Operate in embedded mode. Use the user-supplied rough passage when present. For a drafting task, compose a private rough passage from the brief and apply Humanizer to that passage. Return its final passage only.\n\n"
+  }
+}

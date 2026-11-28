@@ -1,0 +1,16 @@
+{
+  "id": "L4",
+  "split": "local-holdout",
+  "variant": "local-second-pass",
+  "model_alias": "qwen",
+  "repeat": "1",
+  "actual_models": [
+    "Qwen3-4B-Instruct-2507-Q4_K_M"
+  ],
+  "model_revision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+  "seed": 43265,
+  "temperature": 0.0,
+  "instruction_sha256": "317eeafa5fcd177d8ce44118133b090d663a940a7396cfc4aad1279fe75399e4",
+  "prompt_sha256": "67a57c71817343394fa24cf03287d6a357ee9e72eb326f49b9868236452265c7",
+  "text": "**Introduction**  \nThis report presents a descriptive comparison of completed search activity in a single academic library before and after a revision of its search form. The study examines changes in search completion rates and median time per completed search over two five-day observation periods. The primary question is whether the revised search form influenced the volume or duration of completed searches, based on observed data.\n\n**Methods**  \nData were collected over two consecutive five-day periods: 32 completed searches were recorded in the week prior to the form revision, and 35 were recorded in the week following it. Median time per completed search was 5.2 minutes (interquartile range [IQR] 4.1–6.3) before revision and 4.8 minutes (IQR 3.8–5.9) afterward. Failed searches were excluded from analysis, and the search collection underwent changes during the same week. No inferential statistical test was performed, and no comparison library was available for contextual benchmarking.\n\n**Results**  \nThe number of completed searches increased from 32 to 35. Median time per completed search decreased from 5.2 to 4.8 minutes. The interquartile ranges indicate consistent variability in search duration. The data do not specify the form’s interface elements or the nature of the collection changes.\n\n**Discussion**  \nMora (2013), a fictional source, describes field labels in catalog searches without measuring search times. Elmi (2018), another fictional source, compares completion rates over a semester in a public library, with no direct relevance to this study’s context. The results describe observed changes but do not imply causation.\n\n**Limitations**  \nThe study is limited by the single-site design, concurrent collection changes, and lack of control or inferential analysis. No data on failed searches or user feedback are available. The form’s specific changes are unreported. Findings remain descriptive and cannot establish causality or generalizability."
+}

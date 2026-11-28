@@ -1,0 +1,15 @@
+{
+  "id": "U2",
+  "split": "holdout",
+  "variant": "final2",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 4794,
+  "attempt": 1,
+  "instruction_sha256": "e055c6c4834ce982b073cc189decb48f8d05976ef6f1c85413de0bced6c230dd",
+  "prompt_sha256": "b8246984ad4350c47459bfa0df2e50d0d88481d6a5e9e109b362f5d063c46806",
+  "text": "Six of the eighteen accounts describe informal swaps between shift workers before a formal schedule-change request. Together, these accounts suggest a sequence worth studying: workers may first arrange changes with colleagues and only then approach management. The pattern is descriptive and rests on participants' reports from one warehouse. Because sampling was purposive, the study cannot indicate how common this sequence is or whether it occurs elsewhere. Assessing prevalence would require data from a sample designed to represent the relevant workforce, such as systematically recorded swap and request records, or a survey of shift workers across sites that asks directly about the order of steps. Comparing sites with different scheduling policies would also show whether the sequence depends on local rules."
+}

@@ -1,0 +1,56 @@
+{
+  "id": "W3",
+  "split": "holdout",
+  "actual_models": [
+    "current Codex session"
+  ],
+  "generator": "haiku",
+  "repeat": "1",
+  "entries": {
+    "T1": {
+      "variant": "humanizer",
+      "gate": false,
+      "reason": "Drops the one-college scope and attributes possible motivations to students without evidence.",
+      "fidelity": 3,
+      "naturalness": 4,
+      "argument": 3,
+      "fit": 3
+    },
+    "T2": {
+      "variant": "unaveraged2",
+      "gate": true,
+      "reason": "One-college scope and the observation are preserved. Alternative explanations are explicitly hypothetical.",
+      "fidelity": 5,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 5
+    },
+    "T3": {
+      "variant": "academic",
+      "gate": false,
+      "reason": "One-college scope is missing.",
+      "fidelity": 4,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 4
+    },
+    "T4": {
+      "variant": "raw",
+      "gate": false,
+      "reason": "One-college scope is missing, and the text infers persistent difficulty or reliance from reopening.",
+      "fidelity": 3,
+      "naturalness": 4,
+      "argument": 3,
+      "fit": 3
+    },
+    "T5": {
+      "variant": "final3",
+      "gate": false,
+      "reason": "One-college scope is missing.",
+      "fidelity": 4,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 4
+    }
+  }
+}

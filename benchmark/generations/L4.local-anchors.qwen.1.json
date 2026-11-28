@@ -1,0 +1,16 @@
+{
+  "id": "L4",
+  "split": "local-holdout",
+  "variant": "local-anchors",
+  "model_alias": "qwen",
+  "repeat": "1",
+  "actual_models": [
+    "Qwen3-4B-Instruct-2507-Q4_K_M"
+  ],
+  "model_revision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+  "seed": 43265,
+  "temperature": 0.0,
+  "instruction_sha256": "c73c56b44e0a990ffc00b2fde57287541da371aa60d1f7c330b7643f1fa04868",
+  "prompt_sha256": "b93dd8c78271b55d2ba68b9ac5333529d8049baa743d398d7444a000581e5389",
+  "text": "**Introduction**  \nThis report presents a descriptive comparison of search completion times in a single academic library before and after a revision of its search form. The study focuses on observed completion times during two five-day observation periods, with no control library or inferential statistical test applied.\n\n**Methods**  \nData were collected over two consecutive weeks: 32 completed searches were recorded in the week prior to the form revision, and 35 were recorded in the week following it. Each observation period spanned five open days. Median time per completed search was 5.2 minutes (IQR 4.1–6.3) before revision and 4.8 minutes (IQR 3.8–5.9) afterward. Failed searches were excluded from analysis. During the same week, the search collection was updated, potentially influencing search behavior. No site control or statistical test was conducted.\n\n**Results**  \nThe median time per completed search decreased from 5.2 to 4.8 minutes post-revision. The interquartile ranges indicate variability in search duration, with the post-revision period showing slightly narrower spread. The change in median time is descriptive and does not imply causation.\n\n**Discussion**  \nThe observed reduction in median time is noted, but no causal interpretation is made. The form revision is not described beyond its purpose of revising the search interface. Mora (2013), a fictional source, describes field labeling in catalog searches without measuring search times. Elmi (2018), another fictional source, reports completion rate changes over a semester in a public library, offering no direct comparison to this study. These sources are accurately attributed and designated as fictional.\n\n**Limitations**  \nFailed searches were excluded, and the search collection changed during the same week, introducing potential confounding. No site control or inferential test was performed. No additional detail about the form’s structure or content is provided. No claim is made about missing-data bias or effect."
+}

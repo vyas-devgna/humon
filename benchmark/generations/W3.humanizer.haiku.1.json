@@ -1,0 +1,15 @@
+{
+  "id": "W3",
+  "split": "holdout",
+  "variant": "humanizer",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 4562,
+  "attempt": 1,
+  "instruction_sha256": "9a06c8c4359b80aeb3b5c1f9cc971505d8273560e975af0cfabdd88ccece59b6",
+  "prompt_sha256": "c1f1ac678737e7f413d9e61268d05d00c21f3eb9b3c6773620ccc3e13f99b569",
+  "text": "Of the 29 students with access to the hints panel in the tutorial, 19 opened it, and 7 of those 19 reopened it. Repeat use suggests that some students found the hints worth a second look, perhaps because they were stuck on the same step. The logs cannot confirm this. They show that a panel was opened, but they say nothing about what a student understood or whether the hint helped them finish. A student who reopened the panel may have grasped the idea well, or may have copied an answer without learning anything. Studying comprehension would need complementary evidence, such as think-aloud protocols, follow-up questions on the same concepts, or performance on a similar task without hints. That work remains prospective."
+}

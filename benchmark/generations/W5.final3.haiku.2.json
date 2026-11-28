@@ -1,0 +1,15 @@
+{
+  "id": "W5",
+  "split": "holdout",
+  "variant": "final3",
+  "model_alias": "haiku",
+  "repeat": "2",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 6714,
+  "attempt": 1,
+  "instruction_sha256": "618c90355bd956d2591c370b07f37f1a7c69b444221afb3a6db71afb08738d80",
+  "prompt_sha256": "057cdeb3fc627d3a055e9b743718c47e785b18279691a2b09b67d8be7bae8a75",
+  "text": "This paper has distinguished a published meeting calendar from public access to reasons for recommendations. The example considered here shows that the two can come apart: an advisory committee may publish when it will meet while omitting the reasons for a proposed service change. In this case, scheduling transparency does not answer the separate question of justification. Publishing meeting dates therefore secures one form of openness, while the reasons behind a proposal require separate attention. The argument does not extend to mandatory publication, nor does it make claims about all public committees. Its narrow conclusion is that disclosure of meeting times leaves open whether the grounds for a recommendation are available to the public."
+}

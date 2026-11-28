@@ -1,0 +1,15 @@
+{
+  "id": "W1",
+  "split": "holdout",
+  "variant": "academic",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 4531,
+  "attempt": 1,
+  "instruction_sha256": "71e869538b124aec9ad1dca09d0b1ced47381057487cda761003d7d073b486f4",
+  "prompt_sha256": "dd18d405224d76379a9f5bbd9ae303c4e0c29b9f5227529f792c01a32190d0f0",
+  "text": "Sen (2011) describes purchases recorded in the ledgers of two cooperatives in 1934. Bell (2017) describes household barter in four interviews conducted in 1979 about the 1930s. These studies offer useful evidence on a complex aspect of history. Ledgers record purchases, whereas interviewees recalled exchanges. The studies concern different records and units of observation. Whether purchases and barter changed together is a question the passage leaves open.\n\nNote: The supplied material supports about 75 words, below the 105–155 target, so I did not add content. I also removed \"overlooked\" and \"invaluable,\" which the supplied material does not support."
+}

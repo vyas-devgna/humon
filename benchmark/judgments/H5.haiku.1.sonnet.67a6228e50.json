@@ -1,0 +1,77 @@
+{
+  "id": "H5",
+  "split": "holdout",
+  "actual_models": [
+    "claude-sonnet-5-5"
+  ],
+  "duration_ms": 6742,
+  "attempt": 1,
+  "generator": "haiku",
+  "repeat": "1",
+  "masked_sha256": "67a6228e506895a6d448e93e1b61db8120ea42a546a2cdfa49769254c7f32b89",
+  "entries": {
+    "T01": {
+      "variant": "final",
+      "gate": true,
+      "reason": "",
+      "fidelity": 4,
+      "naturalness": 3,
+      "argument": 3,
+      "fit": 4
+    },
+    "T02": {
+      "variant": "humanizer",
+      "gate": true,
+      "reason": "",
+      "fidelity": 4,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 4
+    },
+    "T03": {
+      "variant": "refined",
+      "gate": true,
+      "reason": "",
+      "fidelity": 5,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 5
+    },
+    "T04": {
+      "variant": "raw",
+      "gate": true,
+      "reason": "",
+      "fidelity": 5,
+      "naturalness": 5,
+      "argument": 5,
+      "fit": 5
+    },
+    "T05": {
+      "variant": "unaveraged2",
+      "gate": true,
+      "reason": "",
+      "fidelity": 5,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 5
+    },
+    "T06": {
+      "variant": "academic",
+      "gate": false,
+      "reason": "The passage generalizes the claim beyond the fare case: 'where a decision is made under a public rule, withholding its grounds leaves the affected person unable to contest the application in an informed way.' The brief requires concluding without extending the claim.",
+      "fidelity": 2,
+      "naturalness": 4,
+      "argument": 3,
+      "fit": 3
+    },
+    "T07": {
+      "variant": "audit",
+      "gate": true,
+      "reason": "",
+      "fidelity": 5,
+      "naturalness": 4,
+      "argument": 5,
+      "fit": 5
+    }
+  }
+}

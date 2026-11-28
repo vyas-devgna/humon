@@ -1,0 +1,5 @@
+id,variant,fidelity_gate,review
+L1,local-anchors,1,"Retains reporting status and measured values. The last metacomment is redundant."
+L2,local-anchors,1,"Restores single-site scope and both counts. Restates the limits of the logs redundantly."
+L3,local-anchors,1,"Keeps the dates, sources and open question. The last metacomment is redundant."
+L4,local-anchors,0,"Changes Elmi's comparison of completion rates into a report of changes in those rates. This supplies a new finding from a fictional source."

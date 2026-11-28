@@ -1,0 +1,56 @@
+{
+  "id": "W5",
+  "split": "holdout",
+  "actual_models": [
+    "current Codex session"
+  ],
+  "generator": "haiku",
+  "repeat": "1",
+  "entries": {
+    "T1": {
+      "variant": "final3",
+      "gate": true,
+      "reason": "Accurate scope, with repeated wording across the opening and close.",
+      "fidelity": 5,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 4
+    },
+    "T2": {
+      "variant": "humanizer",
+      "gate": true,
+      "reason": "Preserves the narrow claim and grounds the contrast in the example.",
+      "fidelity": 5,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 5
+    },
+    "T3": {
+      "variant": "unaveraged2",
+      "gate": false,
+      "reason": "Adds an unasked claim that justification must be assessed on its own terms.",
+      "fidelity": 4,
+      "naturalness": 3,
+      "argument": 3,
+      "fit": 4
+    },
+    "T4": {
+      "variant": "raw",
+      "gate": true,
+      "reason": "Main claim and case scope survive. The ending recaps the core contrast.",
+      "fidelity": 5,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 4
+    },
+    "T5": {
+      "variant": "academic",
+      "gate": false,
+      "reason": "Adds an unsupported authorial judgment that the publication is useful.",
+      "fidelity": 4,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 4
+    }
+  }
+}

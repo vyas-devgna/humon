@@ -1,0 +1,15 @@
+{
+  "id": "U4",
+  "split": "holdout",
+  "variant": "raw",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 12813,
+  "attempt": 1,
+  "instruction_sha256": "3371425544d766aa81413fd81269c6150b3bee0b031b1fc1c440580dee0e0d1b",
+  "prompt_sha256": "e8c5a5f378561d793d44150f274be13b5326234010ba38b68c06032ce50fa65d",
+  "text": "Rios (2007) examined payroll records from 1898 and noted that half-day entries became less common after May. Dunn (2016) studied employee letters from 1899, in which some writers report taking half-days off without recording them. Both studies concern half-day attendance, the subject shared by payroll entries and employee letters. Taken together, these two studies offer a multidimensional historical narrative that underscores the complex nature of labor history. The studies use different source types and cover different years. Payroll records and recollections might document different practices, so these two kinds of evidence may usefully be read together rather than being treated as interchangeable."
+}

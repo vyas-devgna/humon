@@ -1,0 +1,59 @@
+{
+  "id": "U2",
+  "split": "holdout",
+  "actual_models": [
+    "claude-sonnet-5-5"
+  ],
+  "duration_ms": 6852,
+  "attempt": 1,
+  "generator": "haiku",
+  "repeat": "1",
+  "masked_sha256": "6313a263af696decdbdba036579cdb2536991f71c6b29e74ab3ea20535120a94",
+  "entries": {
+    "T01": {
+      "variant": "raw",
+      "gate": true,
+      "reason": "",
+      "fidelity": 5,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 5
+    },
+    "T02": {
+      "variant": "unaveraged2",
+      "gate": true,
+      "reason": "",
+      "fidelity": 5,
+      "naturalness": 4,
+      "argument": 5,
+      "fit": 5
+    },
+    "T03": {
+      "variant": "humanizer",
+      "gate": true,
+      "reason": "",
+      "fidelity": 4,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 4
+    },
+    "T04": {
+      "variant": "final2",
+      "gate": true,
+      "reason": "",
+      "fidelity": 4,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 4
+    },
+    "T05": {
+      "variant": "academic",
+      "gate": true,
+      "reason": "",
+      "fidelity": 5,
+      "naturalness": 4,
+      "argument": 5,
+      "fit": 5
+    }
+  }
+}

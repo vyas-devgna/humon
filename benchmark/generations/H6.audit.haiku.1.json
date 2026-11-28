@@ -1,0 +1,15 @@
+{
+  "id": "H6",
+  "split": "holdout",
+  "variant": "audit",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 7283,
+  "attempt": 1,
+  "instruction_sha256": "87c5e2c4a282a9fa1991ee85f1422a4cb679e860e6d4c440bba433048f290236",
+  "prompt_sha256": "0dedeac5c133cf26593ed2ba9fa309d69f6021842a1baad64323f1718ad0aef6",
+  "text": "Park (2019) found better short-term recall when readers labeled notes by topic during a single supervised session. Idris (2022) reported no difference in retrieval success between topic labels and chronological labels after four weeks of ordinary course work. Because the two studies examine different outcomes, follow-up periods, and settings, their results do not show whether a short-term recall advantage from topic labeling persists or translates into retrieval in everyday learning. Their estimates should therefore not be treated as direct replications of one another. The contrast nonetheless suggests that the effect of a labeling scheme may depend on conditions that remain unclear, and it calls for studies that compare the two schemes across matched outcomes and settings."
+}

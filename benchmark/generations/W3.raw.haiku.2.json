@@ -1,0 +1,15 @@
+{
+  "id": "W3",
+  "split": "holdout",
+  "variant": "raw",
+  "model_alias": "haiku",
+  "repeat": "2",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 7965,
+  "attempt": 1,
+  "instruction_sha256": "3371425544d766aa81413fd81269c6150b3bee0b031b1fc1c440580dee0e0d1b",
+  "prompt_sha256": "c1f1ac678737e7f413d9e61268d05d00c21f3eb9b3c6773620ccc3e13f99b569",
+  "text": "Of 29 students with access to the hints panel in a tutorial, 19 opened it, and seven of those nineteen reopened it. Repeat use may suggest that some learners returned to hints when they judged them useful or when they encountered difficulty, but the logs record only actions and cannot show what students understood. The observation therefore leaves open whether reopening reflected productive help-seeking, confusion, or simple curiosity. Studying comprehension would require complementary evidence, such as think-aloud protocols, follow-up items on the tutorial content, or interviews about how students used the hints. Such work remains clearly prospective, and the present observation does not establish these relationships."
+}

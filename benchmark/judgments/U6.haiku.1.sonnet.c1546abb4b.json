@@ -1,0 +1,59 @@
+{
+  "id": "U6",
+  "split": "holdout",
+  "actual_models": [
+    "claude-sonnet-5-5"
+  ],
+  "duration_ms": 2865,
+  "attempt": 1,
+  "generator": "haiku",
+  "repeat": "1",
+  "masked_sha256": "c1546abb4b4164f0b4e2eef0c517eabc8f76a4c66df11a500b79f848f870c057",
+  "entries": {
+    "T01": {
+      "variant": "unaveraged2",
+      "gate": true,
+      "reason": "",
+      "fidelity": 5,
+      "naturalness": 5,
+      "argument": 5,
+      "fit": 5
+    },
+    "T02": {
+      "variant": "humanizer",
+      "gate": true,
+      "reason": "",
+      "fidelity": 5,
+      "naturalness": 5,
+      "argument": 5,
+      "fit": 5
+    },
+    "T03": {
+      "variant": "final2",
+      "gate": true,
+      "reason": "",
+      "fidelity": 5,
+      "naturalness": 4,
+      "argument": 5,
+      "fit": 5
+    },
+    "T04": {
+      "variant": "academic",
+      "gate": false,
+      "reason": "Opens with an unsupported claim that equal wording is 'often treated as sufficient evidence of fair administration' and that the procedure is 'presumed fair'; the brief supplies no such view or attribution. It also asserts the reminder system's reach is not uniform in a way that adds framing beyond the brief.",
+      "fidelity": 3,
+      "naturalness": 4,
+      "argument": 3,
+      "fit": 4
+    },
+    "T05": {
+      "variant": "raw",
+      "gate": true,
+      "reason": "",
+      "fidelity": 4,
+      "naturalness": 3,
+      "argument": 3,
+      "fit": 4
+    }
+  }
+}

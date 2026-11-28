@@ -1,0 +1,15 @@
+{
+  "id": "V3",
+  "split": "validation",
+  "variant": "humanizer",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 5656,
+  "attempt": 1,
+  "instruction_sha256": "9a06c8c4359b80aeb3b5c1f9cc971505d8273560e975af0cfabdd88ccece59b6",
+  "prompt_sha256": "e53446317e45ea851fcb408117a2eb442723a3af9faa7861120142ab51cdfe4b",
+  "text": "This synthetic scheduling experiment has two limits on generalization. First, the simulator was tested on 12 workload traces from a single cluster, so the results may not hold for workloads from other clusters. Addressing this would require traces from several independent clusters. Second, the arrival sequence is fixed and node failures are excluded, so the results do not show how the simulator behaves when job arrivals vary or nodes fail. Establishing this would require experiments that vary the arrival sequence and include node failures. Performance is reported as median waiting time, and the evidence described above is needed before these results can be assumed to apply beyond the conditions tested."
+}

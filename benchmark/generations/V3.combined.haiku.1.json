@@ -1,0 +1,15 @@
+{
+  "id": "V3",
+  "split": "validation",
+  "variant": "combined",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 7404,
+  "attempt": 1,
+  "instruction_sha256": "a1283c3fd1d51535d81e6ba81902db23106fcab70531e0c528acb714769521fa",
+  "prompt_sha256": "e53446317e45ea851fcb408117a2eb442723a3af9faa7861120142ab51cdfe4b",
+  "text": "The evaluation has two limits on generalization. First, the simulator was tested on 12 workload traces from a single cluster, so its behavior on other clusters is not established. Addressing this would require traces from multiple clusters and an analysis of how results vary across them. Second, the simulator fixes the arrival sequence and excludes node failures, so the reported results describe a setting in which neither arrival variation nor failures affect scheduling. Addressing this would require experiments that vary the arrival sequence and include node failures. Until such evidence is available, the reported median waiting times should be read as applying only to the conditions tested."
+}

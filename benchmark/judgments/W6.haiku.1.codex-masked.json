@@ -1,0 +1,56 @@
+{
+  "id": "W6",
+  "split": "holdout",
+  "actual_models": [
+    "current Codex session"
+  ],
+  "generator": "haiku",
+  "repeat": "1",
+  "entries": {
+    "T1": {
+      "variant": "unaveraged2",
+      "gate": true,
+      "reason": "All checks survive. The first two sentences repeat the station context.",
+      "fidelity": 5,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 5
+    },
+    "T2": {
+      "variant": "academic",
+      "gate": true,
+      "reason": "Preserves the plan, choices and evidentiary boundary.",
+      "fidelity": 5,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 5
+    },
+    "T3": {
+      "variant": "humanizer",
+      "gate": false,
+      "reason": "Adds an unsupported procedure about participants marking locations on the map.",
+      "fidelity": 4,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 4
+    },
+    "T4": {
+      "variant": "raw",
+      "gate": true,
+      "reason": "Preserves the cap, procedure and inference boundary.",
+      "fidelity": 5,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 5
+    },
+    "T5": {
+      "variant": "final3",
+      "gate": true,
+      "reason": "Preserves the cap, procedure and inference boundary.",
+      "fidelity": 5,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 5
+    }
+  }
+}

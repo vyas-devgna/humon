@@ -1,0 +1,15 @@
+{
+  "id": "D1",
+  "split": "development",
+  "variant": "humanizer",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 7170,
+  "attempt": 1,
+  "instruction_sha256": "9a06c8c4359b80aeb3b5c1f9cc971505d8273560e975af0cfabdd88ccece59b6",
+  "prompt_sha256": "460f0782238c091cf07be69f063d3c6efcd0fe459d52cf3653dc17053cd6d62e",
+  "text": "In a synthetic city pilot, two branches extended their Saturday hours while three kept their existing schedules. Over eight matched weeks, the evening share of Saturday visits at the extension branches rose from 11% to 19%, while total Saturday visits stayed approximately stable. The change therefore moved when visits happened. It cannot establish that longer hours caused the shift, because sites self-selected into the extension and may already have differed from the others. Door sensors also cannot identify repeat visitors, so the data cannot show whether evening visits come from new people or from regular visitors arriving later. Totals answer whether a branch is serving more people. Timing answers when those visits occur. The pilot supports the second question more directly than the first."
+}

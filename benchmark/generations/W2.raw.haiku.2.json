@@ -1,0 +1,15 @@
+{
+  "id": "W2",
+  "split": "holdout",
+  "variant": "raw",
+  "model_alias": "haiku",
+  "repeat": "2",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 9756,
+  "attempt": 1,
+  "instruction_sha256": "3371425544d766aa81413fd81269c6150b3bee0b031b1fc1c440580dee0e0d1b",
+  "prompt_sha256": "b51ff77b0b83aaefcaadbf3050c74a31178afca9e9fad89ea71f889181c698e0",
+  "text": "Version A handled 57 of 60 test inputs, and Version B handled 54 of 60. Both versions were evaluated on the same set of inputs, so the two counts are directly comparable. Each count reports how many of the 60 test inputs a version handled, and this comparison is informative about program reliability. Untested inputs were outside the evaluation and are not covered by these counts. The report does not provide an uncertainty measure, and it gives no estimate of failure rates in production. Those quantities, and any difference derived from the two counts, are not reported here. Accordingly, the evaluation supports only the counts stated above."
+}

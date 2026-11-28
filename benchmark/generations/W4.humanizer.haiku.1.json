@@ -1,0 +1,15 @@
+{
+  "id": "W4",
+  "split": "holdout",
+  "variant": "humanizer",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 11788,
+  "attempt": 1,
+  "instruction_sha256": "9a06c8c4359b80aeb3b5c1f9cc971505d8273560e975af0cfabdd88ccece59b6",
+  "prompt_sha256": "cb83da0c4c32633a4949181851abba111a4e4b15618f2bd9cc50c700db7cb9c3",
+  "text": "**Abstract**\n\nThis study asks whether installing a map board at one campus building coincided with a change in the number of parking-location queries that desk staff received. Staff logged queries on 14 weekdays before and 14 weekdays after installation. Two post-installation records were excluded as incomplete. The median fell from 13 queries per observed weekday to 9. The academic term also changed at installation, and there was no comparison site, so the association cannot be separated from other changes. No inferential test was run.\n\n**Introduction**\n\nVisitors to large buildings often ask staff where to park. A map board may reduce these questions by showing zone boundaries. Noor (2016) describes how on-site maps convey zone boundaries in a train station, a different setting. Chen (2019) studies campus wayfinding signage but does not measure desk queries. Both sources are fictional source cards that have not been verified as published works. The outcome here is the query count, because desk staff hear these questions directly and the count needs no visitor survey.\n\n**Methods**\n\nStaff collected daily counts of parking-location queries received at the desk over 14 weekdays before and 14 weekdays after the map board was installed. Counts are reported per observed weekday. Two post-installation records were excluded as incomplete, leaving 12 post-installation records.\n\n**Results**\n\nBefore installation, the median was 13 queries per observed weekday (IQR 11–16). After installation, the median was 9 (IQR 7–11). The interquartile ranges meet only at 11. No inferential test was run, so this study makes no claim about statistical significance.\n\n**Discussion**\n\nThe lower post-installation median is consistent with the map board reducing queries, but this design cannot establish that it did. The change in academic term at installation offers a competing explanation, since demand for parking information may vary across the term. Noor (2016) suggests that on-site maps can convey zone boundaries, which makes the board a plausible mechanism. This study did not measure whether people read the board or understood it.\n\n**Limitations**\n\nThe study covers one building and has no comparison site. The academic term changed at installation, so term effects and installation effects cannot be separated. The post-installation sample is 12 records after exclusion. No inferential test was run. Chen (2019) does not measure desk queries and so cannot confirm the outcome. Noor (2016) concerns a train station, which limits its transfer to a campus building."
+}

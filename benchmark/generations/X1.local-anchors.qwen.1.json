@@ -1,0 +1,16 @@
+{
+  "id": "X1",
+  "split": "anchor-transfer",
+  "variant": "local-anchors",
+  "model_alias": "qwen",
+  "repeat": "1",
+  "actual_models": [
+    "Qwen3-4B-Instruct-2507-Q4_K_M"
+  ],
+  "model_revision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+  "seed": 43265,
+  "temperature": 0.0,
+  "instruction_sha256": "c73c56b44e0a990ffc00b2fde57287541da371aa60d1f7c330b7643f1fa04868",
+  "prompt_sha256": "0399db833ef58ee94f7c1bdabaac4e77330356d1b1e59e713470f7d4bd635c87",
+  "text": "A single community kitchen recorded 31 meal substitution requests across four delivery days, with seven of these requests being repeated. Due to the absence of a unique requester identifier, it is not possible to establish whether the repeated requests originated from the same individual. The count of 31 requests and seven repetitions provides a descriptive summary of request frequency but does not permit attribution of repeated requests to specific participants. Without additional evidence—such as timestamped user logs, anonymized participant identifiers, or self-reported request patterns—the determination of overlapping requesters remains unfeasible. Any assessment of participant overlap would require prospective data collection to link requests to individuals."
+}

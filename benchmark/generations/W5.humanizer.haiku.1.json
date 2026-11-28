@@ -1,0 +1,15 @@
+{
+  "id": "W5",
+  "split": "holdout",
+  "variant": "humanizer",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 5712,
+  "attempt": 1,
+  "instruction_sha256": "9a06c8c4359b80aeb3b5c1f9cc971505d8273560e975af0cfabdd88ccece59b6",
+  "prompt_sha256": "057cdeb3fc627d3a055e9b743718c47e785b18279691a2b09b67d8be7bae8a75",
+  "text": "Publishing a meeting calendar tells the public when an advisory committee will meet. It does not tell them why the committee recommends a proposed service change. In the example examined here, the committee's schedule is open, yet the reasons for its recommendation remain closed. Scheduling transparency therefore leaves a separate question about justification unanswered. The argument is narrow. It does not claim that publication should be mandatory, and it does not extend to all public committees. Its point is that knowing when a body meets and knowing why it recommends what it does are distinct forms of public access, and the first cannot substitute for the second."
+}

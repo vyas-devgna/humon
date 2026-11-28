@@ -1,0 +1,16 @@
+{
+  "id": "L1",
+  "split": "local-holdout",
+  "variant": "local-raw",
+  "model_alias": "qwen",
+  "repeat": "1",
+  "actual_models": [
+    "Qwen3-4B-Instruct-2507-Q4_K_M"
+  ],
+  "model_revision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+  "seed": 43265,
+  "temperature": 0.0,
+  "instruction_sha256": "f7a83042cadcf65559eb358af162580048845560ff33702f65f4393a9ee39ac4",
+  "prompt_sha256": "ca6d1fabed7862fae1ee90428f011a4aacc663f09ae80474de673bc37df47718",
+  "text": "In Branch X, the observed value was 8 minutes (interquartile range 6–10 minutes), and in Branch Y, it was 7 minutes (interquartile range 5–9 minutes). While these values are notable, the specific summary statistic used to derive them is not specified in the source. Additionally, staffing conditions were not randomized, limiting the ability to infer causal relationships. The report provides no confidence interval or statistical test to evaluate the difference between the two branches. Given these limitations, the findings should be interpreted with caution."
+}

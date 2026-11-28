@@ -1,0 +1,15 @@
+{
+  "id": "H1",
+  "split": "holdout",
+  "variant": "audit",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 8504,
+  "attempt": 1,
+  "instruction_sha256": "87c5e2c4a282a9fa1991ee85f1422a4cb679e860e6d4c440bba433048f290236",
+  "prompt_sha256": "95734e502f2c207a767019ab18793f9371427072a793f73c58386a4ca6582626",
+  "text": "Does opening a direct bus connection relate to changes in stall occupancy in local markets? This observational study uses quarterly records for 38 markets from 2017 to 2021. Market and quarter fixed effects are included in the estimation. The estimated increase in stall occupancy associated with a direct bus connection is 3.1 percentage points (95% CI 0.4 to 5.8). The records do not show concurrent market upgrades, although unrecorded changes cannot be excluded. Because the design is observational, the estimate describes an association and does not identify a causal effect of the connection. The result is consistent with a positive association between transport access and market occupancy, but its interpretation depends on assumptions about factors outside the records."
+}

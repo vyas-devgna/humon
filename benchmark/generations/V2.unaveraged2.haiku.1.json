@@ -1,0 +1,15 @@
+{
+  "id": "V2",
+  "split": "validation",
+  "variant": "unaveraged2",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 9272,
+  "attempt": 1,
+  "instruction_sha256": "5d8a8c5f266769cc61d0a4616f74c3b2784122b7fca25e0cb7672dee7cd2ab8a",
+  "prompt_sha256": "253b6507af636ed250e63af4ca0fc0f8191702089484a1518dccff9845e6ca0a",
+  "text": "This introduction asks what two sources from 1912 reveal about the relation between planned and experienced rail connections. The first is an annotated 1912 rail timetable, which records scheduled connections. The second is a set of six complaints published in the local paper in February 1912, each describing a missed transfer. Together they allow a comparison between what was scheduled and what was reported as having gone wrong. The comparison has limits. The newspaper is a selective record, so its complaints are not a census of failed connections. Six complaints show that missed transfers were experienced and publicly raised. They cannot establish how often connections failed, nor whether these cases were typical. Frequency therefore lies outside what this comparison can support."
+}

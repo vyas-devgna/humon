@@ -1,0 +1,16 @@
+{
+  "id": "L4",
+  "split": "local-holdout",
+  "variant": "local-repair",
+  "model_alias": "qwen",
+  "repeat": "1",
+  "actual_models": [
+    "Qwen3-4B-Instruct-2507-Q4_K_M"
+  ],
+  "model_revision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+  "seed": 43265,
+  "temperature": 0.0,
+  "instruction_sha256": "1083597a66e56a87b9452d1989de9c28ff44fe79d113b7c42bd12e45cfb8537e",
+  "prompt_sha256": "2901a2ec83b0d611b587c03f57d7be875fd9d87fb18368fa004cd395e893baf0",
+  "text": "**Introduction**  \nThis report presents a descriptive comparison of completed search activity in a single academic library before and after a revision of its search form. The study examines changes in search completion rates and median time per completed search over two five-day observation periods. The primary question is whether the revised search form influenced the volume or duration of completed searches, based on observed data.\n\n**Methods**  \nData were collected over two consecutive five-day periods: 32 completed searches were recorded in the week prior to the form revision, and 35 were recorded in the week following it. Median time per completed search was 5.2 minutes (interquartile range [IQR] 4.1–6.3) before revision and 4.8 minutes (IQR 3.8–5.9) afterward. Failed searches were excluded from analysis, and the search collection underwent changes during the same week. No inferential statistical test was performed, and no comparison library was available for contextual benchmarking.\n\n**Results**  \nThe number of completed searches increased from 32 to 35, indicating a modest improvement in search completion. Median time per completed search decreased slightly from 5.2 to 4.8 minutes, reflecting a potential efficiency gain. The interquartile ranges suggest consistent variability in search duration across both periods. The data do not include information on the specific fields or interface elements of the revised form, nor do they specify the nature of the search collection changes.\n\n**Discussion**  \nThe results show a descriptive shift in search volume and duration, but no causal interpretation can be made without further methodological controls. The improvement in completion rate and reduced median time may reflect user adaptation to the revised form, though this remains unverified. Mora (2013) provides a fictional account of field labeling in catalog searches without time data, and Elmi (2018) reports on completion rates over a semester in a public library, offering no direct comparison to this study’s context.\n\n**Limitations**  \nThe study is limited by the absence of a control library, inferential analysis, or information on the form’s interface. The single-site design and concurrent collection changes introduce potential confounding factors. No data on failed searches or user feedback are available, and the form’s specific changes remain unreported. Thus, the findings are descriptive only and cannot establish causality or generalizability."
+}

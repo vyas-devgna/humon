@@ -1,0 +1,15 @@
+{
+  "id": "H3",
+  "split": "holdout",
+  "variant": "academic",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 5894,
+  "attempt": 1,
+  "instruction_sha256": "71e869538b124aec9ad1dca09d0b1ced47381057487cda761003d7d073b486f4",
+  "prompt_sha256": "b9e53516e2bc4e37715f0d25fe4effab0bbd6b5ce1dd3f1ad6f716f93c88f80a",
+  "text": "The narrow purpose of this synthetic, exploratory study is to examine how adult learners recall a feedback portal compared with what the interface presents. The proposed sample comprises 24 volunteer adult learners recruited from two evening courses. Each participant will provide a short writing sample and then complete an interview after navigating the feedback portal. Researchers will compare participants' recollections with the interface as presented. Participation has no effect on grades. The design can describe recall patterns in this small, volunteer sample; it cannot establish how learners in other settings use feedback portals or support generalization. No data have been collected and no ethics approval has been granted yet."
+}

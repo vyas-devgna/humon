@@ -1,0 +1,15 @@
+{
+  "id": "D2",
+  "split": "development",
+  "variant": "core",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 3693,
+  "attempt": 1,
+  "instruction_sha256": "4577fc6fc6094258a91e586822d599af7d24a31a3140a29837422fa02568bd75",
+  "prompt_sha256": "d7464ab30fcb58d48b6e9680628bf1322114fe6a5e7f6f8d3a1110d71d062ba7",
+  "text": "Three steel coupons were used at each of 400 °C and 500 °C. Each coupon was heated for 45 min in argon and then cooled in the chamber. One value per coupon was calculated as the mean of five indentation readings. The analysis treats coupons, not individual readings, as independent replicates."
+}

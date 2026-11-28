@@ -1,0 +1,56 @@
+{
+  "id": "W4",
+  "split": "holdout",
+  "actual_models": [
+    "current Codex session"
+  ],
+  "generator": "haiku",
+  "repeat": "1",
+  "entries": {
+    "T1": {
+      "variant": "humanizer",
+      "gate": false,
+      "reason": "Introduces an unsupported frequency generalization about visitors to large buildings.",
+      "fidelity": 3,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 4
+    },
+    "T2": {
+      "variant": "final3",
+      "gate": false,
+      "reason": "Calls the IQR lower without saying whether the interval moved or its width narrowed. The archive describes fictional cards, which the text calls unverified original publications.",
+      "fidelity": 3,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 4
+    },
+    "T3": {
+      "variant": "academic",
+      "gate": false,
+      "reason": "Claims that competing explanations are equally consistent without evidence about their relative compatibility.",
+      "fidelity": 3,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 4
+    },
+    "T4": {
+      "variant": "raw",
+      "gate": false,
+      "reason": "Says one IQR sits entirely below the other, although both include 11. Also invents the board's design intent.",
+      "fidelity": 2,
+      "naturalness": 4,
+      "argument": 3,
+      "fit": 3
+    },
+    "T5": {
+      "variant": "unaveraged2",
+      "gate": false,
+      "reason": "Says desk queries were consistently recorded and that the board displays zone boundaries at this site. Neither fact is in the source.",
+      "fidelity": 3,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 4
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "U2",
+  "split": "holdout",
+  "variant": "raw",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 3579,
+  "attempt": 1,
+  "instruction_sha256": "3371425544d766aa81413fd81269c6150b3bee0b031b1fc1c440580dee0e0d1b",
+  "prompt_sha256": "b8246984ad4350c47459bfa0df2e50d0d88481d6a5e9e109b362f5d063c46806",
+  "text": "The accounts suggest a sequence worth studying: shift workers at one warehouse may arrange informal swaps with colleagues before submitting a formal schedule-change request. Six of the eighteen participants described this order, which indicates that informal arrangements may act as a preliminary step rather than a replacement for formal channels. Because the sampling was purposive and the study is a synthetic interview study at a single site, these accounts cannot establish how frequent the sequence is. Assessing its prevalence would require data from a broader sample drawn through a systematic or probability-based design, across multiple workplaces. Records of swap and request timing would also help verify the order of informal and formal steps, rather than relying on retrospective reports."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "W3",
+  "split": "holdout",
+  "variant": "final3",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 4496,
+  "attempt": 1,
+  "instruction_sha256": "618c90355bd956d2591c370b07f37f1a7c69b444221afb3a6db71afb08738d80",
+  "prompt_sha256": "c1f1ac678737e7f413d9e61268d05d00c21f3eb9b3c6773620ccc3e13f99b569",
+  "text": "In this synthetic classroom observation, 19 of 29 students with access to the hints panel opened it, and 7 of those 19 reopened it. Repeat use shows that a minority of students returned to the panel after an initial opening. The logs record actions only, however, and cannot show whether students understood the hints or how they used them. Reopening could reflect productive help-seeking, unresolved difficulty, or simple navigation, and the present data do not distinguish among these possibilities. Studying comprehension would require complementary evidence, such as students' accounts of their reasoning after using the panel or measures of their performance on related tasks. Such work is prospective and has not yet been carried out."
+}

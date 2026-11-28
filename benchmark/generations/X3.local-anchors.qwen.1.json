@@ -1,0 +1,16 @@
+{
+  "id": "X3",
+  "split": "anchor-transfer",
+  "variant": "local-anchors",
+  "model_alias": "qwen",
+  "repeat": "1",
+  "actual_models": [
+    "Qwen3-4B-Instruct-2507-Q4_K_M"
+  ],
+  "model_revision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+  "seed": 43265,
+  "temperature": 0.0,
+  "instruction_sha256": "c73c56b44e0a990ffc00b2fde57287541da371aa60d1f7c330b7643f1fa04868",
+  "prompt_sha256": "faa030dea8300f8ed9c4ee6ba80f5c4f3125d95295869868f81e6c389b1fea45",
+  "text": "**Question**  \nWhat was the change in form completion rates at one museum following a policy adjustment, and how might concurrent changes in closing times influence observed outcomes?\n\n**Methods**  \nStaff logged form completions over two periods of six open days each at a single museum. Before a change, 24 of 40 observed forms were complete. Afterward, 27 of 43 observed forms were complete. The study recorded only observed forms during open days, with no control group, comparison intervention, or test of statistical significance. Museum closing times were altered at the same time as the observed period shift.\n\n**Results**  \nIn the pre-change period, 24 of 40 forms (before) were complete. In the post-change period, 27 of 43 forms (after) were complete. The scope of observation was limited to open days during each six-day period. No derived percentages were calculated. Greene (2012), a fictional source, describes visual reminders in public buildings but provides no form completion data or relevant empirical details.\n\n**Interpretation**  \nThe observed increase in completed forms from 24/40 to 27/43 is noted, but no causal estimate, intervention detail, or comparison site is available. The concurrent change in closing times introduces a potential confounder, though no analysis of this relationship was conducted. No test, second site, or comparison intervention was reported. The interpretation remains bounded by the observed counts and the absence of causal or comparative data. Alternative evidence from Greene (2012) is not applicable due to lack of completion data."
+}

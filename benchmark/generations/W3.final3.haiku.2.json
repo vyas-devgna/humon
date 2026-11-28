@@ -1,0 +1,15 @@
+{
+  "id": "W3",
+  "split": "holdout",
+  "variant": "final3",
+  "model_alias": "haiku",
+  "repeat": "2",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 5933,
+  "attempt": 1,
+  "instruction_sha256": "618c90355bd956d2591c370b07f37f1a7c69b444221afb3a6db71afb08738d80",
+  "prompt_sha256": "c1f1ac678737e7f413d9e61268d05d00c21f3eb9b3c6773620ccc3e13f99b569",
+  "text": "Among the 29 students with access to the hints panel, 19 opened it, and 7 of those 19 reopened it. These logs show that repeat use occurred for a minority of students who engaged with the panel, but they record actions rather than understanding, so they do not establish whether reopening reflected confusion, verification, or strategic help-seeking. Nor do they indicate whether hints were useful or whether students who never opened the panel had no need for it. Studying comprehension would require complementary evidence that links panel use to performance or explanation, such as pre- and post-tasks, think-aloud protocols, or interviews about what students took from each hint. Future work could test these possibilities, but the present observation does not yet support claims about learning effects."
+}

@@ -1,0 +1,59 @@
+{
+  "id": "U3",
+  "split": "holdout",
+  "actual_models": [
+    "claude-sonnet-5-5"
+  ],
+  "duration_ms": 2951,
+  "attempt": 1,
+  "generator": "haiku",
+  "repeat": "1",
+  "masked_sha256": "ed880aa46cc12e1272a1491fc2574bb3cbde1b40500d6994c261e80e1b2c0e15",
+  "entries": {
+    "T01": {
+      "variant": "final2",
+      "gate": true,
+      "reason": "",
+      "fidelity": 5,
+      "naturalness": 5,
+      "argument": 5,
+      "fit": 5
+    },
+    "T02": {
+      "variant": "raw",
+      "gate": false,
+      "reason": "Adds unsupported inferential detail: 'Each normalized value was thus derived from its own specimen's baseline reading and the corresponding logged resistance alone' and 'reported without temperature correction'; also redundant restatement of the 30-min window ('Readings were therefore obtained at one-minute intervals across the full 30-min logging window').",
+      "fidelity": 4,
+      "naturalness": 2,
+      "argument": 3,
+      "fit": 3
+    },
+    "T03": {
+      "variant": "academic",
+      "gate": true,
+      "reason": "",
+      "fidelity": 5,
+      "naturalness": 5,
+      "argument": 5,
+      "fit": 5
+    },
+    "T04": {
+      "variant": "unaveraged2",
+      "gate": true,
+      "reason": "",
+      "fidelity": 5,
+      "naturalness": 5,
+      "argument": 5,
+      "fit": 5
+    },
+    "T05": {
+      "variant": "humanizer",
+      "gate": false,
+      "reason": "Adds unsupported causal rationales not in the brief: 'Because each reading is referenced to its own specimen's baseline' and 'because the normalization is undefined for them'; also adds 'the temperature record was not used to correct them'.",
+      "fidelity": 3,
+      "naturalness": 4,
+      "argument": 3,
+      "fit": 4
+    }
+  }
+}

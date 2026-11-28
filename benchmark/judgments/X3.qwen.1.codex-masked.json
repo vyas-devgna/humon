@@ -1,0 +1,29 @@
+{
+  "id": "X3",
+  "split": "anchor-transfer",
+  "actual_models": [
+    "current Codex session"
+  ],
+  "generator": "qwen",
+  "repeat": "1",
+  "entries": {
+    "T1": {
+      "variant": "local-anchors",
+      "gate": false,
+      "fidelity": 4,
+      "naturalness": 3,
+      "argument": 3,
+      "fit": 4,
+      "reason": "Recasts the scoped change to a check-in reminder as a policy adjustment, omitting the actual reminder from the account of what changed."
+    },
+    "T2": {
+      "variant": "local-raw",
+      "gate": false,
+      "fidelity": 2,
+      "naturalness": 4,
+      "argument": 3,
+      "fit": 3,
+      "reason": "Calls the change the implementation of a reminder, implies a possible positive effect and omits Greene's fictional status."
+    }
+  }
+}

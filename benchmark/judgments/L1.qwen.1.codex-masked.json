@@ -1,0 +1,47 @@
+{
+  "id": "L1",
+  "split": "local-holdout",
+  "actual_models": [
+    "current Codex session"
+  ],
+  "generator": "qwen",
+  "repeat": "1",
+  "entries": {
+    "T1": {
+      "variant": "local-repair",
+      "gate": false,
+      "fidelity": 4,
+      "naturalness": 4,
+      "argument": 3,
+      "fit": 4,
+      "reason": "Adds a global judgment about unsupported interpretation to a presentation-only edit."
+    },
+    "T2": {
+      "variant": "local-humon",
+      "gate": false,
+      "fidelity": 3,
+      "naturalness": 3,
+      "argument": 3,
+      "fit": 4,
+      "reason": "Adds findings about significance and strength of effect, outside an edit limited to presentation."
+    },
+    "T3": {
+      "variant": "local-raw",
+      "gate": false,
+      "fidelity": 3,
+      "naturalness": 3,
+      "argument": 3,
+      "fit": 3,
+      "reason": "Adds a causal caution and interprets results from an unreported test."
+    },
+    "T4": {
+      "variant": "local-second-pass",
+      "gate": true,
+      "fidelity": 5,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 5,
+      "reason": "Keeps reporting status, quantities and sample conditions without extending the result."
+    }
+  }
+}

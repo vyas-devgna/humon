@@ -1,0 +1,15 @@
+{
+  "id": "H5",
+  "split": "holdout",
+  "variant": "academic",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 1953,
+  "attempt": 1,
+  "instruction_sha256": "71e869538b124aec9ad1dca09d0b1ced47381057487cda761003d7d073b486f4",
+  "prompt_sha256": "e75bb39fdd78b1fac717b9bfc16dbb5446806f7e2fc61e77e217cb2af58347a2",
+  "text": "The argument shows that publicity and answerability come apart. A rule can be fully public and still resist informed challenge when its decisions come without grounds. The passenger denied a fare exception can read the rule but cannot tell why it applies to them without a reason. In this case, then, a reason is necessary for informed challenge. The argument does not settle whether every policy must supply reasons for its applications. That question remains open, and the case examined here supports only the narrower claim: where a decision is made under a public rule, withholding its grounds leaves the affected person unable to contest the application in an informed way. Publicity of the rule is therefore not sufficient for answerability."
+}

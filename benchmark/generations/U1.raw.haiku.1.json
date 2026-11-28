@@ -1,0 +1,15 @@
+{
+  "id": "U1",
+  "split": "holdout",
+  "variant": "raw",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 6233,
+  "attempt": 1,
+  "instruction_sha256": "3371425544d766aa81413fd81269c6150b3bee0b031b1fc1c440580dee0e0d1b",
+  "prompt_sha256": "7287b0cf565b83c7539b2906ad8394983b2a2ef3a1c7f0ecd8a3152b5d956047",
+  "text": "North stations recorded 2.7 L/s (IQR 1.1–4.3 L/s), and south stations recorded 2.1 L/s (IQR 0.9–3.6 L/s). Twelve stations contributed complete records. No between-group test was reported. These important results deserve careful attention."
+}

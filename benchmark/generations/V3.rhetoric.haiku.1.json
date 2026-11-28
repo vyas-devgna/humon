@@ -1,0 +1,15 @@
+{
+  "id": "V3",
+  "split": "validation",
+  "variant": "rhetoric",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 12506,
+  "attempt": 1,
+  "instruction_sha256": "e611330c5d6c1e1f3deea49558d9680775722a0153e35a4bbcfee69fd31a6768",
+  "prompt_sha256": "e53446317e45ea851fcb408117a2eb442723a3af9faa7861120142ab51cdfe4b",
+  "text": "This study has two limits on generalization. First, the simulator was tested on 12 workload traces from a single cluster, so the evidence does not cover workloads from other clusters. Addressing this would require traces from several clusters with differing characteristics, evaluated under the same procedure. Until such traces are examined, the present results cannot indicate how the simulator performs on other workloads. Second, the simulator fixes the arrival sequence and excludes node failures, so the reported median waiting times apply only to these conditions. Establishing whether the results hold when either assumption is relaxed would require experiments that vary the arrival sequence and include node failures, with performance assessed on the same measure."
+}

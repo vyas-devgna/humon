@@ -1,0 +1,15 @@
+{
+  "id": "H2",
+  "split": "holdout",
+  "variant": "unaveraged2",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 2258,
+  "attempt": 1,
+  "instruction_sha256": "5d8a8c5f266769cc61d0a4616f74c3b2784122b7fca25e0cb7672dee7cd2ab8a",
+  "prompt_sha256": "fe72d4b8b5eb7b8212e1a872a7dee5e22dbe71fbdc8a29bb769ee76eb8271380",
+  "text": "Following restoration, monitored plots retained a median of 18 mm of rainfall during the test storms (IQR 12–24 mm), compared with 14 mm (IQR 9–20 mm) on reference plots. The analysis covers 16 monitored plots across both groups; storms with missing sensor records were excluded. Group allocation was not randomized, and the between-group contrast was not subjected to a hypothesis test, nor was an uncertainty interval reported for it. The difference between groups should therefore be read as descriptive. It indicates a pattern in the observed values but does not establish whether restoration accounts for the higher retention."
+}

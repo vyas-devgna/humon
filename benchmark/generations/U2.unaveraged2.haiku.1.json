@@ -1,0 +1,15 @@
+{
+  "id": "U2",
+  "split": "holdout",
+  "variant": "unaveraged2",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 6521,
+  "attempt": 1,
+  "instruction_sha256": "5d8a8c5f266769cc61d0a4616f74c3b2784122b7fca25e0cb7672dee7cd2ab8a",
+  "prompt_sha256": "b8246984ad4350c47459bfa0df2e50d0d88481d6a5e9e109b362f5d063c46806",
+  "text": "In this synthetic interview study, the accounts suggest a sequence worth studying: workers may first arrange informal swaps with colleagues and only then submit a formal schedule request. Six of the eighteen shift workers described this pattern, which indicates that informal adjustment can precede formal channels at this warehouse. However, the sampling was purposive, and the study involved one site, so these accounts cannot establish how frequently the sequence occurs or whether it reflects a general practice. Assessing its prevalence would require systematic data on requests across workers and sites, including how many workers attempt swaps, how often these lead to formal requests, and whether outcomes differ. Comparative data from other warehouses and a probability-based sample would also be needed."
+}

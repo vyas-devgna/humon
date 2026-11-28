@@ -1,0 +1,15 @@
+{
+  "id": "H5",
+  "split": "holdout",
+  "variant": "humanizer",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 5122,
+  "attempt": 1,
+  "instruction_sha256": "9a06c8c4359b80aeb3b5c1f9cc971505d8273560e975af0cfabdd88ccece59b6",
+  "prompt_sha256": "e75bb39fdd78b1fac717b9bfc16dbb5446806f7e2fc61e77e217cb2af58347a2",
+  "text": "A public rule can still be difficult to challenge when its decisions come with no grounds. This essay separates the publicity of a rule from answerability for its application. A passenger refused a fare exception can read the rule, yet cannot tell why it covers their case without a reason. In that situation, the argument claims, a reason is necessary for an informed challenge. The argument does not settle whether every policy must give reasons in every case, and it leaves that question open. Its scope is limited to cases like the fare exception, where the rule is public but the application goes unexplained."
+}

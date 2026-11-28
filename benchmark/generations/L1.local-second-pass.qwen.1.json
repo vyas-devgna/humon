@@ -1,0 +1,16 @@
+{
+  "id": "L1",
+  "split": "local-holdout",
+  "variant": "local-second-pass",
+  "model_alias": "qwen",
+  "repeat": "1",
+  "actual_models": [
+    "Qwen3-4B-Instruct-2507-Q4_K_M"
+  ],
+  "model_revision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+  "seed": 43265,
+  "temperature": 0.0,
+  "instruction_sha256": "317eeafa5fcd177d8ce44118133b090d663a940a7396cfc4aad1279fe75399e4",
+  "prompt_sha256": "8bdcce869c711f7e71def24a64cf04c1ede1cb4462deb85d051285935218a5a5",
+  "text": "In Branch X, the recorded figure was 8 minutes (IQR 6–10 minutes), and in Branch Y it was 7 minutes (IQR 5–9 minutes). The source does not specify the summary statistic used to report these values. Staffing conditions were not randomized, and no interval estimate or hypothesis test is provided for the difference between the two branches."
+}

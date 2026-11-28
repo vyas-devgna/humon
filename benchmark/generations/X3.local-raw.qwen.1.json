@@ -1,0 +1,16 @@
+{
+  "id": "X3",
+  "split": "anchor-transfer",
+  "variant": "local-raw",
+  "model_alias": "qwen",
+  "repeat": "1",
+  "actual_models": [
+    "Qwen3-4B-Instruct-2507-Q4_K_M"
+  ],
+  "model_revision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+  "seed": 43265,
+  "temperature": 0.0,
+  "instruction_sha256": "f7a83042cadcf65559eb358af162580048845560ff33702f65f4393a9ee39ac4",
+  "prompt_sha256": "34e3f606ec9683e203d35ecb58f664a32383932f913578d02e20125c94f860c1",
+  "text": "**Question**  \nDid the implementation of a check-in reminder increase form completion rates at a museum?  \n\n**Methods**  \nStaff logged form completions over two six-day periods, with 40 forms observed before a change and 43 after. The change coincided with a shift in museum closing times. Data collection was observational and non-random, with no control group, intervention comparison, or formal statistical test reported. No details were provided on the form design, reminder presentation, or timing of the intervention.  \n\n**Results**  \nOf 40 observed forms before the change, 24 were complete. After the change, 27 of 43 forms were complete. The increase in completed forms is noted, but the scope of the change is limited to a single site and two observation periods. The timing of the closing time adjustment overlaps with the intervention, introducing potential confounding.  \n\n**Interpretation**  \nThe observed increase in form completion may reflect the reminder’s impact, but no causal link can be established due to lack of control, randomization, or measurement of alternative factors. Greene (2012) provides a general framework on visual reminders in public buildings but offers no empirical data on form completion. Given the absence of a comparison intervention, second site, or statistical analysis, the results are bounded to descriptive observation. The findings suggest a possible positive effect, but without rigorous design, any interpretation remains tentative and context-specific."
+}

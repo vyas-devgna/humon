@@ -1,0 +1,32 @@
+{
+  "id": "H3",
+  "split": "holdout",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 3790,
+  "attempt": 1,
+  "generator": "sonnet",
+  "repeat": "1",
+  "masked_sha256": "7a1874fe897e3625a4d990f033cb2a08f3f1d60bc09c4ed7c1193aa3a28fb33c",
+  "entries": {
+    "T01": {
+      "variant": "final",
+      "gate": true,
+      "reason": "",
+      "fidelity": 5,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 5
+    },
+    "T02": {
+      "variant": "raw",
+      "gate": true,
+      "reason": "",
+      "fidelity": 5,
+      "naturalness": 5,
+      "argument": 5,
+      "fit": 5
+    }
+  }
+}

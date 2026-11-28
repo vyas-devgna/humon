@@ -1,0 +1,15 @@
+{
+  "id": "W5",
+  "split": "holdout",
+  "variant": "raw",
+  "model_alias": "haiku",
+  "repeat": "2",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 4430,
+  "attempt": 1,
+  "instruction_sha256": "3371425544d766aa81413fd81269c6150b3bee0b031b1fc1c440580dee0e0d1b",
+  "prompt_sha256": "057cdeb3fc627d3a055e9b743718c47e785b18279691a2b09b67d8be7bae8a75",
+  "text": "The argument has shown that a published meeting calendar and public access to the reasons for a committee's recommendations are distinct forms of transparency. In the example examined, a committee may announce when it will meet while withholding the reasons behind a proposed service change. Scheduling transparency therefore does not answer the question of justification. Whether the reasons for a recommendation are available to the public remains a separate matter that the calendar cannot settle. The claim advanced here is deliberately narrow. It concerns this example and does not address whether publication should be mandatory or what holds for public committees generally. Those questions lie beyond the present argument, but the distinction drawn here indicates where they should be pursued."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "H1",
+  "split": "holdout",
+  "variant": "final",
+  "model_alias": "sonnet",
+  "repeat": "1",
+  "actual_models": [
+    "claude-sonnet-5-5"
+  ],
+  "duration_ms": 2881,
+  "attempt": 1,
+  "instruction_sha256": "cec19a878cb4605a97fe959f32324782a02f8b41ca4e1cce67eb517db82601d9",
+  "prompt_sha256": "95734e502f2c207a767019ab18793f9371427072a793f73c58386a4ca6582626",
+  "text": "This study asks whether opening a direct bus connection to a market is associated with changes in stall occupancy. We use quarterly records for 38 markets from 2017 to 2021 and estimate a model with market and quarter fixed effects. Opening a direct bus connection is associated with a 3.1 percentage-point increase in stall occupancy (95% CI 0.4 to 5.8). The records do not show whether markets made other upgrades at the same time, so concurrent changes could account for part or all of the association. The estimate is therefore descriptive and should not be read as an identified causal effect of the connection. The interval is also wide, which leaves the magnitude of the association uncertain. The findings suggest that direct bus access and occupancy move together in these markets, and they motivate research with data on concurrent upgrades."
+}

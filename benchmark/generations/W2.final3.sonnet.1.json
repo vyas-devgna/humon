@@ -1,0 +1,15 @@
+{
+  "id": "W2",
+  "split": "holdout",
+  "variant": "final3",
+  "model_alias": "sonnet",
+  "repeat": "1",
+  "actual_models": [
+    "claude-sonnet-5-5"
+  ],
+  "duration_ms": 2349,
+  "attempt": 1,
+  "instruction_sha256": "618c90355bd956d2591c370b07f37f1a7c69b444221afb3a6db71afb08738d80",
+  "prompt_sha256": "b51ff77b0b83aaefcaadbf3050c74a31178afca9e9fad89ea71f889181c698e0",
+  "text": "Version A handled 57 of 60 test inputs, and version B handled 54 of 60. Both versions were run on the same 60 inputs, so the two counts come from an identical test set.\n\nThe evaluation covered only these 60 inputs; input that was not tested lies outside it, and the results say nothing about how either version behaves on such input. The report gives no uncertainty measure for either count. It also provides no estimate of failure rates in production, so the counts should not be read as a forecast of reliability in deployment. No difference between the versions is computed here, because the report does not supply one and any figure derived from these counts would go beyond what the evaluation establishes."
+}

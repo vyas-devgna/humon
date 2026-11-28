@@ -1,0 +1,15 @@
+{
+  "id": "W5",
+  "split": "holdout",
+  "variant": "final3",
+  "model_alias": "sonnet",
+  "repeat": "1",
+  "actual_models": [
+    "claude-sonnet-5-5"
+  ],
+  "duration_ms": 2756,
+  "attempt": 1,
+  "instruction_sha256": "618c90355bd956d2591c370b07f37f1a7c69b444221afb3a6db71afb08738d80",
+  "prompt_sha256": "057cdeb3fc627d3a055e9b743718c47e785b18279691a2b09b67d8be7bae8a75",
+  "text": "The example of the advisory committee shows that publishing a meeting calendar and disclosing the reasons for a recommendation are separate matters. A committee may announce when it will meet, so that the public knows the schedule of its deliberations, while withholding the reasons behind a proposed service change. In that case the public can learn when the committee acts but not why it recommends what it does. Scheduling transparency, then, leaves a distinct question about justification unanswered. This conclusion is deliberately narrow. The argument does not claim that committees must publish their reasons, and it does not extend to all public committees. It establishes only that, in this example, access to a calendar cannot stand in for access to reasons."
+}

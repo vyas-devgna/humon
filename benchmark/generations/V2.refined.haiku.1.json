@@ -1,0 +1,15 @@
+{
+  "id": "V2",
+  "split": "validation",
+  "variant": "refined",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 4471,
+  "attempt": 1,
+  "instruction_sha256": "505239c84383d570453446de765bfbcf34a5dff66ab958d1818b0cc684fcbe67",
+  "prompt_sha256": "253b6507af636ed250e63af4ca0fc0f8191702089484a1518dccff9845e6ca0a",
+  "text": "Rail timetables and newspaper complaints offer different views of the same connections in 1912. The annotated timetable records the connections that were scheduled. Six complaints published in the local paper in February 1912 describe transfers that were missed. Read together, the two sources raise the question of how far planned connections matched those experienced by passengers. The comparison can show that, at least in these cases, scheduled connections were not always made in practice. It cannot show how often this happened. The newspaper is a selective record, and six complaints do not provide a rate or a measure of frequency. The sources therefore frame the relation between plan and experience as a question to be examined, not a finding to be assumed."
+}

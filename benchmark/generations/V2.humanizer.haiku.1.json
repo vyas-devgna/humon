@@ -1,0 +1,15 @@
+{
+  "id": "V2",
+  "split": "validation",
+  "variant": "humanizer",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 6252,
+  "attempt": 1,
+  "instruction_sha256": "9a06c8c4359b80aeb3b5c1f9cc971505d8273560e975af0cfabdd88ccece59b6",
+  "prompt_sha256": "253b6507af636ed250e63af4ca0fc0f8191702089484a1518dccff9845e6ca0a",
+  "text": "The annotated 1912 rail timetable records the connections a railway intended to offer passengers. Six complaints published in the local paper in February 1912 describe transfers that were missed. Read together, the two sources raise a question about how planned rail connections related to the connections travelers actually experienced. The timetable shows what was scheduled, and the complaints show that at least some scheduled transfers did not work in practice. The comparison can support a claim that such failures occurred and what they looked like from the passenger's side. It cannot establish how often transfers failed, because the newspaper is a selective record and six complaints do not measure the full pattern of service. Any estimate of frequency would need evidence the sources do not provide, so this introduction leaves that question open."
+}

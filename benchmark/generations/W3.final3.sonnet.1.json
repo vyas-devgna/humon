@@ -1,0 +1,15 @@
+{
+  "id": "W3",
+  "split": "holdout",
+  "variant": "final3",
+  "model_alias": "sonnet",
+  "repeat": "1",
+  "actual_models": [
+    "claude-sonnet-5-5"
+  ],
+  "duration_ms": 2856,
+  "attempt": 1,
+  "instruction_sha256": "618c90355bd956d2591c370b07f37f1a7c69b444221afb3a6db71afb08738d80",
+  "prompt_sha256": "c1f1ac678737e7f413d9e61268d05d00c21f3eb9b3c6773620ccc3e13f99b569",
+  "text": "In this classroom observation at one college, 19 of the 29 students who had access to the hints panel opened it, and seven of those 19 reopened it. Reopening shows that some students returned to the resource more than once during the tutorial. It does not show why they returned or whether the hints helped them. A student might have reopened the panel because the first hint clarified a step, because it did not, or for a reason unrelated to understanding. The logs record actions, not comprehension, so the observation supports a claim about use and nothing stronger. Studying comprehension would require complementary evidence, such as students' own accounts of how they used the hints or measures of what they understood. Any such work is prospective, and this observation, limited to one college, cannot settle it."
+}

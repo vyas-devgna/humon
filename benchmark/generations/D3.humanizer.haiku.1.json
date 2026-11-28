@@ -1,0 +1,15 @@
+{
+  "id": "D3",
+  "split": "development",
+  "variant": "humanizer",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 6921,
+  "attempt": 1,
+  "instruction_sha256": "9a06c8c4359b80aeb3b5c1f9cc971505d8273560e975af0cfabdd88ccece59b6",
+  "prompt_sha256": "36ec9ab5ebf06758af611e42e455174e4833c836b2e92b52b0f3b85ea4e70a3b",
+  "text": "Readings of the 1896 novella *The Empty Chair* diverge on the meaning of its recurring door imagery. Vale (2018) reads the doors as an external threat and focuses on the ending to support that view. Quill (2021) treats the same imagery as internal uncertainty, arguing that perception is constrained by a first-person narrator, and concentrates on the first two chapters. Part of the disagreement may come from the textual evidence each critic weighs most heavily: a reading anchored in the ending and one anchored in the opening chapters start from different passages. Set side by side, the two accounts show how the choice of evidence can shape an interpretation of the same image. The comparison leaves open which reading better accounts for the novella as a whole."
+}

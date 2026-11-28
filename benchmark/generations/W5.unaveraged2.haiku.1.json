@@ -1,0 +1,15 @@
+{
+  "id": "W5",
+  "split": "holdout",
+  "variant": "unaveraged2",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 2683,
+  "attempt": 1,
+  "instruction_sha256": "5d8a8c5f266769cc61d0a4616f74c3b2784122b7fca25e0cb7672dee7cd2ab8a",
+  "prompt_sha256": "057cdeb3fc627d3a055e9b743718c47e785b18279691a2b09b67d8be7bae8a75",
+  "text": "Published meeting calendars establish when an advisory committee will convene, and in this case that fact is settled by publication. It does not establish why the committee recommends a proposed service change. A committee may therefore satisfy scheduling transparency while withholding the reasons that justify its recommendation. The narrow lesson of the example is that these are separate questions. Knowing the meeting dates answers the first; it leaves the second open. Nothing in this argument requires that all public committees publish their reasons, nor that publication of any kind be mandatory. The claim is limited to the example at hand: scheduling transparency, however complete, does not by itself supply public access to the justification for a recommendation, and that justification must be assessed on its own terms."
+}

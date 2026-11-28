@@ -1,0 +1,15 @@
+{
+  "id": "D1",
+  "split": "development",
+  "variant": "raw",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 3999,
+  "attempt": 1,
+  "instruction_sha256": "3371425544d766aa81413fd81269c6150b3bee0b031b1fc1c440580dee0e0d1b",
+  "prompt_sha256": "460f0782238c091cf07be69f063d3c6efcd0fe459d52cf3653dc17053cd6d62e",
+  "text": "The pilot suggests that extending Saturday hours may have shifted when residents visited more than how many came. Across eight matched weeks, the evening share of Saturday visits at the two extension branches rose from 11% to 19%, while total Saturday visits remained approximately stable. This pattern is consistent with a timing effect, but it cannot establish causation with confidence. Sites self-selected into the change, so branch differences may reflect preexisting characteristics. Door sensors also cannot identify repeat visitors, so the data cannot show whether the same residents changed their habits or whether different people arrived in the evening. Visit totals answer questions about overall reach and demand, whereas visit timing answers questions about who can access the service and when, which matters most for residents with weekday work commitments."
+}

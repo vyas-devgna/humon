@@ -1,0 +1,16 @@
+{
+  "id": "L1",
+  "split": "local-holdout",
+  "variant": "local-humon",
+  "model_alias": "qwen",
+  "repeat": "1",
+  "actual_models": [
+    "Qwen3-4B-Instruct-2507-Q4_K_M"
+  ],
+  "model_revision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+  "seed": 43265,
+  "temperature": 0.0,
+  "instruction_sha256": "53f886f099989046d329728db69ae868c54f74d1a5d2615bc57e1b005fad1714",
+  "prompt_sha256": "ca6d1fabed7862fae1ee90428f011a4aacc663f09ae80474de673bc37df47718",
+  "text": "In Branch X, the recorded figure was 8 minutes (IQR 6–10 minutes), and in Branch Y it was 7 minutes (IQR 5–9 minutes). The source does not specify the summary statistic used to report these values. Staffing conditions were not randomized, and no interval estimate or hypothesis test is provided for the difference between the two branches. Therefore, any interpretation of the observed difference cannot establish statistical significance or the strength of the effect. The reported values are descriptive only and do not support a conclusion about the relative performance or impact of the conditions in the two branches."
+}

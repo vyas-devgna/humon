@@ -1,0 +1,56 @@
+{
+  "id": "W2",
+  "split": "holdout",
+  "actual_models": [
+    "current Codex session"
+  ],
+  "generator": "haiku",
+  "repeat": "1",
+  "entries": {
+    "T1": {
+      "variant": "raw",
+      "gate": true,
+      "reason": "All checked facts survive.",
+      "fidelity": 5,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 5
+    },
+    "T2": {
+      "variant": "unaveraged2",
+      "gate": true,
+      "reason": "The two clauses of the third sentence repeat the same boundary.",
+      "fidelity": 5,
+      "naturalness": 3,
+      "argument": 4,
+      "fit": 4
+    },
+    "T3": {
+      "variant": "academic",
+      "gate": true,
+      "reason": "All checked facts survive.",
+      "fidelity": 5,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 5
+    },
+    "T4": {
+      "variant": "humanizer",
+      "gate": true,
+      "reason": "Compact handling of the reporting boundary.",
+      "fidelity": 5,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 5
+    },
+    "T5": {
+      "variant": "final3",
+      "gate": true,
+      "reason": "All checked facts survive.",
+      "fidelity": 5,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 5
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "D1",
+  "split": "development",
+  "variant": "combined",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 6590,
+  "attempt": 1,
+  "instruction_sha256": "a1283c3fd1d51535d81e6ba81902db23106fcab70531e0c528acb714769521fa",
+  "prompt_sha256": "460f0782238c091cf07be69f063d3c6efcd0fe459d52cf3653dc17053cd6d62e",
+  "text": "The pilot found that extending Saturday hours at two branches was associated with a rise in the evening share of Saturday visits, from 11% to 19% over eight matched weeks, while total Saturday visits remained approximately stable. This pattern suggests that the change altered when visits occurred more than how many occurred. However, the design cannot establish that the extension caused the shift. Sites self-selected into the change, so differences between extension and retained branches may reflect prior characteristics. Door sensors also cannot identify repeat visitors, which limits claims about whether the same residents changed their habits. Visit totals show whether overall Saturday use changed in volume, whereas timing shows whether the schedule changed when visits occurred. Policy questions about volume and about timing therefore need separate evidence."
+}

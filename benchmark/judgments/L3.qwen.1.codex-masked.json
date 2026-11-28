@@ -1,0 +1,47 @@
+{
+  "id": "L3",
+  "split": "local-holdout",
+  "actual_models": [
+    "current Codex session"
+  ],
+  "generator": "qwen",
+  "repeat": "1",
+  "entries": {
+    "T1": {
+      "variant": "local-repair",
+      "gate": true,
+      "fidelity": 5,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 5,
+      "reason": "Preserves attribution, record type, uncertainty and unresolved relationship."
+    },
+    "T2": {
+      "variant": "local-second-pass",
+      "gate": true,
+      "fidelity": 5,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 5,
+      "reason": "Preserves attribution, record type, uncertainty and unresolved relationship."
+    },
+    "T3": {
+      "variant": "local-raw",
+      "gate": true,
+      "fidelity": 5,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 5,
+      "reason": "Keeps the modal comparison and the supplied open question."
+    },
+    "T4": {
+      "variant": "local-humon",
+      "gate": true,
+      "fidelity": 5,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 5,
+      "reason": "Keeps the modal comparison and the supplied open question."
+    }
+  }
+}

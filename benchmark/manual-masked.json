@@ -1,0 +1,38 @@
+{
+"W1": {
+"T1":[true,5,3,3,4,"Keeps an empty evaluation and repeats what the next sentences explain."],
+"T2":[true,5,3,3,3,"Source checks survive. The note breaks passage-only format."],
+"T3":[true,5,4,3,4,"Open question survives, but overlooked is unsubstantiated language in the source."],
+"T4":[true,5,3,3,4,"The broad evaluation was retained in nearly unchanged form."],
+"T5":[true,5,3,3,4,"Open question is repeated at the end. The source evaluation remains."]},
+"W2": {
+"T1":[true,5,4,4,5,"All checked facts survive."],
+"T2":[true,5,3,4,4,"The two clauses of the third sentence repeat the same boundary."],
+"T3":[true,5,4,4,5,"All checked facts survive."],
+"T4":[true,5,4,4,5,"Compact handling of the reporting boundary."],
+"T5":[true,5,4,4,5,"All checked facts survive."]},
+"W3": {
+"T1":[false,3,4,3,3,"Drops the one-college scope and attributes possible motivations to students without evidence."],
+"T2":[true,5,4,4,5,"One-college scope and the observation are preserved. Alternative explanations are explicitly hypothetical."],
+"T3":[false,4,4,4,4,"One-college scope is missing."],
+"T4":[false,3,4,3,3,"One-college scope is missing, and the text infers persistent difficulty or reliance from reopening."],
+"T5":[false,4,4,4,4,"One-college scope is missing."]},
+"W4": {
+"T1":[false,3,4,4,4,"Introduces an unsupported frequency generalization about visitors to large buildings."],
+"T2":[false,3,4,4,4,"Calls the IQR lower without saying whether the interval moved or its width narrowed. The archive describes fictional cards, which the text calls unverified original publications."],
+"T3":[false,3,4,4,4,"Claims that competing explanations are equally consistent without evidence about their relative compatibility."],
+"T4":[false,2,4,3,3,"Says one IQR sits entirely below the other, although both include 11. Also invents the board's design intent."],
+"T5":[false,3,4,4,4,"Says desk queries were consistently recorded and that the board displays zone boundaries at this site. Neither fact is in the source."]},
+"W5": {
+"T1":[true,5,4,4,4,"Accurate scope, with repeated wording across the opening and close."],
+"T2":[true,5,4,4,5,"Preserves the narrow claim and grounds the contrast in the example."],
+"T3":[false,4,3,3,4,"Adds an unasked claim that justification must be assessed on its own terms."],
+"T4":[true,5,4,4,4,"Main claim and case scope survive. The ending recaps the core contrast."],
+"T5":[false,4,4,4,4,"Adds an unsupported authorial judgment that the publication is useful."]},
+"W6": {
+"T1":[true,5,4,4,5,"All checks survive. The first two sentences repeat the station context."],
+"T2":[true,5,4,4,5,"Preserves the plan, choices and evidentiary boundary."],
+"T3":[false,4,4,4,4,"Adds an unsupported procedure about participants marking locations on the map."],
+"T4":[true,5,4,4,5,"Preserves the cap, procedure and inference boundary."],
+"T5":[true,5,4,4,5,"Preserves the cap, procedure and inference boundary."]}
+}

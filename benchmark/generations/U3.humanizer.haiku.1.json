@@ -1,0 +1,15 @@
+{
+  "id": "U3",
+  "split": "holdout",
+  "variant": "humanizer",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 6249,
+  "attempt": 1,
+  "instruction_sha256": "9a06c8c4359b80aeb3b5c1f9cc971505d8273560e975af0cfabdd88ccece59b6",
+  "prompt_sha256": "1ae137e4385385d364aa5d49aa660f40216b6023fd604eb854566ad8fa153020",
+  "text": "Before the chamber door was closed, a technician recorded a baseline resistance, $R_0$, for each specimen. The sensor then logged the resistance $R_t$ once per minute for 30 min. Because each reading is referenced to its own specimen's baseline, we computed the normalized reading separately for every specimen at every logged time:\n\n$$q_t=(R_t-R_0)/R_0.$$\n\nRecords with $R_0=0$ were left out of the analysis, because the normalization is undefined for them. Chamber temperature was recorded separately. The normalized values were not adjusted for temperature, and the temperature record was not used to correct them."
+}

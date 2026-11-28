@@ -1,0 +1,15 @@
+{
+  "id": "H5",
+  "split": "holdout",
+  "variant": "refined",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 8736,
+  "attempt": 1,
+  "instruction_sha256": "505239c84383d570453446de765bfbcf34a5dff66ab958d1818b0cc684fcbe67",
+  "prompt_sha256": "e75bb39fdd78b1fac717b9bfc16dbb5446806f7e2fc61e77e217cb2af58347a2",
+  "text": "This essay has distinguished the publicity of a rule from answerability for its application. A publicly announced policy can still resist challenge when it gives no grounds for its decisions. The passenger denied a fare exception can read the rule yet cannot determine why it applies to the case without a reason. In this case, then, a reason is necessary for informed challenge. The argument leaves open whether such an obligation should apply in all cases. Publicity of the rule, on this account, does not by itself make challenge informed. The claim is confined to this case, and the essay does not extend it to policies generally."
+}

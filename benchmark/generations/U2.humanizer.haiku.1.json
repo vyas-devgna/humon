@@ -1,0 +1,15 @@
+{
+  "id": "U2",
+  "split": "holdout",
+  "variant": "humanizer",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 6173,
+  "attempt": 1,
+  "instruction_sha256": "9a06c8c4359b80aeb3b5c1f9cc971505d8273560e975af0cfabdd88ccece59b6",
+  "prompt_sha256": "b8246984ad4350c47459bfa0df2e50d0d88481d6a5e9e109b362f5d063c46806",
+  "text": "Six of the eighteen accounts describe informal shift swaps made before a formal request, which suggests a sequence worth studying: workers may first try to arrange a change with colleagues and turn to the formal process only afterward. Because the sampling was purposive and all participants worked at one warehouse, the sequence cannot be treated as typical. Assessing how common it is would require a sample selected to represent the workforce, including workers whose accounts did not mention swaps, along with records of how many swaps occurred and how many formal requests were later approved. Comparing warehouses with different scheduling rules would also show whether the order depends on local practice. Accounts of timing from both groups could help explain whether swaps come first because they succeed more often or because workers reach for them first."
+}

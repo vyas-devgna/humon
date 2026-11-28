@@ -1,0 +1,16 @@
+{
+  "id": "X2",
+  "split": "anchor-transfer",
+  "variant": "local-raw",
+  "model_alias": "qwen",
+  "repeat": "1",
+  "actual_models": [
+    "Qwen3-4B-Instruct-2507-Q4_K_M"
+  ],
+  "model_revision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+  "seed": 43265,
+  "temperature": 0.0,
+  "instruction_sha256": "f7a83042cadcf65559eb358af162580048845560ff33702f65f4393a9ee39ac4",
+  "prompt_sha256": "404b82b431071fd05ccc77e2c653f83c81f06407538b9cd14aafa253c1ece350",
+  "text": "Patel (2014) examines revisions to the first scene of *The Long Hour*, focusing on the dual mention of a clock. Bell (2020) turns to the third scene, where the clock is visually present but not explicitly referenced. These insightful analyses highlight the imaginative artistry of the playwright. Despite their distinct focal points, the studies operate across different scenes, leaving unresolved the question of whether references to the clock and its visual presence evolve independently."
+}

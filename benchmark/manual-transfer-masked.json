@@ -1,0 +1,11 @@
+{
+"X1":{
+"T1":[false,3,3,3,3,"Infers consistent demand and participant preferences from totals observed over four days. Adds a causal aim outside the study."],
+"T2":[true,5,4,4,5,"Preserves the site, counts and identification limit. Additional data collection remains prospective."]},
+"X2":{
+"T1":[true,5,3,3,4,"The original open question and source facts survive. Filler is retained and an unnecessary process statement is added."],
+"T2":[true,5,4,4,4,"The original open question and attribution are preserved. The source's generic evaluation was retained."]},
+"X3":{
+"T1":[false,4,3,3,4,"Recasts the scoped change to a check-in reminder as a policy adjustment, omitting the actual reminder from the account of what changed."],
+"T2":[false,2,4,3,3,"Calls the change the implementation of a reminder, implies a possible positive effect and omits Greene's fictional status."]}
+}

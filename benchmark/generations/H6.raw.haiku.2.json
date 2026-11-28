@@ -1,0 +1,15 @@
+{
+  "id": "H6",
+  "split": "holdout",
+  "variant": "raw",
+  "model_alias": "haiku",
+  "repeat": "2",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 7604,
+  "attempt": 1,
+  "instruction_sha256": "3371425544d766aa81413fd81269c6150b3bee0b031b1fc1c440580dee0e0d1b",
+  "prompt_sha256": "0dedeac5c133cf26593ed2ba9fa309d69f6021842a1baad64323f1718ad0aef6",
+  "text": "Park (2019) finds better short-term recall when readers label notes by topic during one supervised session. Idris (2022) reports no difference in retrieval success between topic labels and chronological labels after four weeks in ordinary course work. Taken together, these findings highlight the multifaceted nature of annotation in contemporary learning environments and provide nuanced insights into how labeling strategies may function under different conditions. The two studies differ in their outcomes, follow-up intervals, and settings. Because of these differences, their estimates should not be treated as direct replications of one another. Instead, the contrast between a single supervised session and a four-week period of ordinary coursework suggests that a benefit observed in one context may not carry over to another. Neither study alone therefore establishes how topic-based labeling performs across learning situations."
+}

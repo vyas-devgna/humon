@@ -1,0 +1,29 @@
+{
+  "id": "X1",
+  "split": "anchor-transfer",
+  "actual_models": [
+    "current Codex session"
+  ],
+  "generator": "qwen",
+  "repeat": "1",
+  "entries": {
+    "T1": {
+      "variant": "local-raw",
+      "gate": false,
+      "fidelity": 3,
+      "naturalness": 3,
+      "argument": 3,
+      "fit": 3,
+      "reason": "Infers consistent demand and participant preferences from totals observed over four days. Adds a causal aim outside the study."
+    },
+    "T2": {
+      "variant": "local-anchors",
+      "gate": true,
+      "fidelity": 5,
+      "naturalness": 4,
+      "argument": 4,
+      "fit": 5,
+      "reason": "Preserves the site, counts and identification limit. Additional data collection remains prospective."
+    }
+  }
+}

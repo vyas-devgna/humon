@@ -1,0 +1,15 @@
+{
+  "id": "V1",
+  "split": "validation",
+  "variant": "unaveraged2",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 4659,
+  "attempt": 1,
+  "instruction_sha256": "5d8a8c5f266769cc61d0a4616f74c3b2784122b7fca25e0cb7672dee7cd2ab8a",
+  "prompt_sha256": "f40f4921a8c12a281613e5a59b333061ae4485f711490e276bc88e00512b0439",
+  "text": "In the prespecified adjusted model, the estimated coefficient was 0.42 (95% CI −0.08 to 0.92; n = 64). The point estimate is positive, but its confidence interval includes zero, so the estimate and the interval should be read for different purposes. The estimate gives the single best value, while the interval shows the range of values compatible with the data. In an exploratory analysis excluding four influential observations, the estimate was 0.31 (95% CI −0.12 to 0.74). Both estimates refer to a one-unit increase in the standardized exposure, expressed on the study's original outcome scale."
+}

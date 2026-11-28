@@ -1,0 +1,15 @@
+{
+  "id": "V3",
+  "split": "validation",
+  "variant": "raw",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 4282,
+  "attempt": 1,
+  "instruction_sha256": "3371425544d766aa81413fd81269c6150b3bee0b031b1fc1c440580dee0e0d1b",
+  "prompt_sha256": "e53446317e45ea851fcb408117a2eb442723a3af9faa7861120142ab51cdfe4b",
+  "text": "The simulator was tested on 12 workload traces from a single cluster, so its reported behavior may not transfer to workloads with different job mixes, scales, or operating practices. Establishing generalization would require traces collected from multiple clusters with differing characteristics. Second, the simulator fixes the arrival sequence and excludes node failures. Scheduling outcomes may depend on arrival timing and on capacity lost during failures, so the results do not establish performance under variable arrivals or failure-prone operation. Addressing this limit would require experiments that vary the arrival sequence and enable node failures, with median waiting time reported under each condition."
+}

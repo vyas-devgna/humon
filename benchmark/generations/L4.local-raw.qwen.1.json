@@ -1,0 +1,16 @@
+{
+  "id": "L4",
+  "split": "local-holdout",
+  "variant": "local-raw",
+  "model_alias": "qwen",
+  "repeat": "1",
+  "actual_models": [
+    "Qwen3-4B-Instruct-2507-Q4_K_M"
+  ],
+  "model_revision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+  "seed": 43265,
+  "temperature": 0.0,
+  "instruction_sha256": "f7a83042cadcf65559eb358af162580048845560ff33702f65f4393a9ee39ac4",
+  "prompt_sha256": "2901a2ec83b0d611b587c03f57d7be875fd9d87fb18368fa004cd395e893baf0",
+  "text": "**Introduction**  \nThis report presents a descriptive comparison of search completion times and volumes in a single academic library before and after a revision of its search form. The study focuses on observed changes in search efficiency over a two-week period, using data from completed searches during five open days in each week.\n\n**Methods**  \nData were collected over two consecutive five-day periods: 32 completed searches were recorded in the week prior to the form revision, and 35 were recorded in the week following it. Median time per completed search was 5.2 minutes (interquartile range [IQR] 4.1–6.3) before revision and 4.8 minutes (IQR 3.8–5.9) afterward. The search collection underwent changes during the same week, and failed searches were excluded from analysis. No inferential statistical tests were performed, and no comparison library was included.\n\n**Results**  \nThe number of completed searches increased from 32 to 35, indicating a slight improvement in search volume. Median time per completed search decreased from 5.2 to 4.8 minutes, suggesting a potential improvement in search efficiency. The interquartile ranges indicate consistent variability in search duration, with a modest reduction in the central tendency of completion times.\n\n**Discussion**  \nThe data demonstrate a descriptive trend toward shorter search times post-revision, though no causal interpretation is possible without further analysis. The change in search collection during the observation period introduces potential confounding factors. Mora (2013) provides a fictional account of field labeling in catalog searches without measuring time, while Elmi (2018) offers a fictional comparison of completion rates over a semester in a public library. These sources do not inform the current analysis but highlight the limited scope of existing literature on search form design and performance.\n\n**Limitations**  \nThe study is limited to a single library, lacks a control group or inferential testing, and does not account for changes in search collection or user behavior during the intervention period. The absence of failed search data and the lack of a pre-post control group restrict the ability to draw definitive conclusions about the form revision’s impact."
+}

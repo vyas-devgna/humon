@@ -1,0 +1,15 @@
+{
+  "id": "V2",
+  "split": "validation",
+  "variant": "rhetoric",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 5910,
+  "attempt": 1,
+  "instruction_sha256": "e611330c5d6c1e1f3deea49558d9680775722a0153e35a4bbcfee69fd31a6768",
+  "prompt_sha256": "253b6507af636ed250e63af4ca0fc0f8191702089484a1518dccff9845e6ca0a",
+  "text": "Scheduled connections in 1912 are recorded in an annotated timetable, which states when one service was meant to meet another. In February 1912, the local newspaper published six complaints describing missed transfers. Read together, the two sources raise the question of how closely planned connections matched the connections passengers actually experienced. The newspaper is a selective record, however, and reflects only those failures that were reported and printed. The comparison can therefore show that planned connections could fail in practice and can document specific missed transfers. It cannot show how often such failures occurred, since six published complaints provide no basis for estimating the frequency of missed connections or the reliability of the timetable as a whole."
+}

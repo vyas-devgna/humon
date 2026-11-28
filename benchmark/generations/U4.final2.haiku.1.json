@@ -1,0 +1,15 @@
+{
+  "id": "U4",
+  "split": "holdout",
+  "variant": "final2",
+  "model_alias": "haiku",
+  "repeat": "1",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 11824,
+  "attempt": 1,
+  "instruction_sha256": "e055c6c4834ce982b073cc189decb48f8d05976ef6f1c85413de0bced6c230dd",
+  "prompt_sha256": "e8c5a5f378561d793d44150f274be13b5326234010ba38b68c06032ce50fa65d",
+  "text": "Two studies address half-day absence in the late nineteenth century, from different vantage points. Rios (2007) examined payroll records from 1898 and noted that half-day entries became less common after May. Dunn (2016) studied employee letters from 1899, in which some writers report taking half-days off without recording them. Rios's evidence concerns what was entered, whereas Dunn's concerns what some writers reported doing. The studies use different source types and years, which limits direct comparison. Payroll records and letters might document different practices, so the two accounts should be read together with caution rather than treated as direct corroboration. Their relationship for this period therefore remains open."
+}

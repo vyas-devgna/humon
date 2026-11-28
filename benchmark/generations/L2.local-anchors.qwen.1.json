@@ -1,0 +1,16 @@
+{
+  "id": "L2",
+  "split": "local-holdout",
+  "variant": "local-anchors",
+  "model_alias": "qwen",
+  "repeat": "1",
+  "actual_models": [
+    "Qwen3-4B-Instruct-2507-Q4_K_M"
+  ],
+  "model_revision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+  "seed": 43265,
+  "temperature": 0.0,
+  "instruction_sha256": "c73c56b44e0a990ffc00b2fde57287541da371aa60d1f7c330b7643f1fa04868",
+  "prompt_sha256": "1251b3ef9cd0296ee605adf6ef853f813bf9d0c97c0c86c795af63ab9f71187d",
+  "text": "At a single community centre, 22 volunteers used a kiosk, with nine reopening an appointment summary. Kiosk logs establish only room-booking actions and do not measure or infer participant comprehension. No comprehension was measured or inferred from logs. A complementary approach—such as post-booking interviews or observational assessments—could provide insight into how participants understood their appointments. While no such data were collected, this method offers a prospective means to evaluate user understanding beyond recorded actions."
+}

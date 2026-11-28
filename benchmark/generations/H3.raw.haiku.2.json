@@ -1,0 +1,15 @@
+{
+  "id": "H3",
+  "split": "holdout",
+  "variant": "raw",
+  "model_alias": "haiku",
+  "repeat": "2",
+  "actual_models": [
+    "claude-haiku-5-5"
+  ],
+  "duration_ms": 6281,
+  "attempt": 1,
+  "instruction_sha256": "3371425544d766aa81413fd81269c6150b3bee0b031b1fc1c440580dee0e0d1b",
+  "prompt_sha256": "b9e53516e2bc4e37715f0d25fe4effab0bbd6b5ce1dd3f1ad6f716f93c88f80a",
+  "text": "This synthetic proposal outlines an exploratory study of how adult learners recall feedback portal content. Twenty-four volunteer adult learners will be recruited from two evening courses. Each participant will provide a short writing sample and then complete an interview after navigating a feedback portal. The study will compare what participants recall with what the interface presents. Participation has no effect on grades. No data have been collected, and no ethics approval has been granted yet. The narrow purpose is to describe the correspondence between recalled and presented feedback content. With 24 participants from two courses, the sample can support descriptive observations about portal use in these settings, but it does not support broader generalization to other feedback portals or learner populations."
+}

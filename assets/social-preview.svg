@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101526"/>
+      <stop offset="1" stop-color="#1d2540"/>
+    </linearGradient>
+    <radialGradient id="spot">
+      <stop stop-color="#3e4765" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#202940" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r=".8" fill="#c1a982" fill-opacity=".35"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="640" fill="url(#paper)"/>
+  <rect x="716" width="564" height="640" fill="url(#dots)" opacity=".38"/>
+  <ellipse cx="995" cy="314" rx="290" ry="299" fill="url(#spot)"/>
+  <circle cx="991" cy="310" r="246" fill="none" stroke="#c69a68" stroke-opacity=".3"/>
+  <circle cx="991" cy="310" r="218" fill="none" stroke="#c69a68" stroke-opacity=".22" stroke-dasharray="3 8"/>
+  <path d="M759 310h31m402 0h32M991 51v29m0 460v29" stroke="#c69a68" opacity=".4" fill="none"/>
+  <path d="M74 76h1132v488H74z" fill="none" stroke="#e7c79a" stroke-opacity=".18"/>
+  <path d="M74 114V76h38m1056 0h38v38m0 412v38h-38M112 564H74v-38" fill="none" stroke="#dca873" stroke-width="2"/>
+  <image href="quill.png" x="723" y="43" width="513" height="513" preserveAspectRatio="xMidYMid meet"/>
+  <g font-family="sans-serif">
+    <text x="119" y="173" fill="#e3ae76" font-size="19" font-weight="700" letter-spacing="3.8">ACADEMIC WRITING SKILL</text>
+    <text x="111" y="315" fill="#fff1d8" font-size="143" font-weight="800" letter-spacing="-6">Humon</text>
+    <path d="M119 350h492" fill="none" stroke="#dca873" stroke-opacity=".55"/>
+    <text x="119" y="407" fill="#f5e6cc" font-size="29">Keep the evidence in view.</text>
+    <text x="119" y="478" fill="#b8c2db" font-size="19" font-weight="600">CLAUDE CODE  /  CODEX</text>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+{
+  "id": "L3",
+  "split": "local-holdout",
+  "variant": "local-anchors",
+  "model_alias": "qwen",
+  "repeat": "1",
+  "actual_models": [
+    "Qwen3-4B-Instruct-2507-Q4_K_M"
+  ],
+  "model_revision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+  "seed": 43265,
+  "temperature": 0.0,
+  "instruction_sha256": "c73c56b44e0a990ffc00b2fde57287541da371aa60d1f7c330b7643f1fa04868",
+  "prompt_sha256": "97bd3d4a52deb8e156eff98009ed3372aaa484c040fee8763e74d16e76bd8163",
+  "text": "Osei (2010) reports three estate inventories from 1818 that list imported tools. Malik (2015) analyzes correspondence from 1825, in which two estate managers describe borrowing tools. The dates and record types differ, and ownership entries and descriptions of borrowing may capture distinct aspects of tool use. The relationship between these practices remains open, with no additional source or prescribed interpretation provided."
+}

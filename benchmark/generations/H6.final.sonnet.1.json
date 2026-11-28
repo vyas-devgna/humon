@@ -1,0 +1,15 @@
+{
+  "id": "H6",
+  "split": "holdout",
+  "variant": "final",
+  "model_alias": "sonnet",
+  "repeat": "1",
+  "actual_models": [
+    "claude-sonnet-5-5"
+  ],
+  "duration_ms": 2572,
+  "attempt": 1,
+  "instruction_sha256": "cec19a878cb4605a97fe959f32324782a02f8b41ca4e1cce67eb517db82601d9",
+  "prompt_sha256": "0dedeac5c133cf26593ed2ba9fa309d69f6021842a1baad64323f1718ad0aef6",
+  "text": "Park (2019) found better short-term recall when readers labeled notes by topic during a single supervised session. Idris (2022) reported no difference in retrieval success between topic labels and chronological labels after four weeks of ordinary course work. The two studies differ in outcome (recall versus retrieval success), follow-up (short-term versus four weeks), and setting (a supervised session versus ordinary coursework). Their estimates therefore should not be treated as direct replications, and the results do not contradict each other. Park's finding concerns immediate recall under supervision, whereas Idris's concerns retrieval over a longer interval in everyday use. Whether topic labeling affects performance across these conditions cannot be determined from the two studies alone, because neither compares the same outcome at both time points or in both settings."
+}
