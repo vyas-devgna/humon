@@ -1,0 +1,290 @@
+[
+ {
+  "pair": "P25134639",
+  "human": "A",
+  "confidence": 99,
+  "cue": "Specific sampling-time comparison and carefully qualified ecological inference."
+ },
+ {
+  "pair": "P966f078e",
+  "human": "A",
+  "confidence": 97,
+  "cue": "Idiosyncratic phrasing and nuanced distinctions between access and use."
+ },
+ {
+  "pair": "Pa0674c29",
+  "human": "A",
+  "confidence": 99,
+  "cue": "Detailed, situated reasoning about inspection practices and biases."
+ },
+ {
+  "pair": "Pc1e6db23",
+  "human": "A",
+  "confidence": 98,
+  "cue": "Precise first-person description and restrained comparison with experimental data."
+ },
+ {
+  "pair": "P5bc43664",
+  "human": "A",
+  "confidence": 99,
+  "cue": "Specific methodological sequence and tentative interpretation of nursing experiences."
+ },
+ {
+  "pair": "Pcc83e4ab",
+  "human": "A",
+  "confidence": 99,
+  "cue": "Distinctive reasoning and concrete discussion of topic-model limitations."
+ },
+ {
+  "pair": "Pc9685191",
+  "human": "B",
+  "confidence": 99,
+  "cue": "Stepwise explanation of transitions and signal transformations with precise definitions."
+ },
+ {
+  "pair": "Pb8cd359b",
+  "human": "B",
+  "confidence": 99,
+  "cue": "Precise survey denominators and restrained, direct reporting of findings."
+ },
+ {
+  "pair": "P5efaac59",
+  "human": "B",
+  "confidence": 99,
+  "cue": "Careful qualification of ecological conclusions and explicit methodological context."
+ },
+ {
+  "pair": "Pf2c7256a",
+  "human": "B",
+  "confidence": 99,
+  "cue": "Specific description of sampling criteria and measured research practices."
+ },
+ {
+  "pair": "P7f83de52",
+  "human": "A",
+  "confidence": 98,
+  "cue": "Direct first-person explanation with specific physical mechanisms and qualifications."
+ },
+ {
+  "pair": "Pfd55929c",
+  "human": "B",
+  "confidence": 99,
+  "cue": "Precise publication cohort and nuanced account of competing explanations."
+ },
+ {
+  "pair": "Pb070a18d",
+  "human": "B",
+  "confidence": 98,
+  "cue": "Specific, deliberately repeated explanation of transition mechanics."
+ },
+ {
+  "pair": "P7b481a97",
+  "human": "A",
+  "confidence": 98,
+  "cue": "Nuanced distinction between distinctive and universal nursing experiences."
+ },
+ {
+  "pair": "P33a48f13",
+  "human": "A",
+  "confidence": 98,
+  "cue": "Specific physical reasoning and distinctive, imperfect phrasing."
+ },
+ {
+  "pair": "Pfdd16d7d",
+  "human": "B",
+  "confidence": 99,
+  "cue": "Precise survey denominators and conditional interpretation of responses."
+ },
+ {
+  "pair": "P4634af1e",
+  "human": "B",
+  "confidence": 99,
+  "cue": "Detailed, qualified reasoning about observational limitations and competing interpretations."
+ },
+ {
+  "pair": "P59b8a16a",
+  "human": "A",
+  "confidence": 97,
+  "cue": "Directly describes study design and quantitative comparisons without inflated framing."
+ },
+ {
+  "pair": "P261efcf3",
+  "human": "B",
+  "confidence": 97,
+  "cue": "Idiosyncratic phrasing and direct presentation of awkward forecast estimates."
+ },
+ {
+  "pair": "Pd3963f40",
+  "human": "B",
+  "confidence": 97,
+  "cue": "Specific, discursive account of review methods and interpretive limitations."
+ },
+ {
+  "pair": "Peecdd23f",
+  "human": "B",
+  "confidence": 98,
+  "cue": "Detailed procedural distinctions and measured description of results."
+ },
+ {
+  "pair": "Pd6c9b0db",
+  "human": "B",
+  "confidence": 98,
+  "cue": "Explicit derivation assumptions and restrained comparison with experiments."
+ },
+ {
+  "pair": "P4a704e65",
+  "human": "A",
+  "confidence": 98,
+  "cue": "Precise distinctions between publication year, citation window, and journal analysis."
+ },
+ {
+  "pair": "P65be0396",
+  "human": "B",
+  "confidence": 99,
+  "cue": "Detailed study-specific limitations and carefully qualified bias reasoning."
+ },
+ {
+  "pair": "Pc141ee5d",
+  "human": "B",
+  "confidence": 99,
+  "cue": "Direct methodological account; alternative repeatedly restates broad conclusions."
+ },
+ {
+  "pair": "P3d8528bc",
+  "human": "B",
+  "confidence": 99,
+  "cue": "Specific procedural detail and distinctive, uneven phrasing."
+ },
+ {
+  "pair": "P1524abb6",
+  "human": "B",
+  "confidence": 99,
+  "cue": "Measured claims and concrete first-person account; alternative repeats conclusions."
+ },
+ {
+  "pair": "P5dc6eac6",
+  "human": "A",
+  "confidence": 99,
+  "cue": "Distinctive framing and direct explanation of the modeled phenomena."
+ },
+ {
+  "pair": "Paca131e8",
+  "human": "B",
+  "confidence": 99,
+  "cue": "Idiosyncratic phrasing and specific interpretation of forecast results."
+ },
+ {
+  "pair": "P3a5419fa",
+  "human": "A",
+  "confidence": 98,
+  "cue": "Detailed causal argument with precise ecological qualifications."
+ },
+ {
+  "pair": "Pf722d9a6",
+  "human": "A",
+  "confidence": 99,
+  "cue": "Specific methodological sequence and natural researcher perspective."
+ },
+ {
+  "pair": "P076cebed",
+  "human": "B",
+  "confidence": 99,
+  "cue": "Distinctive phrasing and precise account of competing explanations."
+ },
+ {
+  "pair": "Pe50e623e",
+  "human": "B",
+  "confidence": 99,
+  "cue": "Explicit assumptions and specific experimental account in researcher voice."
+ },
+ {
+  "pair": "Pcd6bb815",
+  "human": "B",
+  "confidence": 99,
+  "cue": "Precise participant flow and concrete survey methodology."
+ },
+ {
+  "pair": "P56cdad9b",
+  "human": "B",
+  "confidence": 99,
+  "cue": "Stepwise technical explanation with precise interruption behavior."
+ },
+ {
+  "pair": "P18d64b53",
+  "human": "A",
+  "confidence": 99,
+  "cue": "Detailed, uneven reasoning about sampling and biases."
+ },
+ {
+  "pair": "P64a4a155",
+  "human": "B",
+  "confidence": 99,
+  "cue": "A repeats increasingly generic claims about methodological complexity."
+ },
+ {
+  "pair": "P8842f11c",
+  "human": "A",
+  "confidence": 98,
+  "cue": "B repeatedly restates the same broad conclusion."
+ },
+ {
+  "pair": "Pc4d13f0a",
+  "human": "A",
+  "confidence": 98,
+  "cue": "B compresses detailed reasoning into consistently terse paraphrase."
+ },
+ {
+  "pair": "P4f8034e0",
+  "human": "B",
+  "confidence": 99,
+  "cue": "A adds repetitive, vague claims about animation continuity."
+ },
+ {
+  "pair": "P1dcae96d",
+  "human": "A",
+  "confidence": 99,
+  "cue": "B repeatedly inserts awkward bracketed qualifiers."
+ },
+ {
+  "pair": "P7fd10c9b",
+  "human": "A",
+  "confidence": 98,
+  "cue": "B uses compressed fragments and omits grammatical connectors."
+ },
+ {
+  "pair": "Pfe9a92db",
+  "human": "A",
+  "confidence": 96,
+  "cue": "B compresses the narrative into uniform, impersonal summary sentences."
+ },
+ {
+  "pair": "P877692ff",
+  "human": "B",
+  "confidence": 98,
+  "cue": "A shifts into generic, repetitive claims about the mechanism."
+ },
+ {
+  "pair": "P12351193",
+  "human": "A",
+  "confidence": 99,
+  "cue": "B spells out a percentage inconsistently and changes its value."
+ },
+ {
+  "pair": "Pcfc67979",
+  "human": "A",
+  "confidence": 98,
+  "cue": "B relies on compressed fragments and repetitive study descriptions."
+ },
+ {
+  "pair": "P610bbc91",
+  "human": "A",
+  "confidence": 99,
+  "cue": "B redundantly repeats the far-field coefficient result."
+ },
+ {
+  "pair": "Pcce7e594",
+  "human": "A",
+  "confidence": 98,
+  "cue": "B systematically paraphrases and smooths the original argument."
+ }
+]

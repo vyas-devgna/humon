@@ -1,5 +1,8 @@
 # Evaluation
 
+> [!NOTE]
+> This page describes the 3.0.0 evaluation. The 4.0.0 evaluation, including an audit of this one, is in [benchmark-gen2/RESULTS.md](../benchmark-gen2/RESULTS.md) and [benchmark-gen2/AUDIT.md](../benchmark-gen2/AUDIT.md).
+
 ## Result and release decision
 
 Humon is a self-contained academic writing skill with a conditional claim-and-evidence workflow. The measured pilot does not establish the near-zero detector objective or clear the requirement that every checked sample preserve the evidence. A native Codex discovery probe found the staged skill, and the Agent Skills frontmatter passed validation. Humon is a research preview. The production fidelity gate remains open. [Skill](../humon/SKILL.md) · [Complete tables](../benchmark/tables.md) · [Research checkpoints](../benchmark/checkpoints.md)

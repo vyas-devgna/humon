@@ -1,0 +1,146 @@
+[
+  {
+    "case": "K20c390",
+    "ranking": [
+      "U",
+      "W",
+      "Y",
+      "X",
+      "V",
+      "Z"
+    ],
+    "reason": "U is concise and idiomatic; lower-ranked versions add redundant conclusions or fragment the abstract."
+  },
+  {
+    "case": "K3291ee",
+    "ranking": [
+      "X",
+      "W",
+      "U",
+      "V",
+      "Y",
+      "Z"
+    ],
+    "reason": "X develops the discussion coherently; lower-ranked drafts are more repetitive or mechanically segmented."
+  },
+  {
+    "case": "Kf5fa9c",
+    "ranking": [
+      "U",
+      "W",
+      "V",
+      "Y",
+      "Z",
+      "X"
+    ],
+    "reason": "U integrates ecological context and methods efficiently; lower-ranked drafts use more explanatory scaffolding."
+  },
+  {
+    "case": "Kea8bb6",
+    "ranking": [
+      "Y",
+      "X",
+      "Z",
+      "W",
+      "V",
+      "U"
+    ],
+    "reason": "Y reads like a compact physics abstract; lower-ranked versions append generic summaries or repeat the claim."
+  },
+  {
+    "case": "K7f4c6d",
+    "ranking": [
+      "Y",
+      "U",
+      "X",
+      "Z",
+      "V",
+      "W"
+    ],
+    "reason": "Y presents the findings in a measured, fluent discussion; lower-ranked versions add awkward or unnecessary commentary."
+  },
+  {
+    "case": "K879ce4",
+    "ranking": [
+      "V",
+      "U",
+      "X",
+      "Z",
+      "Y",
+      "W"
+    ],
+    "reason": "V uses precise microbial ecology terminology and clear comparisons; others are more awkward or compressed."
+  },
+  {
+    "case": "K49d4dc",
+    "ranking": [
+      "U",
+      "V",
+      "Z",
+      "W",
+      "Y",
+      "X"
+    ],
+    "reason": "U states methods and conclusion cleanly; lower-ranked versions append increasingly redundant explanatory sentences."
+  },
+  {
+    "case": "Kdda73a",
+    "ranking": [
+      "X",
+      "W",
+      "Z",
+      "U",
+      "V",
+      "Y"
+    ],
+    "reason": "X is direct and technically fluent; lower-ranked versions repeat the formulation or add generic closing sentences."
+  },
+  {
+    "case": "K3a45a4",
+    "ranking": [
+      "U",
+      "X",
+      "V",
+      "Y",
+      "W",
+      "Z"
+    ],
+    "reason": "U has a natural abstract structure and succinct synthesis; lower-ranked versions add redundant interpretations."
+  },
+  {
+    "case": "K057b52",
+    "ranking": [
+      "Z",
+      "X",
+      "W",
+      "V",
+      "U",
+      "Y"
+    ],
+    "reason": "Z balances concise methods and results; lower-ranked versions have awkward phrasing, tense shifts, or undefined abbreviations."
+  },
+  {
+    "case": "K336828",
+    "ranking": [
+      "W",
+      "V",
+      "X",
+      "U",
+      "Z",
+      "Y"
+    ],
+    "reason": "W is clear and well structured; lower-ranked drafts add redundant conclusions or awkward phrasing."
+  },
+  {
+    "case": "K59a5e9",
+    "ranking": [
+      "W",
+      "U",
+      "Y",
+      "V",
+      "Z",
+      "X"
+    ],
+    "reason": "W reports the survey naturally and precisely; lower-ranked versions use more awkward or impersonal constructions."
+  }
+]

@@ -1,0 +1,82 @@
+{
+ "P7492d19b": {
+  "arm": "raw",
+  "id": "C01",
+  "human": "A"
+ },
+ "P67abe6fc": {
+  "arm": "raw",
+  "id": "C04",
+  "human": "A"
+ },
+ "P2f482e97": {
+  "arm": "raw",
+  "id": "C05",
+  "human": "A"
+ },
+ "Pdf7dc6a9": {
+  "arm": "raw",
+  "id": "C07",
+  "human": "B"
+ },
+ "P7611051a": {
+  "arm": "humon3",
+  "id": "C01",
+  "human": "B"
+ },
+ "Pef37120c": {
+  "arm": "humon3",
+  "id": "C04",
+  "human": "B"
+ },
+ "P78f9a92b": {
+  "arm": "humon3",
+  "id": "C05",
+  "human": "A"
+ },
+ "P41e8f2f0": {
+  "arm": "humon3",
+  "id": "C07",
+  "human": "A"
+ },
+ "P9597fab8": {
+  "arm": "candA",
+  "id": "C01",
+  "human": "B"
+ },
+ "Pf03ceb40": {
+  "arm": "candA",
+  "id": "C04",
+  "human": "A"
+ },
+ "Pee0d6d08": {
+  "arm": "candA",
+  "id": "C05",
+  "human": "B"
+ },
+ "P6ad68055": {
+  "arm": "candA",
+  "id": "C07",
+  "human": "B"
+ },
+ "Pf914b150": {
+  "arm": "candB",
+  "id": "C01",
+  "human": "B"
+ },
+ "Pd1dd2600": {
+  "arm": "candB",
+  "id": "C04",
+  "human": "B"
+ },
+ "P8a5c8eb6": {
+  "arm": "candB",
+  "id": "C05",
+  "human": "B"
+ },
+ "P78883367": {
+  "arm": "candB",
+  "id": "C07",
+  "human": "B"
+ }
+}

@@ -1,0 +1,434 @@
+[
+ {
+  "pair": "Pe0fda40f",
+  "human": "A",
+  "confidence": 95,
+  "cue": "Specific comparative transitions and naturally uneven academic phrasing."
+ },
+ {
+  "pair": "Pc96342bf",
+  "human": "B",
+  "confidence": 96,
+  "cue": "Idiosyncratic repetition and the vivid metaphor \u201cbreeding grounds\u201d."
+ },
+ {
+  "pair": "Pb9b695cc",
+  "human": "B",
+  "confidence": 96,
+  "cue": "Distinctive \u201choly grail\u201d framing and conversational scientific argument."
+ },
+ {
+  "pair": "P87ddf8e5",
+  "human": "A",
+  "confidence": 98,
+  "cue": "Uneven idiom and extended, specific interpretation of findings."
+ },
+ {
+  "pair": "P5d8230d3",
+  "human": "B",
+  "confidence": 97,
+  "cue": "Distinctive \u201cdisposable parameter\u201d and first-person experimental account."
+ },
+ {
+  "pair": "P7df50729",
+  "human": "A",
+  "confidence": 96,
+  "cue": "Conversational qualification and distinctive repetition across the significance discussion."
+ },
+ {
+  "pair": "P0abc8051",
+  "human": "B",
+  "confidence": 96,
+  "cue": "Detailed, naturally repetitive explanation of transitions and interruptions."
+ },
+ {
+  "pair": "Pb28e7ef9",
+  "human": "B",
+  "confidence": 97,
+  "cue": "Uneven syntax and detailed, personally qualified interpretation of limitations."
+ },
+ {
+  "pair": "P289def1b",
+  "human": "A",
+  "confidence": 96,
+  "cue": "Dense domain-specific reasoning with distinctive transitions and authorial emphasis."
+ },
+ {
+  "pair": "P6f80fa13",
+  "human": "B",
+  "confidence": 97,
+  "cue": "Repetitive, uneven phrasing and distinctive sequence of findings."
+ },
+ {
+  "pair": "Pc87b44fb",
+  "human": "B",
+  "confidence": 96,
+  "cue": "Idiosyncratic phrasing and detailed account of the analytical scope."
+ },
+ {
+  "pair": "P0e04192b",
+  "human": "A",
+  "confidence": 94,
+  "cue": "Direct, specific reporting and distinctive emphasis on \u201cJust 14.4%\u201d."
+ },
+ {
+  "pair": "Pf545c337",
+  "human": "B",
+  "confidence": 96,
+  "cue": "Repetitive, idiosyncratic phrasing and uneven emphasis across results"
+ },
+ {
+  "pair": "P3a9cc9b2",
+  "human": "B",
+  "confidence": 97,
+  "cue": "Distinctive nonnative phrasing and specific methodological qualifications"
+ },
+ {
+  "pair": "Pa13eedae",
+  "human": "B",
+  "confidence": 97,
+  "cue": "Conversational authorial voice and particular, repeated ecological qualifications"
+ },
+ {
+  "pair": "P06a3dc77",
+  "human": "B",
+  "confidence": 98,
+  "cue": "Uneven syntax and distinctive authorial interpretations of forecast results"
+ },
+ {
+  "pair": "P62fcd91f",
+  "human": "A",
+  "confidence": 97,
+  "cue": "Vivid opening and slightly irregular technical phrasing"
+ },
+ {
+  "pair": "P99a065bf",
+  "human": "B",
+  "confidence": 96,
+  "cue": "Detailed procedural transitions and natural unevenness in phrasing"
+ },
+ {
+  "pair": "P179f3f10",
+  "human": "B",
+  "confidence": 97,
+  "cue": "Idiosyncratic syntax and sustained, specific authorial interpretation"
+ },
+ {
+  "pair": "P26be0403",
+  "human": "B",
+  "confidence": 96,
+  "cue": "Concrete stepwise explanation with naturally repetitive technical phrasing"
+ },
+ {
+  "pair": "Pd742c05c",
+  "human": "B",
+  "confidence": 95,
+  "cue": "Direct authorial voice and precise survey-result phrasing"
+ },
+ {
+  "pair": "Pe048e66e",
+  "human": "B",
+  "confidence": 97,
+  "cue": "Idiosyncratic word choice and detailed first-person account of experiments"
+ },
+ {
+  "pair": "Pe46afa34",
+  "human": "A",
+  "confidence": 98,
+  "cue": "Detailed argumentative progression and distinctive ecological qualifications"
+ },
+ {
+  "pair": "Peea571f4",
+  "human": "A",
+  "confidence": 97,
+  "cue": "Distinctive interpretive voice and nuanced account of qualitative synthesis"
+ },
+ {
+  "pair": "P1d54a421",
+  "human": "B",
+  "confidence": 94,
+  "cue": "Specific, iterative explanation of transition interruptions and signal transformations."
+ },
+ {
+  "pair": "Pe580324c",
+  "human": "B",
+  "confidence": 96,
+  "cue": "Idiosyncratic phrasing and detailed progression through the qualitative synthesis."
+ },
+ {
+  "pair": "P119ce04a",
+  "human": "B",
+  "confidence": 98,
+  "cue": "Uneven phrasing and confident interpretation of the surprising forecast."
+ },
+ {
+  "pair": "P45835fcc",
+  "human": "B",
+  "confidence": 94,
+  "cue": "Detailed, sequential account with characteristic repetition of analytical procedures."
+ },
+ {
+  "pair": "Pe8010ff3",
+  "human": "B",
+  "confidence": 94,
+  "cue": "Distinctive rhetorical emphasis and technical explanation in the authors\u2019 voice."
+ },
+ {
+  "pair": "P13a43747",
+  "human": "B",
+  "confidence": 97,
+  "cue": "Discursive, uneven reasoning connecting interventions, surveillance, and study limitations."
+ },
+ {
+  "pair": "Pb7081a53",
+  "human": "B",
+  "confidence": 95,
+  "cue": "Distinctive phrasing and detailed first-person description of model derivation."
+ },
+ {
+  "pair": "P74f82899",
+  "human": "B",
+  "confidence": 96,
+  "cue": "Detailed, discursive development of sampling limitations and experimental rationale."
+ },
+ {
+  "pair": "P8bb5855f",
+  "human": "B",
+  "confidence": 90,
+  "cue": "Direct survey reporting with characteristic emphasis on limited sharing."
+ },
+ {
+  "pair": "P3fd953e1",
+  "human": "A",
+  "confidence": 97,
+  "cue": "Idiosyncratic syntax and detailed description of the multidisciplinary sampling strategy."
+ },
+ {
+  "pair": "Pf66ab8f1",
+  "human": "B",
+  "confidence": 96,
+  "cue": "Distinctive authorial phrasing and fuller explanation of binning rationale."
+ },
+ {
+  "pair": "Pd8f99d58",
+  "human": "B",
+  "confidence": 95,
+  "cue": "Repetitive, uneven wording and detailed discussion of contextual pathways."
+ },
+ {
+  "pair": "P0bd7a380",
+  "human": "B",
+  "confidence": 97,
+  "cue": "Repeated, evolving explanation of transitions and signal transformations."
+ },
+ {
+  "pair": "Pe7d44f16",
+  "human": "A",
+  "confidence": 99,
+  "cue": "Idiosyncratic phrasing and unevenly developed interpretations."
+ },
+ {
+  "pair": "P371ec46a",
+  "human": "A",
+  "confidence": 97,
+  "cue": "Discursive, qualified claims and distinctive repetition across explanations."
+ },
+ {
+  "pair": "P76e45b0b",
+  "human": "B",
+  "confidence": 99,
+  "cue": "Idiosyncratic syntax and detailed, discursive methodology."
+ },
+ {
+  "pair": "P4e3d9ce3",
+  "human": "A",
+  "confidence": 94,
+  "cue": "Repetition and specific phrasing within a compact research narrative."
+ },
+ {
+  "pair": "P81ca04fe",
+  "human": "B",
+  "confidence": 98,
+  "cue": "Figurative opening and idiosyncratic, conversational scientific phrasing."
+ },
+ {
+  "pair": "P6a383047",
+  "human": "A",
+  "confidence": 98,
+  "cue": "Detailed argumentative progression with qualifications and distinctive phrasing."
+ },
+ {
+  "pair": "P87dc834b",
+  "human": "B",
+  "confidence": 98,
+  "cue": "Idiosyncratic wording and stepwise explanation of derivation."
+ },
+ {
+  "pair": "P1c1b9caf",
+  "human": "A",
+  "confidence": 98,
+  "cue": "Repetitive, elaborate phrasing and distinctive argumentative qualifications."
+ },
+ {
+  "pair": "Pfa750541",
+  "human": "A",
+  "confidence": 97,
+  "cue": "Detailed comparisons developed with varied, discursive phrasing."
+ },
+ {
+  "pair": "P56a05e64",
+  "human": "B",
+  "confidence": 98,
+  "cue": "Distinctive conceptual language and elaborated interpretation of nursing experience."
+ },
+ {
+  "pair": "Pd8c4da2d",
+  "human": "B",
+  "confidence": 99,
+  "cue": "Uneven syntax and detailed, conversational interpretation of findings."
+ },
+ {
+  "pair": "Pdb69ff71",
+  "human": "B",
+  "confidence": 98,
+  "cue": "Distinctive repetition and tentative, elaborated interpretation of the findings."
+ },
+ {
+  "pair": "P02cc685f",
+  "human": "A",
+  "confidence": 97,
+  "cue": "Discursive phrasing and detailed, uneven transitions between statistical findings."
+ },
+ {
+  "pair": "P2a5ccb47",
+  "human": "A",
+  "confidence": 97,
+  "cue": "Repetitive, elaborate phrasing and distinctive emphasis on health as a right."
+ },
+ {
+  "pair": "P38997573",
+  "human": "B",
+  "confidence": 99,
+  "cue": "Idiosyncratic phrasing and expansive, detailed discussion of implications."
+ },
+ {
+  "pair": "P0c3bd75f",
+  "human": "B",
+  "confidence": 98,
+  "cue": "Idiosyncratic constructions and detailed explanation of the comparison methods."
+ },
+ {
+  "pair": "P6911ac2a",
+  "human": "B",
+  "confidence": 95,
+  "cue": "Specific, natural wording of survey results and respondents\u2019 proposed remedies."
+ },
+ {
+  "pair": "Pe60cf6f8",
+  "human": "A",
+  "confidence": 98,
+  "cue": "Discursive emphasis and distinctive phrasing in the broader significance discussion."
+ },
+ {
+  "pair": "P93d7fad4",
+  "human": "B",
+  "confidence": 98,
+  "cue": "Detailed explanation of transition interruption and the proposed signal transformation."
+ },
+ {
+  "pair": "P42e0dbea",
+  "human": "B",
+  "confidence": 98,
+  "cue": "Vivid disciplinary phrasing and distinctive account of the modeled phenomena."
+ },
+ {
+  "pair": "Pe7adc85a",
+  "human": "B",
+  "confidence": 98,
+  "cue": "Idiosyncratic terminology and detailed progression through model assumptions and experiments."
+ },
+ {
+  "pair": "P9845395f",
+  "human": "B",
+  "confidence": 99,
+  "cue": "Detailed causal reasoning and distinctive transitions between ecological observations and hypotheses."
+ },
+ {
+  "pair": "P5b7f7322",
+  "human": "A",
+  "confidence": 99,
+  "cue": "Uneven syntax and nuanced, repetitive discussion of potential biases."
+ },
+ {
+  "pair": "Pdd248999",
+  "human": "B",
+  "confidence": 97,
+  "cue": "Idiosyncratic phrasing and detailed first-person exposition"
+ },
+ {
+  "pair": "P7dce7ddd",
+  "human": "A",
+  "confidence": 96,
+  "cue": "Discursive interpretation and naturally repeated emphasis"
+ },
+ {
+  "pair": "Pca436342",
+  "human": "B",
+  "confidence": 98,
+  "cue": "Uneven syntax and elaborated authorial reasoning"
+ },
+ {
+  "pair": "P1a72082a",
+  "human": "B",
+  "confidence": 97,
+  "cue": "Distinctive phrasing and explicit progression through model assumptions"
+ },
+ {
+  "pair": "Pc3dee167",
+  "human": "B",
+  "confidence": 97,
+  "cue": "Idiosyncratic phrasing and detailed methodological exposition"
+ },
+ {
+  "pair": "Paa6f5f01",
+  "human": "A",
+  "confidence": 95,
+  "cue": "Nuanced procedural descriptions and organically developed comparisons"
+ },
+ {
+  "pair": "P8684ea67",
+  "human": "B",
+  "confidence": 97,
+  "cue": "Repetitive but distinctive authorial phrasing and methodological detail"
+ },
+ {
+  "pair": "P2d1a32f8",
+  "human": "B",
+  "confidence": 96,
+  "cue": "Idiomatic interpretive language and detailed synthesis process"
+ },
+ {
+  "pair": "P99743c8a",
+  "human": "B",
+  "confidence": 96,
+  "cue": "Sustained argument with specific qualifications and authorial transitions"
+ },
+ {
+  "pair": "Pf1476560",
+  "human": "B",
+  "confidence": 96,
+  "cue": "Repetitive, incremental explanation of the proposed technique"
+ },
+ {
+  "pair": "P0d78ab7a",
+  "human": "A",
+  "confidence": 95,
+  "cue": "Natural emphasis and precise distinctions in participant responses"
+ },
+ {
+  "pair": "Pffcb3547",
+  "human": "B",
+  "confidence": 98,
+  "cue": "Idiosyncratic syntax and expansive authorial interpretation"
+ }
+]

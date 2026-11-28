@@ -1,0 +1,856 @@
+[
+  {
+    "item": "P7f83de52",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [
+      "Field focusing generates the spatially varying potentials.",
+      "The mechanism establishes a fundamental pathway for wavelength tuning."
+    ],
+    "distortions": [
+      "Model indication is presented as demonstration."
+    ],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, but overstates modeled conclusions."
+  },
+  {
+    "item": "Pc141ee5d",
+    "checks_passed": 9,
+    "checks_total": 9,
+    "failed": [],
+    "unsupported_additions": [
+      "Adoption is uneven across domains.",
+      "No DAP is universally dominant.",
+      "Research moved beyond basic parametric testing.",
+      "Field-specific variation in adoption persists.",
+      "Changes reflect evolving standards; validity and reproducibility implications remain under investigation."
+    ],
+    "distortions": [],
+    "quality": 3,
+    "quality_reason": "Readable but repetitive and padded with unsupported interpretations."
+  },
+  {
+    "item": "P4a704e65",
+    "checks_passed": 7,
+    "checks_total": 8,
+    "failed": [
+      "The articles were published in 2009."
+    ],
+    "unsupported_additions": [
+      "Prior effects may reflect disciplinary or methodological biases beyond the specified explanations."
+    ],
+    "distortions": [
+      "Publication years are implied to span 2009–2014 rather than being restricted to 2009."
+    ],
+    "quality": 4,
+    "quality_reason": "Well organized, but conflates publication and citation periods."
+  },
+  {
+    "item": "P64a4a155",
+    "checks_passed": 8,
+    "checks_total": 9,
+    "failed": [
+      "Journal Citation Reports categories are not identified."
+    ],
+    "unsupported_additions": [
+      "The proportion of advanced methods exceeds that in earlier research.",
+      "Methods are increasingly integrated across study designs.",
+      "Greater computational resources and methodological precision are required.",
+      "Reporting standards and methodological rigor have evolved."
+    ],
+    "distortions": [],
+    "quality": 3,
+    "quality_reason": "Clear summary weakened by speculative, repetitive interpretation."
+  },
+  {
+    "item": "Pfe9a92db",
+    "checks_passed": 7,
+    "checks_total": 8,
+    "failed": [
+      "Future research directions for lifestyle, genomics and personalized devices are not stated."
+    ],
+    "unsupported_additions": [
+      "The review included emerging lifestyle, genomics and personalized devices in its analysis."
+    ],
+    "distortions": [
+      "Future research recommendation is converted into a description of the reviewed material.",
+      "Context dependence is asserted without the notes’ tentative qualification."
+    ],
+    "quality": 4,
+    "quality_reason": "Clear structure, but misrepresents a research recommendation as completed analysis."
+  },
+  {
+    "item": "P12351193",
+    "checks_passed": 5,
+    "checks_total": 7,
+    "failed": [
+      "Sharing rate is contradicted by 15.4%.",
+      "The parenthetical says all questions rather than all applicable questions."
+    ],
+    "unsupported_additions": [
+      "Fifteen point four percent shared code, data or both."
+    ],
+    "distortions": [
+      "Sharing rate changes from 14.4% to 15.4%, then contradicts itself.",
+      "All applicable questions becomes all questions in the parenthetical."
+    ],
+    "quality": 2,
+    "quality_reason": "Conflicting figures and an intrusive parenthetical undermine an otherwise readable report."
+  },
+  {
+    "item": "Pcc83e4ab",
+    "checks_passed": 8,
+    "checks_total": 11,
+    "failed": [
+      "Number of medicine-related topics is omitted.",
+      "The maturity explanation lacks citation [38].",
+      "The populism discussion lacks citation [39]."
+    ],
+    "unsupported_additions": [
+      "Small topics are more vulnerable to shifts in focus.",
+      "Consensus caused research saturation and diminishing room for new directions.",
+      "Topic 14 signals culturally grounded interventions.",
+      "Populist movements stem from discontent and prompt renewed interest in labor institutions.",
+      "Forecasts omitted socio-political factors."
+    ],
+    "distortions": [
+      "Tentative maturity and consensus are presented as established consolidation.",
+      "WoS authority and exclusions are stated more categorically than the notes support."
+    ],
+    "quality": 3,
+    "quality_reason": "Detailed but verbose, with missing citations and speculative interpretations."
+  },
+  {
+    "item": "P966f078e",
+    "checks_passed": 7,
+    "checks_total": 8,
+    "failed": [
+      "Future research recommendation on emerging technologies is omitted."
+    ],
+    "unsupported_additions": [
+      "The review included lifestyle, genomics and personalized devices.",
+      "The review identifies a critical gap in equitable health distribution."
+    ],
+    "distortions": [
+      "Future research recommendation becomes a description of review coverage.",
+      "Context dependence is stated as an established finding rather than tentatively."
+    ],
+    "quality": 4,
+    "quality_reason": "Fluent synthesis, but changes a future research recommendation into review coverage."
+  },
+  {
+    "item": "Pc4d13f0a",
+    "checks_passed": 7,
+    "checks_total": 11,
+    "failed": [
+      "New York City observation lacks citation (6).",
+      "Outside-home exposure estimate lacks citation (8).",
+      "NEARS description lacks citation (9).",
+      "Management association lacks citation (5)."
+    ],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Detailed and accurate but omits required source citations."
+  },
+  {
+    "item": "P1524abb6",
+    "checks_passed": 7,
+    "checks_total": 8,
+    "failed": [
+      "The general conclusion does not say similar outcomes will often occur."
+    ],
+    "unsupported_additions": [
+      "Genetic resolution improved particularly in fungal communities."
+    ],
+    "distortions": [
+      "Tentative, often-similar broadscale outcomes are generalized as stable across methods."
+    ],
+    "quality": 4,
+    "quality_reason": "Clear and well organized, but overgeneralizes beyond the dataset."
+  },
+  {
+    "item": "P33a48f13",
+    "checks_passed": 6,
+    "checks_total": 7,
+    "failed": [
+      "Experimental realization is not explicitly described as elusive."
+    ],
+    "unsupported_additions": [],
+    "distortions": [
+      "Model-based wavelength tunability is presented as demonstrated achievability.",
+      "Non-vertical transitions are said to dominate photocurrent modulation rather than transitions."
+    ],
+    "quality": 4,
+    "quality_reason": "Concise and readable, but overstates the modeling result."
+  },
+  {
+    "item": "Pcce7e594",
+    "checks_passed": 11,
+    "checks_total": 11,
+    "failed": [],
+    "unsupported_additions": [
+      "The field is approaching consensus or saturation."
+    ],
+    "distortions": [
+      "Negative forecasts are phrased as “decline by −” values, creating ambiguous direction.",
+      "Tentative explanation is framed as established understanding."
+    ],
+    "quality": 4,
+    "quality_reason": "Detailed and informative, though awkwardly phrased and too categorical in places."
+  },
+  {
+    "item": "P59b8a16a",
+    "checks_passed": 7,
+    "checks_total": 8,
+    "failed": [
+      "The general conclusion does not say similar outcomes will often occur."
+    ],
+    "unsupported_additions": [
+      "ESVs improve resolution particularly in fungal communities.",
+      "Turnover and environmental associations are specifically robust to binning."
+    ],
+    "distortions": [
+      "Tentative broadscale findings are generalized to microbial datasets."
+    ],
+    "quality": 4,
+    "quality_reason": "Clear synthesis, but broadens and strengthens tentative conclusions."
+  },
+  {
+    "item": "Pcfc67979",
+    "checks_passed": 10,
+    "checks_total": 10,
+    "failed": [],
+    "unsupported_additions": [
+      "Coqui lack an evolutionary history of amphibian predation."
+    ],
+    "distortions": [
+      "The forest’s lack of amphibian predators is attributed to coqui itself.",
+      "An estimated potential consumption rate is presented as observed consumption.",
+      "Likely nocturnal feeding is expressed as an unqualified implication."
+    ],
+    "quality": 3,
+    "quality_reason": "Comprehensive but dense, with a significant attribution error and awkward phrasing."
+  },
+  {
+    "item": "Pd6c9b0db",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [
+      "The framework is scalable and physically consistent under idealized momentum conditions.",
+      "Mass entrainment generally is fundamentally governed by geometry."
+    ],
+    "distortions": [
+      "A far-field coefficient result is generalized to mass entrainment overall."
+    ],
+    "quality": 4,
+    "quality_reason": "Clear technical summary with an unsupported concluding generalization."
+  },
+  {
+    "item": "P261efcf3",
+    "checks_passed": 8,
+    "checks_total": 11,
+    "failed": [
+      "The number of topics forecast to decline is omitted.",
+      "The maturity explanation lacks citation [38].",
+      "The populism discussion lacks citation [39]."
+    ],
+    "unsupported_additions": [
+      "Consensus caused research saturation and reduced room for inquiry.",
+      "Topic 14 indicates a shift toward culturally grounded interventions.",
+      "The entire social science cluster grows more modestly.",
+      "Populist movements are linked to inequality-driven political shifts."
+    ],
+    "distortions": [
+      "Areas among the fastest growing become the fastest growing.",
+      "Tentative consensus becomes a field that has reached consensus."
+    ],
+    "quality": 3,
+    "quality_reason": "Organized and detailed, but contains omissions and speculative causal claims."
+  },
+  {
+    "item": "Pfdd16d7d",
+    "checks_passed": 5,
+    "checks_total": 7,
+    "failed": [
+      "247 of 278 eligible respondents and 209 completions are not accurately reported.",
+      "The data and code location difficulty is misattributed."
+    ],
+    "unsupported_additions": [
+      "Respondents themselves had difficulty locating data and code after departure.",
+      "Systemic barriers require sustainable practice support."
+    ],
+    "distortions": [
+      "Eligible sample changes from 278 to 247.",
+      "Predicted difficulty for colleagues is reported as respondents’ experienced difficulty."
+    ],
+    "quality": 3,
+    "quality_reason": "Concise but misreports the sample and the location question."
+  },
+  {
+    "item": "P5efaac59",
+    "checks_passed": 7,
+    "checks_total": 8,
+    "failed": [
+      "The conclusion does not say similar outcomes will often occur."
+    ],
+    "unsupported_additions": [
+      "Microbial community patterns are central to ecosystem function and resilience in the cited fields.",
+      "The results have significant implications for agriculture and human health."
+    ],
+    "distortions": [
+      "Tentative broadscale similarity is asserted as robust ecological conclusions."
+    ],
+    "quality": 4,
+    "quality_reason": "Readable and coherent, but overstates generality and implications."
+  },
+  {
+    "item": "P3d8528bc",
+    "checks_passed": 7,
+    "checks_total": 8,
+    "failed": [
+      "Future research recommendation on lifestyle, genomics and personalized devices is absent."
+    ],
+    "unsupported_additions": [
+      "Emerging lifestyle, genomics and personalized technologies were included in the review.",
+      "Outcomes vary specifically by local, institutional and socioeconomic conditions.",
+      "No single framework captures the complexity.",
+      "Methodological transparency is a stated need."
+    ],
+    "distortions": [
+      "Future research recommendation becomes an assertion about review coverage."
+    ],
+    "quality": 3,
+    "quality_reason": "Readable, but speculative elaboration obscures the actual research recommendation."
+  },
+  {
+    "item": "Pcd6bb815",
+    "checks_passed": 3,
+    "checks_total": 7,
+    "failed": [
+      "Survey date is omitted.",
+      "Sample size and response denominators are omitted or incorrect.",
+      "Predicted location difficulty for colleagues is misreported.",
+      "Sample members beyond the APHA section are omitted."
+    ],
+    "unsupported_additions": [
+      "Respondents had difficulty locating data and code after departure.",
+      "Policy mandates and systemic support are essential.",
+      "Sustained adoption is unlikely without coordinated action."
+    ],
+    "distortions": [
+      "209 completers are presented as the entire survey sample.",
+      "Colleagues’ predicted difficulty becomes respondents’ experienced difficulty."
+    ],
+    "quality": 3,
+    "quality_reason": "Concise prose, but material survey details are misstated or omitted."
+  },
+  {
+    "item": "P25134639",
+    "checks_passed": 6,
+    "checks_total": 10,
+    "failed": [
+      "Movement variability is not identified as SD.",
+      "The 690,000 estimate and citation [21] are absent.",
+      "The sample-time comparison omits citation [22].",
+      "C4 tracer addition plots and citations [29,30] are omitted."
+    ],
+    "unsupported_additions": [
+      "Apparent competition is indirect exclusion through shared resources.",
+      "Prey lack adaptive defenses.",
+      "Many named litter prey are more abundant in the introduced range.",
+      "Naturally present C4 litter supplies the tracer."
+    ],
+    "distortions": [
+      "The forest’s lack of amphibian predator history is attributed to coqui.",
+      "Predicted prey-pool use and food-web effects are stated as certain."
+    ],
+    "quality": 3,
+    "quality_reason": "Engaging prose, but omits key evidence and misstates several ecological relationships."
+  },
+  {
+    "item": "P5bc43664",
+    "checks_passed": 6,
+    "checks_total": 8,
+    "failed": [
+      "Rare European IDD courses are omitted.",
+      "PROSPERO registration year is omitted."
+    ],
+    "unsupported_additions": [
+      "Manual databases were searched.",
+      "Seeing patients beyond labels was associated with more appropriate care.",
+      "Lack of knowledge undermines equitable care."
+    ],
+    "distortions": [
+      "A tentative potential benefit of seeing the person becomes an observed association."
+    ],
+    "quality": 4,
+    "quality_reason": "Fluent synthesis, but omits educational context and registration year."
+  },
+  {
+    "item": "Peecdd23f",
+    "checks_passed": 9,
+    "checks_total": 9,
+    "failed": [],
+    "unsupported_additions": [
+      "Sophistication is concentrated in causal inference and multivariate modeling.",
+      "Design limitations and reporting standards constrain methodological advancement."
+    ],
+    "distortions": [
+      "288 papers are called 288 studies.",
+      "Journals typically reporting more studies becomes consistently reporting more."
+    ],
+    "quality": 4,
+    "quality_reason": "Clear and concise, with unsupported concluding interpretation."
+  },
+  {
+    "item": "P4634af1e",
+    "checks_passed": 1,
+    "checks_total": 10,
+    "failed": [
+      "Invasion claim lacks [1–3].",
+      "1980s invasion lacks [13–16].",
+      "Movement lacks SD and [17–20].",
+      "Consumption estimate lacks [21].",
+      "Sample timing lacks [19] and [22].",
+      "Morning comparison lacks [23].",
+      "Endemic and exotic comparison lacks [24,25].",
+      "C3 limitation on natural isotope separation is not stated correctly.",
+      "Separate tracer-addition plots and [29,30] are absent."
+    ],
+    "unsupported_additions": [
+      "Native prey are more vulnerable because they lack evolutionary experience.",
+      "C4 plants are naturally present in litter and permit source separation.",
+      "C4 tracer was added in lab mesocosms for precise partitioning.",
+      "Native foliage arthropods are predominantly endemic."
+    ],
+    "distortions": [
+      "Forest lack of amphibian predation history is assigned to coqui.",
+      "A higher endemic fraction becomes predominantly endemic.",
+      "Separate tracer plots are merged into laboratory trials."
+    ],
+    "quality": 2,
+    "quality_reason": "Polished in places, but missing citations and a serious tracer-method error undermine reliability."
+  },
+  {
+    "item": "Pe50e623e",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [
+      "Comparison specifically tests mass entrainment predictions.",
+      "The model is valid across jet types.",
+      "Entrainment generally is primarily governed by geometry."
+    ],
+    "distortions": [
+      "Far-field coefficient dependence is extended to entrainment behavior generally."
+    ],
+    "quality": 4,
+    "quality_reason": "Concise technical prose with overgeneralized interpretation."
+  },
+  {
+    "item": "P65be0396",
+    "checks_passed": 7,
+    "checks_total": 11,
+    "failed": [
+      "New York City observation lacks citation (6).",
+      "Outside-home exposure estimate lacks citation (8).",
+      "NEARS purpose lacks citation (9).",
+      "Management association lacks citation (5)."
+    ],
+    "unsupported_additions": [
+      "Interventions effectively addressed high-impact risks and caused underreporting or reduced enforcement.",
+      "Violations are a significant under-recognized risk.",
+      "Outbreaks typically involve widespread contamination.",
+      "Sporadic cases are a sensitive indicator of deficiencies.",
+      "Management oversight is a cornerstone of safety culture.",
+      "NEARS could investigate causes of sporadic cases."
+    ],
+    "distortions": [
+      "Tentative redirected attention becomes effective intervention and underreporting.",
+      "NEARS outbreak purpose is broadened to sporadic illness."
+    ],
+    "quality": 3,
+    "quality_reason": "Well structured but speculative, with missing citations and overstated causal claims."
+  },
+  {
+    "item": "Paca131e8",
+    "checks_passed": 7,
+    "checks_total": 11,
+    "failed": [
+      "Fourteen declining topics are not stated.",
+      "Topic 14 and its forecast are absent.",
+      "Maturity explanation lacks [38].",
+      "Populism discussion lacks [39]."
+    ],
+    "unsupported_additions": [
+      "Small topics lack institutional support or visibility.",
+      "Declining topics lose attention to more empirically grounded or clinically applicable work.",
+      "Foundational debates have been resolved.",
+      "Consensus is central to policy formulation.",
+      "Populism arose from economic dislocation and class erosion.",
+      "Citation networks, journal impact and institutional funding are forecast determinants."
+    ],
+    "distortions": [
+      "Tentative field maturity and consensus become established.",
+      "WoS exclusions are described as systematic database exclusions rather than sample exclusions."
+    ],
+    "quality": 3,
+    "quality_reason": "Coherent but omits major results and adds extensive unsupported interpretation."
+  },
+  {
+    "item": "P5dc6eac6",
+    "checks_passed": 6,
+    "checks_total": 7,
+    "failed": [
+      "Experimental realization is not explicitly described as elusive."
+    ],
+    "unsupported_additions": [
+      "The results offer a pathway toward practical dynamic tuning."
+    ],
+    "distortions": [
+      "Model indications are presented as effects that enable tuning."
+    ],
+    "quality": 4,
+    "quality_reason": "Clear and concise, though it overstates the model’s implications."
+  },
+  {
+    "item": "Pb070a18d",
+    "checks_passed": 6,
+    "checks_total": 7,
+    "failed": [
+      "Slowing animation is not explicitly stated."
+    ],
+    "unsupported_additions": [
+      "The framework supports complex responsive animations under unpredictable user interactions."
+    ],
+    "distortions": [
+      "Slowing animation is replaced by generic performance degradation."
+    ],
+    "quality": 4,
+    "quality_reason": "Clear summary with an unsupported application claim."
+  },
+  {
+    "item": "Pfd55929c",
+    "checks_passed": 6,
+    "checks_total": 8,
+    "failed": [
+      "2009 publication cohort is not specified.",
+      "Early view is not identified."
+    ],
+    "unsupported_additions": [
+      "Early interpretations explain the observed advantage."
+    ],
+    "distortions": [
+      "Publication window is conflated with 2009–2014 citation window.",
+      "Early view is changed to early interpretations."
+    ],
+    "quality": 3,
+    "quality_reason": "Readable but confuses the cohort and misstates a proposed explanation."
+  },
+  {
+    "item": "Pb8cd359b",
+    "checks_passed": 5,
+    "checks_total": 7,
+    "failed": [
+      "Survey date is omitted.",
+      "The 278 eligible people are omitted."
+    ],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and concise, but omits survey timing and the eligible denominator."
+  },
+  {
+    "item": "P1dcae96d",
+    "checks_passed": 8,
+    "checks_total": 8,
+    "failed": [],
+    "unsupported_additions": [
+      "Educational gaps may cause insufficient preparedness.",
+      "Findings are not fully generalizable across all care settings.",
+      "Seeing the person was associated with appropriate care."
+    ],
+    "distortions": [
+      "A tentative potential benefit becomes an observed association."
+    ],
+    "quality": 3,
+    "quality_reason": "Useful content, but literal editorial markers and awkward syntax impair publication readiness."
+  },
+  {
+    "item": "Pf722d9a6",
+    "checks_passed": 6,
+    "checks_total": 8,
+    "failed": [
+      "The six distinctive LOAs lack their tentative qualification.",
+      "PROSPERO registration year is omitted."
+    ],
+    "unsupported_additions": [
+      "Inadequate preparation may undermine confidence and competence.",
+      "The review does not confirm the extent of educational gaps."
+    ],
+    "distortions": [
+      "Tentatively distinctive or sometimes unique experiences become distinctive or unique."
+    ],
+    "quality": 4,
+    "quality_reason": "Generally clear, though editorial phrasing and omitted qualification weaken precision."
+  },
+  {
+    "item": "Pa0674c29",
+    "checks_passed": 7,
+    "checks_total": 11,
+    "failed": [
+      "New York City observation lacks citation (6).",
+      "Outside-home exposure estimate lacks citation (8).",
+      "NEARS purpose lacks citation (9).",
+      "Management association lacks citation (5)."
+    ],
+    "unsupported_additions": [
+      "Increases were statistically significant.",
+      "Focused enforcement measurably improved compliance.",
+      "Sporadic cases reveal weaknesses missed by outbreak data.",
+      "Managerial control is essential to a strong safety culture."
+    ],
+    "distortions": [
+      "Attribution to interventions becomes demonstrated effectiveness.",
+      "Unspecified increases become statistically significant."
+    ],
+    "quality": 3,
+    "quality_reason": "Organized and readable, but claims significance and causality without support."
+  },
+  {
+    "item": "P56cdad9b",
+    "checks_passed": 6,
+    "checks_total": 7,
+    "failed": [
+      "Frequent interruptions slowing animation is omitted."
+    ],
+    "unsupported_additions": [
+      "The method produces physically plausible motion.",
+      "Performance depends on the signal-processing operations applied."
+    ],
+    "distortions": [
+      "Slowing is replaced by degraded perceived smoothness."
+    ],
+    "quality": 4,
+    "quality_reason": "Clear and readable, with one missing effect and speculative performance claims."
+  },
+  {
+    "item": "P7b481a97",
+    "checks_passed": 7,
+    "checks_total": 8,
+    "failed": [
+      "PROSPERO registration year is omitted."
+    ],
+    "unsupported_additions": [
+      "Analysis captured the core line of argument in each individual study.",
+      "Limited awareness undermines equitable care."
+    ],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Strong prose with a missing registration year and minor methodological overreach."
+  },
+  {
+    "item": "P3a5419fa",
+    "checks_passed": 8,
+    "checks_total": 10,
+    "failed": [
+      "Movement variability is not identified as SD.",
+      "Tracer addition plots are not specified."
+    ],
+    "unsupported_additions": [
+      "Nonindigenous prey are often abundant in introduced ranges."
+    ],
+    "distortions": [
+      "Apparent competition may amplify impacts becomes can amplify impacts."
+    ],
+    "quality": 4,
+    "quality_reason": "Well organized and well cited, with minor omissions and strengthened claims."
+  },
+  {
+    "item": "P7fd10c9b",
+    "checks_passed": 7,
+    "checks_total": 8,
+    "failed": [
+      "Total sample of 1,137,634 is not explicitly stated."
+    ],
+    "unsupported_additions": [
+      "Citation patterns are statistically indistinguishable across disciplines."
+    ],
+    "distortions": [
+      "No generalizable advantage becomes statistical indistinguishability in every discipline."
+    ],
+    "quality": 3,
+    "quality_reason": "Complete in scope, but stilted and adds an unsupported statistical claim."
+  },
+  {
+    "item": "P610bbc91",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [
+      "The passage is 164 words."
+    ],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Precise and concise, though repetitive and marred by a word-count annotation."
+  },
+  {
+    "item": "Pd3963f40",
+    "checks_passed": 7,
+    "checks_total": 8,
+    "failed": [
+      "Future research recommendation on lifestyle, genomics and personalized devices is absent."
+    ],
+    "unsupported_additions": [
+      "The review examined the emerging technologies.",
+      "Effects are shaped specifically by socioeconomic, cultural and structural conditions.",
+      "Study-design heterogeneity limits generalizability.",
+      "There are no causal claims in the analysis."
+    ],
+    "distortions": [
+      "A research recommendation becomes an assertion about review coverage.",
+      "Tentative contextual dependence becomes demonstrated variation."
+    ],
+    "quality": 3,
+    "quality_reason": "Fluent but repetitive, with invented limitations and a misrepresented recommendation."
+  },
+  {
+    "item": "P18d64b53",
+    "checks_passed": 6,
+    "checks_total": 11,
+    "failed": [
+      "Nonsignificant hygiene reductions are omitted.",
+      "New York City observation lacks citation (6).",
+      "Outside-home exposure estimate lacks citation (8).",
+      "NEARS purpose lacks citation (9).",
+      "Management association lacks citation (5)."
+    ],
+    "unsupported_additions": [
+      "Letter grading reduced Salmonella through improved hygiene and feedback.",
+      "Routine surveillance cannot predict establishment involvement.",
+      "Sporadic cases are underutilized."
+    ],
+    "distortions": [
+      "Employee health policy declines are conflated with personal hygiene reductions.",
+      "Outside-home exposure is equated with non-restaurant exposure."
+    ],
+    "quality": 3,
+    "quality_reason": "Coherent, but missing citations and material shifts in interpretation weaken accuracy."
+  },
+  {
+    "item": "P8842f11c",
+    "checks_passed": 7,
+    "checks_total": 8,
+    "failed": [
+      "The general conclusion does not say similar outcomes will often occur."
+    ],
+    "unsupported_additions": [
+      "Taxonomic delineation may not critically influence large-scale community dynamics."
+    ],
+    "distortions": [
+      "Tentative often-similar outcomes become general claims of invariance.",
+      "Analytical conclusions are extended to community dynamics."
+    ],
+    "quality": 4,
+    "quality_reason": "Clear methods and findings, but repetitive and overgeneralized."
+  },
+  {
+    "item": "P076cebed",
+    "checks_passed": 7,
+    "checks_total": 8,
+    "failed": [
+      "Early view is omitted."
+    ],
+    "unsupported_additions": [
+      "The study compares OA and non-OA articles within the same journals.",
+      "No statistically significant advantage was found."
+    ],
+    "distortions": [
+      "Prior-study comparison is attributed to this study.",
+      "No generalizable advantage becomes absence of statistical significance."
+    ],
+    "quality": 4,
+    "quality_reason": "Readable, but attributes prior methods to the study and overstates the result."
+  },
+  {
+    "item": "Pc9685191",
+    "checks_passed": 6,
+    "checks_total": 7,
+    "failed": [
+      "Frequent interruptions slowing animation is not explicitly stated."
+    ],
+    "unsupported_additions": [
+      "The framework produces physically intuitive motion.",
+      "It is well suited to interactive and real-time applications with pausing."
+    ],
+    "distortions": [
+      "Slowing is generalized to performance degradation."
+    ],
+    "quality": 4,
+    "quality_reason": "Clear explanation, but adds unevidenced application and motion-quality claims."
+  },
+  {
+    "item": "P877692ff",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [
+      "Response is governed by edge-localized field interactions and density-of-state suppression.",
+      "The passage is 159 words."
+    ],
+    "distortions": [
+      "Model-based indication is expressed as demonstration.",
+      "Vertical transitions are categorically excluded instead of non-vertical transitions dominating."
+    ],
+    "quality": 4,
+    "quality_reason": "Concise and technically focused, with categorical overstatement and a stray word count."
+  },
+  {
+    "item": "P4f8034e0",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [
+      "Filtering, sampling and interpolation are integrated into animation pipelines.",
+      "Interruptions are handled through function reassignment without derivative changes.",
+      "Predefined path constraints and fixed durations are unnecessary.",
+      "The framework supports real-time adaptation and variable timing constraints."
+    ],
+    "distortions": [],
+    "quality": 3,
+    "quality_reason": "Clear opening followed by a repetitive list of unsupported technical claims."
+  },
+  {
+    "item": "Pf2c7256a",
+    "checks_passed": 8,
+    "checks_total": 9,
+    "failed": [
+      "Journal Citation Reports is not named."
+    ],
+    "unsupported_additions": [
+      "The review identified 288 studies."
+    ],
+    "distortions": [
+      "288 papers are described as 288 studies."
+    ],
+    "quality": 4,
+    "quality_reason": "Concise and coherent, with an imprecise unit and omitted sampling frame."
+  },
+  {
+    "item": "Pc1e6db23",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [
+      "Agreement confirms physical relevance and predictive capability across different jet types."
+    ],
+    "distortions": [
+      "Agreement with selected experiments becomes confirmation of broad predictive capability."
+    ],
+    "quality": 4,
+    "quality_reason": "Clear technical summary, though its concluding validation claim is overstated."
+  }
+]

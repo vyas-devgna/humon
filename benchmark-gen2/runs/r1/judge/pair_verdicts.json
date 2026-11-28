@@ -1,0 +1,98 @@
+[
+ {
+  "pair": "Pdf7dc6a9",
+  "human": "B",
+  "confidence": 99,
+  "cue": "Idiosyncratic phrasing and uneven, densely qualified argumentation"
+ },
+ {
+  "pair": "P2f482e97",
+  "human": "A",
+  "confidence": 97,
+  "cue": "Specific technical phrasing without the redundant closing synthesis"
+ },
+ {
+  "pair": "P67abe6fc",
+  "human": "A",
+  "confidence": 98,
+  "cue": "Distinctive repetition and tightly qualified account of volunteer credit"
+ },
+ {
+  "pair": "P7492d19b",
+  "human": "A",
+  "confidence": 99,
+  "cue": "Idiosyncratic syntax and dense, qualified institutional argument"
+ },
+ {
+  "pair": "P78f9a92b",
+  "human": "A",
+  "confidence": 90,
+  "cue": "More specific, uneven phrasing and a natural progression through contributions."
+ },
+ {
+  "pair": "P41e8f2f0",
+  "human": "A",
+  "confidence": 99,
+  "cue": "Idiosyncratic phrasing and detailed, uneven argumentation throughout."
+ },
+ {
+  "pair": "P7611051a",
+  "human": "B",
+  "confidence": 98,
+  "cue": "Distinctive syntactic complexity and less polished, specific phrasing."
+ },
+ {
+  "pair": "Pef37120c",
+  "human": "B",
+  "confidence": 95,
+  "cue": "Specific procedural detail and unforced repetition in the original argument."
+ },
+ {
+  "pair": "P9597fab8",
+  "human": "B",
+  "confidence": 97,
+  "cue": "Idiosyncratic syntax and dense, qualified institutional phrasing"
+ },
+ {
+  "pair": "Pee0d6d08",
+  "human": "B",
+  "confidence": 95,
+  "cue": "Specific technical exposition without a redundant summarising conclusion"
+ },
+ {
+  "pair": "Pf03ceb40",
+  "human": "A",
+  "confidence": 96,
+  "cue": "Distinctive extended causal account of volunteer credit and statistical assumptions"
+ },
+ {
+  "pair": "P6ad68055",
+  "human": "B",
+  "confidence": 98,
+  "cue": "Idiosyncratic phrasing and intricate, uneven argumentative progression"
+ },
+ {
+  "pair": "P78883367",
+  "human": "B",
+  "confidence": 99,
+  "cue": "Idiosyncratic phrasing and uneven, detailed argumentation; A repeatedly restates conclusions."
+ },
+ {
+  "pair": "Pf914b150",
+  "human": "B",
+  "confidence": 96,
+  "cue": "Distinctive awkward syntax and specific argumentative progression; A adds generic framing."
+ },
+ {
+  "pair": "P8a5c8eb6",
+  "human": "B",
+  "confidence": 97,
+  "cue": "Natural research abstract progression; A ends with a redundant summary."
+ },
+ {
+  "pair": "Pd1dd2600",
+  "human": "B",
+  "confidence": 98,
+  "cue": "Specific, sustained explanation; A adds repetitive generalised closing sentences."
+ }
+]

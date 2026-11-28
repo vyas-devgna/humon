@@ -1,0 +1,146 @@
+[
+  {
+    "case": "K879ce4",
+    "ranking": [
+      "Z",
+      "Y",
+      "W",
+      "U",
+      "X",
+      "V"
+    ],
+    "reason": "Z specifies clustering clearly; Y and W read naturally, while X and V compress or awkwardly phrase results."
+  },
+  {
+    "case": "Kdda73a",
+    "ranking": [
+      "Y",
+      "W",
+      "Z",
+      "V",
+      "X",
+      "U"
+    ],
+    "reason": "Y balances technical precision and flow; W and Z are concise, while U adds a redundant closing sentence."
+  },
+  {
+    "case": "K7f4c6d",
+    "ranking": [
+      "W",
+      "Z",
+      "U",
+      "Y",
+      "V",
+      "X"
+    ],
+    "reason": "W develops the discussion coherently; Z and U are direct, while X adds conspicuous explanatory filler."
+  },
+  {
+    "case": "K3291ee",
+    "ranking": [
+      "Y",
+      "Z",
+      "W",
+      "X",
+      "U",
+      "V"
+    ],
+    "reason": "Y offers clear, precise discussion and measured transitions; compressed U and V contain awkward constructions."
+  },
+  {
+    "case": "K49d4dc",
+    "ranking": [
+      "X",
+      "V",
+      "W",
+      "U",
+      "Y",
+      "Z"
+    ],
+    "reason": "X presents methods and findings naturally; Y and Z add redundant conclusions and less natural present-tense reporting."
+  },
+  {
+    "case": "K59a5e9",
+    "ranking": [
+      "Z",
+      "W",
+      "U",
+      "V",
+      "X",
+      "Y"
+    ],
+    "reason": "Z reports the survey and findings clearly; X and Y use awkward departure phrasing and compressed prose."
+  },
+  {
+    "case": "K057b52",
+    "ranking": [
+      "W",
+      "Y",
+      "U",
+      "V",
+      "Z",
+      "X"
+    ],
+    "reason": "W is clear and conventionally structured; X compresses methods and uses an undefined abbreviation."
+  },
+  {
+    "case": "Kea8bb6",
+    "ranking": [
+      "X",
+      "Z",
+      "U",
+      "W",
+      "Y",
+      "V"
+    ],
+    "reason": "X gives a direct technical account; W and Y add formulaic closing sentences, while V is syntactically dense."
+  },
+  {
+    "case": "K336828",
+    "ranking": [
+      "Y",
+      "V",
+      "W",
+      "U",
+      "Z",
+      "X"
+    ],
+    "reason": "Y connects purpose, methods and findings naturally; X repeats the access-use distinction unnecessarily."
+  },
+  {
+    "case": "K20c390",
+    "ranking": [
+      "V",
+      "U",
+      "Y",
+      "Z",
+      "X",
+      "W"
+    ],
+    "reason": "V presents the model and validation directly; X and W append redundant summaries of the findings."
+  },
+  {
+    "case": "Kf5fa9c",
+    "ranking": [
+      "Y",
+      "W",
+      "V",
+      "Z",
+      "U",
+      "X"
+    ],
+    "reason": "Y develops the ecological rationale and methods clearly; X is compressed and ends awkwardly."
+  },
+  {
+    "case": "K3a45a4",
+    "ranking": [
+      "W",
+      "U",
+      "Z",
+      "Y",
+      "X",
+      "V"
+    ],
+    "reason": "W combines conventional review structure with concise findings; X and Y repeat their results, while V is compressed."
+  }
+]

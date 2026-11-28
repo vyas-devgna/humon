@@ -9,11 +9,11 @@
 [Install](#install) · [Try a prompt](#try-it) · [Usage and examples](docs/usage.md) · [Evaluation](docs/evaluation.md) · [Reproduce results](docs/reproducing.md)
 
 > [!NOTE]
-> **Research preview.** Skill format and local Codex discovery passed. In a six-case masked benchmark, Humon cleared the fidelity gate on four cases. Check generated edits against your sources before using them in a manuscript.
+> **Research preview (4.0.0).** On a 12-case held-out benchmark built from human-written 2015–2018 passages, Humon 4.0 matched every other arm on fidelity (10/12 fully clean), had lower detector means than Humon 3.0, and ranked above it in 8/12 cases (not statistically significant). No tested prompt made a blinded judge mistake its output for the human original. See [the Gen II results](benchmark-gen2/RESULTS.md). Check generated edits against your sources before using them in a manuscript.
 
 ## Install
 
-Clone the repository or download [`SKILL.md` from the research preview release](https://github.com/vyas-devgna/humon/releases/tag/v3.0.0-preview.1). If Humon is already installed, back up its directory before replacing the file.
+Clone the repository to get the current `humon/SKILL.md` (4.0.0). The previous 3.0.0 file is at tag [`v3.0.0-preview.1`](https://github.com/vyas-devgna/humon/releases/tag/v3.0.0-preview.1). If Humon is already installed, back up its directory before replacing the file.
 
 ```sh
 git clone https://github.com/vyas-devgna/humon.git

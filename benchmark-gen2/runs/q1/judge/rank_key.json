@@ -1,0 +1,110 @@
+{
+ "K0c4755": {
+  "id": "C02",
+  "map": {
+   "U": "lite",
+   "V": "humon3",
+   "W": "raw",
+   "X": "candD"
+  }
+ },
+ "Kbd7b96": {
+  "id": "C03",
+  "map": {
+   "U": "humon3",
+   "V": "candD",
+   "W": "lite",
+   "X": "raw"
+  }
+ },
+ "Keb4320": {
+  "id": "C06",
+  "map": {
+   "U": "humon3",
+   "V": "raw",
+   "W": "lite",
+   "X": "candD"
+  }
+ },
+ "K5d09c3": {
+  "id": "C08",
+  "map": {
+   "U": "lite",
+   "V": "candD",
+   "W": "raw",
+   "X": "humon3"
+  }
+ },
+ "Kcd998c": {
+  "id": "C09",
+  "map": {
+   "U": "candD",
+   "V": "raw",
+   "W": "humon3",
+   "X": "lite"
+  }
+ },
+ "Kf5f96e": {
+  "id": "C10",
+  "map": {
+   "U": "candD",
+   "V": "lite",
+   "W": "raw",
+   "X": "humon3"
+  }
+ },
+ "K46cd8a": {
+  "id": "C11",
+  "map": {
+   "U": "humon3",
+   "V": "lite",
+   "W": "candD",
+   "X": "raw"
+  }
+ },
+ "K6708ea": {
+  "id": "C12",
+  "map": {
+   "U": "lite",
+   "V": "raw",
+   "W": "candD",
+   "X": "humon3"
+  }
+ },
+ "Kf5223b": {
+  "id": "C13",
+  "map": {
+   "U": "humon3",
+   "V": "candD",
+   "W": "raw",
+   "X": "lite"
+  }
+ },
+ "Kca2b60": {
+  "id": "C14",
+  "map": {
+   "U": "humon3",
+   "V": "lite",
+   "W": "candD",
+   "X": "raw"
+  }
+ },
+ "Kb4467f": {
+  "id": "C15",
+  "map": {
+   "U": "lite",
+   "V": "raw",
+   "W": "humon3",
+   "X": "candD"
+  }
+ },
+ "Kd33579": {
+  "id": "C16",
+  "map": {
+   "U": "lite",
+   "V": "humon3",
+   "W": "candD",
+   "X": "raw"
+  }
+ }
+}

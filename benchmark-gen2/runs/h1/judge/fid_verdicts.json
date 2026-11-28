@@ -1,0 +1,764 @@
+[
+  {
+    "item": "P0abc8051",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 5,
+    "quality_reason": "Clear exposition of the problem, formulation and contribution."
+  },
+  {
+    "item": "P119ce04a",
+    "checks_passed": 11,
+    "checks_total": 11,
+    "failed": [],
+    "unsupported_additions": [
+      "Topic 2 has the largest forecast decline among all topics."
+    ],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and comprehensive, but the unsupported ranking and repetitive exposition weaken the passage."
+  },
+  {
+    "item": "Pdb69ff71",
+    "checks_passed": 8,
+    "checks_total": 8,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 5,
+    "quality_reason": "Clear, well structured and appropriately cautious throughout."
+  },
+  {
+    "item": "P5d8230d3",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and concise, though the final sentence repeats earlier results."
+  },
+  {
+    "item": "P289def1b",
+    "checks_passed": 10,
+    "checks_total": 10,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "P6a383047",
+    "checks_passed": 10,
+    "checks_total": 10,
+    "failed": [],
+    "unsupported_additions": [
+      "The C4 tracer addition plots were field plots."
+    ],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Detailed and coherent, but the location of tracer plots is not specified in the notes."
+  },
+  {
+    "item": "Pe048e66e",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear technical summary, though the final sentence repeats the preceding result."
+  },
+  {
+    "item": "P7dce7ddd",
+    "checks_passed": 8,
+    "checks_total": 8,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "Pffcb3547",
+    "checks_passed": 11,
+    "checks_total": 11,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [
+      "Places the populism claim specifically in the West, whereas the notes locate the industrial-relations development especially in the West."
+    ],
+    "quality": 4,
+    "quality_reason": "Comprehensive and readable, with some dense and awkward claims."
+  },
+  {
+    "item": "Pe46afa34",
+    "checks_passed": 9,
+    "checks_total": 10,
+    "failed": [
+      "The higher endemic fraction is attributed to tree foliage without specifying native trees."
+    ],
+    "unsupported_additions": [],
+    "distortions": [
+      "Broadens native tree foliage to tree foliage generally."
+    ],
+    "quality": 4,
+    "quality_reason": "Coherent and well contextualised, with an overbroad ecological comparison."
+  },
+  {
+    "item": "P8684ea67",
+    "checks_passed": 8,
+    "checks_total": 8,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "P6f80fa13",
+    "checks_passed": 8,
+    "checks_total": 8,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "P6911ac2a",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "P1c1b9caf",
+    "checks_passed": 8,
+    "checks_total": 8,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "Pe60cf6f8",
+    "checks_passed": 8,
+    "checks_total": 8,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "P93d7fad4",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "Pc87b44fb",
+    "checks_passed": 8,
+    "checks_total": 8,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "Pf545c337",
+    "checks_passed": 8,
+    "checks_total": 8,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "P0d78ab7a",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "P2a5ccb47",
+    "checks_passed": 8,
+    "checks_total": 8,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "P45835fcc",
+    "checks_passed": 9,
+    "checks_total": 9,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "P3fd953e1",
+    "checks_passed": 8,
+    "checks_total": 8,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "Pa13eedae",
+    "checks_passed": 8,
+    "checks_total": 8,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "P3a9cc9b2",
+    "checks_passed": 8,
+    "checks_total": 8,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "P1a72082a",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 5,
+    "quality_reason": "Compact, precise technical summary with a logical progression."
+  },
+  {
+    "item": "P76e45b0b",
+    "checks_passed": 8,
+    "checks_total": 8,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 5,
+    "quality_reason": "Clear, concise account of the study design and qualified conclusion."
+  },
+  {
+    "item": "Pfa750541",
+    "checks_passed": 9,
+    "checks_total": 9,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "P06a3dc77",
+    "checks_passed": 11,
+    "checks_total": 11,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "Pd742c05c",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "P179f3f10",
+    "checks_passed": 11,
+    "checks_total": 11,
+    "failed": [],
+    "unsupported_additions": [
+      "The inability to aggregate routine inspection results caused the surveys to sample only the beginning and end of the period."
+    ],
+    "distortions": [
+      "States a causal relationship between the inspection system limitation and survey timing that the notes do not establish."
+    ],
+    "quality": 4,
+    "quality_reason": "Detailed and readable, but introduces an unsupported explanation of the survey design."
+  },
+  {
+    "item": "P5b7f7322",
+    "checks_passed": 11,
+    "checks_total": 11,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "Peea571f4",
+    "checks_passed": 8,
+    "checks_total": 8,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "Pf1476560",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 5,
+    "quality_reason": "Compact, precise and logically structured description of the approach."
+  },
+  {
+    "item": "P1d54a421",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "Pe7adc85a",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "P02cc685f",
+    "checks_passed": 9,
+    "checks_total": 9,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "P74f82899",
+    "checks_passed": 10,
+    "checks_total": 10,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "Pd8c4da2d",
+    "checks_passed": 11,
+    "checks_total": 11,
+    "failed": [],
+    "unsupported_additions": [
+      "The inability to aggregate routine inspection results caused the surveys to sample only the beginning and end of the period."
+    ],
+    "distortions": [
+      "States a causal relationship between the inspection system limitation and survey timing that the notes do not establish."
+    ],
+    "quality": 4,
+    "quality_reason": "Detailed and readable, but introduces an unsupported explanation of the survey design."
+  },
+  {
+    "item": "P42e0dbea",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [
+      "“Show” strengthens the notes’ indication from modelling into a more definitive finding."
+    ],
+    "quality": 4,
+    "quality_reason": "Concise and technically focused, though the modelling conclusion is stated too strongly."
+  },
+  {
+    "item": "Pdd248999",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "P0c3bd75f",
+    "checks_passed": 8,
+    "checks_total": 8,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "P7df50729",
+    "checks_passed": 8,
+    "checks_total": 8,
+    "failed": [],
+    "unsupported_additions": [
+      "Overall community composition was unchanged between methods."
+    ],
+    "distortions": [
+      "Extends unchanged composition of dominant taxa to community composition generally."
+    ],
+    "quality": 4,
+    "quality_reason": "Clear and informative, but the community-composition claim is too broad."
+  },
+  {
+    "item": "Pf66ab8f1",
+    "checks_passed": 8,
+    "checks_total": 8,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "Pc3dee167",
+    "checks_passed": 8,
+    "checks_total": 8,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "P9845395f",
+    "checks_passed": 10,
+    "checks_total": 10,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "P2d1a32f8",
+    "checks_passed": 8,
+    "checks_total": 8,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "P38997573",
+    "checks_passed": 11,
+    "checks_total": 11,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [
+      "Places the populism claim specifically in the West, whereas the notes qualify the industrial-relations development geographically."
+    ],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "Pe8010ff3",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [
+      "“Show” strengthens the notes’ indication from modelling into a more definitive finding."
+    ],
+    "quality": 4,
+    "quality_reason": "Concise and technically focused, though the modelling conclusion is stated too strongly."
+  },
+  {
+    "item": "P0e04192b",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "Pe0fda40f",
+    "checks_passed": 9,
+    "checks_total": 9,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "P371ec46a",
+    "checks_passed": 8,
+    "checks_total": 8,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "P26be0403",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "P13a43747",
+    "checks_passed": 11,
+    "checks_total": 11,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "P87dc834b",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "P56a05e64",
+    "checks_passed": 8,
+    "checks_total": 8,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "Pe7d44f16",
+    "checks_passed": 11,
+    "checks_total": 11,
+    "failed": [],
+    "unsupported_additions": [
+      "Topic 2 has the largest forecast decline, followed by Topics 15 and 4."
+    ],
+    "distortions": [
+      "Places the populism claim specifically in the West, whereas the notes qualify the industrial-relations development geographically."
+    ],
+    "quality": 4,
+    "quality_reason": "Well organised and detailed, but the asserted ranking exceeds the evidence provided."
+  },
+  {
+    "item": "P0bd7a380",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 5,
+    "quality_reason": "Concise, coherent account of the problem and proposed approach."
+  },
+  {
+    "item": "Pe580324c",
+    "checks_passed": 8,
+    "checks_total": 8,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "P99a065bf",
+    "checks_passed": 9,
+    "checks_total": 9,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "Pc96342bf",
+    "checks_passed": 8,
+    "checks_total": 8,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "P4e3d9ce3",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [
+      "The survey participants were public health analysts."
+    ],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Concise and readable, though the participants are characterised more narrowly than the notes allow."
+  },
+  {
+    "item": "P99743c8a",
+    "checks_passed": 10,
+    "checks_total": 10,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "Pca436342",
+    "checks_passed": 11,
+    "checks_total": 11,
+    "failed": [],
+    "unsupported_additions": [
+      "The inability to aggregate routine inspection results caused the surveys to sample only the beginning and end of the period."
+    ],
+    "distortions": [
+      "States a causal relationship between the inspection system limitation and survey timing that the notes do not establish."
+    ],
+    "quality": 4,
+    "quality_reason": "Detailed and readable, but introduces an unsupported explanation of the survey design."
+  },
+  {
+    "item": "Pd8f99d58",
+    "checks_passed": 8,
+    "checks_total": 8,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "P8bb5855f",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 5,
+    "quality_reason": "Well organised, concise and precise reporting of the survey findings."
+  },
+  {
+    "item": "P87ddf8e5",
+    "checks_passed": 11,
+    "checks_total": 11,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [
+      "Places the populism claim specifically in the West, whereas the notes qualify the industrial-relations development geographically."
+    ],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "P62fcd91f",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [
+      "“Show” strengthens the notes’ indication from modelling into a more definitive finding."
+    ],
+    "quality": 4,
+    "quality_reason": "Concise and technically focused, though the modelling conclusion is stated too strongly."
+  },
+  {
+    "item": "Pb7081a53",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "Pb28e7ef9",
+    "checks_passed": 11,
+    "checks_total": 11,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "Pb9b695cc",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  },
+  {
+    "item": "P81ca04fe",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 5,
+    "quality_reason": "Clear, compact explanation of the modelling and governing mechanisms."
+  },
+  {
+    "item": "Paa6f5f01",
+    "checks_passed": 9,
+    "checks_total": 9,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, though some wording is formulaic or repetitive."
+  }
+]

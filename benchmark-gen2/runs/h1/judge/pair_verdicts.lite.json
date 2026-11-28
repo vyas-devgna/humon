@@ -1,0 +1,74 @@
+[
+  {
+    "pair": "P1c34d589",
+    "human": "B",
+    "confidence": 96,
+    "cue": "Idiosyncratic phrasing: “disposable parameter” and explicit authorial research actions."
+  },
+  {
+    "pair": "Pcd55c7cf",
+    "human": "B",
+    "confidence": 97,
+    "cue": "Unusual phrasing and discursive qualification sustained through the argument."
+  },
+  {
+    "pair": "Pd52cb8e4",
+    "human": "B",
+    "confidence": 94,
+    "cue": "Patient, repetitive explanation of transitions and signal transformations."
+  },
+  {
+    "pair": "Pf245c09a",
+    "human": "B",
+    "confidence": 96,
+    "cue": "Repetitive, elaborated discussion with distinctive phrasing and qualifications."
+  },
+  {
+    "pair": "P3badf755",
+    "human": "A",
+    "confidence": 95,
+    "cue": "Discursive shifts and qualified interpretation of the study’s implications."
+  },
+  {
+    "pair": "P010f6846",
+    "human": "B",
+    "confidence": 97,
+    "cue": "Distinctive metaphor and awkwardly omitted word in “even the absence”."
+  },
+  {
+    "pair": "Paec162cc",
+    "human": "A",
+    "confidence": 93,
+    "cue": "Natural survey narrative and specific, qualified description of respondents."
+  },
+  {
+    "pair": "P4c826b8a",
+    "human": "B",
+    "confidence": 95,
+    "cue": "More discursive and idiosyncratic account of inspection findings."
+  },
+  {
+    "pair": "Pe50a18e7",
+    "human": "A",
+    "confidence": 94,
+    "cue": "Discursive framing and more individually voiced description of research aims."
+  },
+  {
+    "pair": "Pce06dc88",
+    "human": "A",
+    "confidence": 96,
+    "cue": "Idiosyncratic phrasing and extended, uneven discussion of limitations."
+  },
+  {
+    "pair": "Pacc1949b",
+    "human": "B",
+    "confidence": 97,
+    "cue": "Distinctive idiom and repeated, qualified interpretation of nursing experiences."
+  },
+  {
+    "pair": "P85cd2175",
+    "human": "A",
+    "confidence": 97,
+    "cue": "Detailed, organically developed reasoning connecting sampling constraints and ecological hypotheses."
+  }
+]

@@ -1,0 +1,63 @@
+[
+ {
+  "id": "C01",
+  "task": "Draft the abstract of a paper titled \"Teaching load - a barrier to digitalisation in higher education? A position paper on the framework surrounding higher education medical teaching in the digital age using Bavaria, Germany as an example.\". Context: Education position-paper abstract for higher education and medical teaching readers. Use only the content in these notes, in a sensible order; add no facts. Length: at most 226 words. Return the finished prose only (no title, no commentary; use paragraph breaks where a abstract would).",
+  "notes": [
+   "[this study] Bavarian, German example: legal conditions for crediting digital medical teaching against higher education teaching load",
+   "Technology advances require precise updated rules to prevent higher education digitalisation stalling",
+   "Innovation role requires funding plus institutional and faculty strategy, structures, dissemination and lasting integration of e- and blended learning",
+   "Considerable uncertainty about legal requirements and workload credit",
+   "Complex legislation and regulations partly surpassed by pedagogical and methodological change; decentralised educational federalism adds complexity",
+   "Adapt legal and other frameworks to changed and changing formats; incentivise enthusiastic teachers to develop and expand digital provision"
+  ]
+ },
+ {
+  "id": "C04",
+  "task": "Draft the abstract of a paper titled \"Managing the Public to Manage Data: Citizen Science and Astronomy\". Context: Astronomy citizen-science abstract for project managers and researchers. Use only the content in these notes, in a sensible order; add no facts. Length: at most 188 words. Return the finished prose only (no title, no commentary; use paragraph breaks where a abstract would).",
+  "notes": [
+   "Citizen science recruits public volunteers to process and generate datasets requiring scientific community trust",
+   "Standard scientific cleaning procedures contribute to credibility; effective volunteer management also substantially improves data quality",
+   "[this study] Galaxy Zoo case: volunteers classify galaxy morphologies to produce datasets; paper examines volunteer management",
+   "Contribution-crediting methods motivate higher-quality work and behaviour better matching statistical assumptions for aggregating contributions",
+   "These methods substantially helped secure trust; other scientists have used the datasets extensively",
+   "[this study] Practical considerations guide citizen science projects in choosing credit methods to improve dataset quality and trustworthiness"
+  ]
+ },
+ {
+  "id": "C05",
+  "task": "Draft the abstract of a paper titled \"Multi-Task Multiple Kernel Relationship Learning\". Context: Machine learning abstract for multitask learning researchers. Use only the content in these notes, in a sensible order; add no facts. Length: at most 162 words. Return the finished prose only (no title, no commentary; use paragraph breaks where a abstract would).",
+  "notes": [
+   "[this study] Novel multitask multiple kernel learning framework efficiently learns kernel weights using cross-task relationships",
+   "Automatically infer task relationships in \\textit{RKHS} associated with supplied base kernels",
+   "Regularisation formulation: \\textit{Multi-Task Multiple Kernel Relationship Learning} (\\textit{MK-MTRL}); relationship matrix modelled from weights in latent feature spaces of task-specific base kernels",
+   "Unlike prior work, permits prior knowledge when learning several related tasks jointly",
+   "Alternating minimization learns model parameters, kernel weights and task relationship matrix",
+   "Two-stage \\textit{MK-MTRL} online algorithm for large-scale problems significantly reduces computation time while performing comparably to joint learning",
+   "Benchmark experiments: proposed formulations outperform several state-of-the-art multitask methods"
+  ]
+ },
+ {
+  "id": "C07",
+  "task": "Draft the introduction of a paper titled \"Teaching load - a barrier to digitalisation in higher education? A position paper on the framework surrounding higher education medical teaching in the digital age using Bavaria, Germany as an example.\". Context: Education position-paper introduction for higher education policy and teaching readers. Use only the content in these notes, in a sensible order; add no facts. Length: at most 873 words. Return the finished prose only (no title, no commentary; use paragraph breaks where a introduction would).",
+  "notes": [
+   "Digitalisation transforms everyday life and nearly all society [1], [2]; changes teaching and learning organisation and roles and requirements of students, teachers and institutional employees",
+   "New pedagogical possibilities for competence and knowledge dissemination coexist with challenges requiring institutional responses [3], [4]",
+   "German Forum for Higher Education in the Digital Age: conditions not inherently unfavourable to digital media innovation; decentralised institutes and chairs have autonomy conducive to innovation [4]",
+   "Institutional leadership must share digitalisation responsibility for deep, comprehensive change affecting teacher and student competence",
+   "Digital teaching and learning adoption is slow and uneven across institutions [2]",
+   "Innovation requires funding and strategic, structural dissemination and embedding of digital activities [4]",
+   "Forum final report: policymakers recognise need to develop higher education framework; substantial legal uncertainty persists around digital teaching [2]",
+   "Decentralised educational federalism creates recognition differences via state laws, teaching regulations and institutional rules [4]",
+   "Workload credit for digital activities, digital examinations and copyright in educational materials often insufficiently regulated and communicated [3], [4]; one reason many German institutions do not promote digital education [4]",
+   "European University Association (EUA) Conference representatives identify national and international obstacles: complex support rules, outdated data protection, compulsory teacher presence; call for inter-institutional collaboration nationally and internationally [5]",
+   "Horizon Report in 2014: parallel European studies identify rigid state structures and budgets and missing incentives for innovative teachers as barriers to new learning methods [6]",
+   "Arnold and colleagues call for restructured workload credit reflecting variable, substantial time for media-appropriate preparation, media production collaboration and asynchronous student communication [7]",
+   "Bischof and von Stuckrad describe a \u201csleeping revolution\u201d blocked by institutional barriers [1]; call for policy removal of barriers and legal alignment with technological progress",
+   "Institutions should treat digitalisation strategically, consistent with self-conception and social mandate [1], [2]",
+   "[this study] Examine legal and structural conditions for deducting digital teaching from workload through Regulation of Teaching Duties of the Federal State of Bavaria, Germany; considered exemplary of 16 regulations in the Federal Republic of Germany",
+   "[this study] Aim to clarify workload-credit uncertainty and remove implementation barriers; future consideration of digital formats in teaching load should drive digitalisation",
+   "[this study] Recommend standardisation of digital teaching recognition",
+   "Improved legal flexibility and e-learning recognition should change teaching culture and improve degree-course and teaching quality, not replace traditional teaching forms"
+  ]
+ }
+]

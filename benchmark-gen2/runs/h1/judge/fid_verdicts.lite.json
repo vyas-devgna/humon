@@ -1,0 +1,130 @@
+[
+  {
+    "item": "Pd52cb8e4",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 5,
+    "quality_reason": "Clear, concise and coherent account of the method and motivation."
+  },
+  {
+    "item": "Pce06dc88",
+    "checks_passed": 11,
+    "checks_total": 11,
+    "failed": [],
+    "unsupported_additions": [
+      "Populist support disrupts politics and challenges corporate capitalism specifically in the West."
+    ],
+    "distortions": [
+      "Places the populism claim specifically in the West; the notes do not restrict its geographic scope."
+    ],
+    "quality": 3,
+    "quality_reason": "Comprehensive but dense, with awkward conceptual phrasing and an unclear inference about research maturity."
+  },
+  {
+    "item": "Pe50a18e7",
+    "checks_passed": 9,
+    "checks_total": 9,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and well organised, though some phrasing is repetitive and technically imprecise."
+  },
+  {
+    "item": "Pf245c09a",
+    "checks_passed": 8,
+    "checks_total": 8,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Concise and well structured, with some awkward phrasing around technologies and health as a right."
+  },
+  {
+    "item": "Pacc1949b",
+    "checks_passed": 8,
+    "checks_total": 8,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear synthesis, though the description of the translation process is somewhat opaque."
+  },
+  {
+    "item": "P4c826b8a",
+    "checks_passed": 11,
+    "checks_total": 11,
+    "failed": [],
+    "unsupported_additions": [
+      "The surveys sampled the beginning and end of the study period because the inspection system could not aggregate routine results."
+    ],
+    "distortions": [
+      "Turns two stated limitations into a causal explanation for survey sampling."
+    ],
+    "quality": 4,
+    "quality_reason": "Detailed and coherent, though some causal phrasing exceeds the stated evidence."
+  },
+  {
+    "item": "P010f6846",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 3,
+    "quality_reason": "Compact technical summary, but “both spatially varying potentials” lacks clear antecedents."
+  },
+  {
+    "item": "P1c34d589",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Concise and technically coherent, though largely a sequence of declarative statements."
+  },
+  {
+    "item": "Pcd55c7cf",
+    "checks_passed": 8,
+    "checks_total": 8,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 5,
+    "quality_reason": "Clear, well structured account of the debate, dataset and conclusion."
+  },
+  {
+    "item": "Paec162cc",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 5,
+    "quality_reason": "Clear and concise survey summary with relevant quantitative findings."
+  },
+  {
+    "item": "P85cd2175",
+    "checks_passed": 10,
+    "checks_total": 10,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Thorough and coherent, though dense and occasionally awkward in technical phrasing."
+  },
+  {
+    "item": "P3badf755",
+    "checks_passed": 8,
+    "checks_total": 8,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear quantitative comparison, though the final paragraph repeats earlier conclusions."
+  }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "id": "C01",
+  "split": "dev",
+  "source": "PMC6120158",
+  "license": "CC BY",
+  "field": "education",
+  "section": "abstract",
+  "title": "Teaching load - a barrier to digitalisation in higher education? A position paper on the framework surrounding higher education medical teaching in the digital age using Bavaria, Germany as an example.",
+  "words": 226
+ },
+ {
+  "id": "C02",
+  "split": "holdout",
+  "source": "PMC6287368",
+  "license": "CC BY",
+  "field": "public_health",
+  "section": "discussion",
+  "title": "Risk Factor Violations Associated With Sporadic <i>Salmonella</i> Cases.",
+  "words": 765
+ },
+ {
+  "id": "C03",
+  "split": "holdout",
+  "source": "PMC6276187",
+  "license": "CC BY",
+  "field": "nursing",
+  "section": "abstract",
+  "title": "Nurses' experiences of caring for patients with intellectual developmental disorders: a systematic review using a meta-ethnographic approach.",
+  "words": 293
+ },
+ {
+  "id": "C04",
+  "split": "dev",
+  "source": "arXiv:1703.00037",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "field": "astro-ph.IM",
+  "section": "abstract",
+  "title": "Managing the Public to Manage Data: Citizen Science and Astronomy",
+  "words": 188
+ },
+ {
+  "id": "C05",
+  "split": "dev",
+  "source": "arXiv:1611.03427",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "field": "stat.ML",
+  "section": "abstract",
+  "title": "Multi-Task Multiple Kernel Relationship Learning",
+  "words": 162
+ },
+ {
+  "id": "C06",
+  "split": "holdout",
+  "source": "PMC5882163",
+  "license": "CC BY",
+  "field": "sociology",
+  "section": "abstract",
+  "title": "Innovative technologies and social inequalities in health: A scoping review of the literature.",
+  "words": 301
+ },
+ {
+  "id": "C07",
+  "split": "dev",
+  "source": "PMC6120158",
+  "license": "CC BY",
+  "field": "education",
+  "section": "introduction",
+  "title": "Teaching load - a barrier to digitalisation in higher education? A position paper on the framework surrounding higher education medical teaching in the digital age using Bavaria, Germany as an example.",
+  "words": 873
+ },
+ {
+  "id": "C08",
+  "split": "holdout",
+  "source": "PMC6135378",
+  "license": "CC BY",
+  "field": "public_health",
+  "section": "abstract",
+  "title": "Use of reproducible research practices in public health: A survey of public health analysts.",
+  "words": 180
+ },
+ {
+  "id": "C09",
+  "split": "holdout",
+  "source": "arXiv:1703.00521",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "field": "cs.GR",
+  "section": "abstract",
+  "title": "The Signals and Systems Approach to Animation",
+  "words": 174
+ },
+ {
+  "id": "C10",
+  "split": "holdout",
+  "source": "arXiv:1703.02125",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "field": "cond-mat.mes-hall",
+  "section": "abstract",
+  "title": "Dynamic Wavelength-Tunable Photodetector Using Subwavelength Graphene Field-Effect Transistors",
+  "words": 159
+ },
+ {
+  "id": "C11",
+  "split": "holdout",
+  "source": "arXiv:1605.08036",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "field": "physics.flu-dyn",
+  "section": "abstract",
+  "title": "Mass entrainment rate of an ideal momentum turbulent round jet",
+  "words": 165
+ },
+ {
+  "id": "C12",
+  "split": "holdout",
+  "source": "arXiv:1703.03220",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "field": "cs.DL",
+  "section": "abstract",
+  "title": "Reconsidering the gold open access citation advantage postulate in a multidisciplinary context: an analysis of the subject categories in the Web of Science database 2009-2014",
+  "words": 216
+ },
+ {
+  "id": "C13",
+  "split": "holdout",
+  "source": "PMC6093679",
+  "license": "CC BY",
+  "field": "ecology",
+  "section": "introduction",
+  "title": "Foraging connections: Patterns of prey use linked to invasive predator diel movement.",
+  "words": 954
+ },
+ {
+  "id": "C14",
+  "split": "holdout",
+  "source": "PMC6052340",
+  "license": "CC BY",
+  "field": "ecology",
+  "section": "abstract",
+  "title": "Broadscale Ecological Patterns Are Robust to Use of Exact Sequence Variants versus Operational Taxonomic Units.",
+  "words": 310
+ },
+ {
+  "id": "C15",
+  "split": "holdout",
+  "source": "PMC6028105",
+  "license": "CC BY",
+  "field": "sociology",
+  "section": "discussion",
+  "title": "The research topic landscape in the literature of social class and inequality.",
+  "words": 888
+ },
+ {
+  "id": "C16",
+  "split": "holdout",
+  "source": "PMC6300498",
+  "license": "CC BY",
+  "field": "psychology",
+  "section": "abstract",
+  "title": "Current Practices in Data Analysis Procedures in Psychology: What Has Changed?",
+  "words": 245
+ }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "case": "Kd33579",
+    "ranking": [
+      "X",
+      "V",
+      "U",
+      "W"
+    ],
+    "reason": "X is focused and coherent; the others add increasingly repetitive or unsupported conclusions."
+  },
+  {
+    "case": "K6708ea",
+    "ranking": [
+      "X",
+      "V",
+      "W",
+      "U"
+    ],
+    "reason": "X presents the methods and conclusion coherently; W and U add repetition and overstate findings."
+  },
+  {
+    "case": "K46cd8a",
+    "ranking": [
+      "X",
+      "U",
+      "W",
+      "V"
+    ],
+    "reason": "X flows naturally and reports the model and comparisons; V retains a word-count artifact."
+  },
+  {
+    "case": "Kf5f96e",
+    "ranking": [
+      "X",
+      "U",
+      "W",
+      "V"
+    ],
+    "reason": "X integrates the physical mechanisms clearly; V ends with an editorial word-count artifact."
+  },
+  {
+    "case": "Kcd998c",
+    "ranking": [
+      "W",
+      "V",
+      "U",
+      "X"
+    ],
+    "reason": "W gives a clear technical account; X accumulates repetitive, unsupported implementation claims."
+  },
+  {
+    "case": "K0c4755",
+    "ranking": [
+      "U",
+      "X",
+      "W",
+      "V"
+    ],
+    "reason": "U retains substantive limitations and interpretation; the others add formulaic transitions and speculative claims."
+  },
+  {
+    "case": "Kca2b60",
+    "ranking": [
+      "U",
+      "X",
+      "V",
+      "W"
+    ],
+    "reason": "U gives the clearest account of methods and findings; W repeats conclusions and adds generic framing."
+  },
+  {
+    "case": "K5d09c3",
+    "ranking": [
+      "W",
+      "X",
+      "V",
+      "U"
+    ],
+    "reason": "W reports the survey and findings directly; U contains contradictory figures and a duplicated parenthetical."
+  },
+  {
+    "case": "Kbd7b96",
+    "ranking": [
+      "X",
+      "U",
+      "V",
+      "W"
+    ],
+    "reason": "X presents the synthesis fluently; W contains conspicuous editorial placeholders."
+  },
+  {
+    "case": "Keb4320",
+    "ranking": [
+      "W",
+      "V",
+      "X",
+      "U"
+    ],
+    "reason": "W is concise and field-appropriate; X and U repeatedly restate the contextual conclusion."
+  },
+  {
+    "case": "Kb4467f",
+    "ranking": [
+      "U",
+      "W",
+      "V",
+      "X"
+    ],
+    "reason": "U preserves detailed findings and limitations; the others expand into generic or speculative interpretation."
+  },
+  {
+    "case": "Kf5223b",
+    "ranking": [
+      "V",
+      "W",
+      "X",
+      "U"
+    ],
+    "reason": "V structures the ecological rationale and methods clearly; U omits citations and adds diffuse generalizations."
+  }
+]

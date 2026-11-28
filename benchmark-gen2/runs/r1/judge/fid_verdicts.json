@@ -1,0 +1,172 @@
+[
+  {
+    "item": "P2f482e97",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and technically precise, though the closing sentence repeats the preceding claims."
+  },
+  {
+    "item": "P9597fab8",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Coherent and precise, with a somewhat repetitive closing sentence."
+  },
+  {
+    "item": "P78883367",
+    "checks_passed": 10,
+    "checks_total": 10,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 3,
+    "quality_reason": "Comprehensive but verbose, with repetitive transitions and several sentences restating earlier points."
+  },
+  {
+    "item": "P7611051a",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [
+      "Uncertainty itself threatens to stall digitalisation."
+    ],
+    "distortions": [
+      "Attributes the risk of stalled digitalisation specifically to uncertainty; notes link it to the need for updated rules."
+    ],
+    "quality": 4,
+    "quality_reason": "Clear, well organised and concise, though the closing sentence repeats the preceding recommendation."
+  },
+  {
+    "item": "Pd1dd2600",
+    "checks_passed": 6,
+    "checks_total": 6,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and informative, though the final two sentences repeat the practical implication."
+  },
+  {
+    "item": "P41e8f2f0",
+    "checks_passed": 10,
+    "checks_total": 10,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 3,
+    "quality_reason": "Comprehensive and readable, but wordy transitions and repeated commentary dilute the argument."
+  },
+  {
+    "item": "P78f9a92b",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 5,
+    "quality_reason": "Concise, technically precise and well structured."
+  },
+  {
+    "item": "Pee0d6d08",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and technically precise, with a redundant closing sentence."
+  },
+  {
+    "item": "P67abe6fc",
+    "checks_passed": 6,
+    "checks_total": 6,
+    "failed": [],
+    "unsupported_additions": [
+      "Scientific community trust is necessary for the datasets to be useful."
+    ],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and well structured, though the conclusion is somewhat repetitive."
+  },
+  {
+    "item": "Pdf7dc6a9",
+    "checks_passed": 10,
+    "checks_total": 10,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 3,
+    "quality_reason": "Comprehensive but overextended, with repetitive framing and several generic transitions."
+  },
+  {
+    "item": "Pf03ceb40",
+    "checks_passed": 6,
+    "checks_total": 6,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and coherent, with some repetition in the closing discussion."
+  },
+  {
+    "item": "P8a5c8eb6",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Concise and technically precise, though the final sentence repeats earlier points."
+  },
+  {
+    "item": "P6ad68055",
+    "checks_passed": 10,
+    "checks_total": 10,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Comprehensive and coherent, though some transitions restate the surrounding material."
+  },
+  {
+    "item": "P7492d19b",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [
+      "Uncertainty about teaching load threatens to impede digitalisation."
+    ],
+    "distortions": [
+      "Attributes the risk of stalled digitalisation specifically to workload uncertainty; notes link it to the need for updated rules."
+    ],
+    "quality": 4,
+    "quality_reason": "Clear and well organised, with a somewhat repetitive conclusion."
+  },
+  {
+    "item": "Pef37120c",
+    "checks_passed": 6,
+    "checks_total": 6,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Concise and coherent, although the conclusion repeats earlier points."
+  },
+  {
+    "item": "Pf914b150",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "failed": [],
+    "unsupported_additions": [],
+    "distortions": [],
+    "quality": 4,
+    "quality_reason": "Clear and compact, with a slightly repetitive final sentence."
+  }
+]
